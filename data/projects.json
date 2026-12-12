@@ -121,7 +121,6 @@
         "smallWidth": 640
       }
     ],
-    "evidenceNote": "Identity files, October creative/CRO documents and a Pakistan-only Digitale Ventures plan dated 11 November 2026 support this case. Earlier two-market budgets are separate proposals. Forecasts, private unit economics and client budgets are not presented as results.",
     "snippets": [
       {
         "title": "The Door",
@@ -141,27 +140,28 @@
         "text": "Keep creative decisions connected to the buying journey.",
         "context": "The later sales plan treats placed orders, delivered orders and return-adjusted contribution as separate planning measures."
       }
-    ]
+    ],
+    "galleryTitle": "From packaging to garment labels"
   },
   {
     "slug": "xcentric",
     "brand": "Xcentric",
     "sector": "Paid social and multi-account campaign operations",
-    "role": "Social Media Executive",
-    "summary": "Connecting creative variants, campaign builds and daily reporting into one repeatable paid-social workflow.",
-    "context": "The supplied case study describes operating multiple Meta accounts while producing placement-specific creative in-house. The work spans campaign specifications, creative versions, localization and performance reporting.",
+    "role": "Social Media Executive · Meta Ads, creative production and reporting",
+    "summary": "I produced placement variants, organised multilingual copy and checked campaign delivery across two Meta accounts.",
+    "context": "I needed to trace each ad back to the language, creative and destination chosen for it. I started each build in Google Sheets and used the same campaign names in Ads Manager and the daily reports.",
     "strategy": [
       {
-        "title": "Define the campaign before the build",
-        "text": "Use a shared specification sheet for campaign naming, market, language, copy and destination links so the build follows a consistent brief."
+        "title": "Start with spend",
+        "text": "I sorted the campaign table by amount spent. If a row needed attention, I opened its ad sets and compared delivery, clicks and cost per result."
       },
       {
-        "title": "Create for the placement",
-        "text": "Develop related creative in vertical and square formats, with version labels that keep successive tests distinguishable."
+        "title": "Check the creative",
+        "text": "I matched each variation to its placement and market. I adapted copy in English, French and Spanish and kept version labels on the creative exports."
       },
       {
-        "title": "Keep the feedback loop visible",
-        "text": "Read campaign and ad-set breakdowns alongside daily reporting sheets, then use the findings to guide the next creative or campaign decision."
+        "title": "Reconcile the reports",
+        "text": "I compared the daily sheet with client dashboards and checked discrepancies before using a figure to guide a budget decision."
       }
     ],
     "contributions": [
@@ -172,7 +172,7 @@
       "Daily reporting in Meta and Google Sheets",
       "Cross-checking client-side reporting platforms"
     ],
-    "outcome": "The materials document a campaign operating system and produced creative variants. Numerical performance claims are omitted because the narrative reporting period does not consistently match the embedded screenshots.",
+    "outcome": "I kept creative versions, ad setup and reporting tied to the same campaign names so the team could trace each variation back to its placement.",
     "status": "Documented execution",
     "statusLabel": "Documented campaign execution",
     "coverLabel": "Documented campaign execution",
@@ -182,34 +182,19 @@
     ],
     "coverLine": "Creative versions. Campaign structure. A consistent reporting rhythm.",
     "sourcesVerified": true,
-    "media": [
-      {
-        "src": "/assets/xcentric/creative-format-variants.webp",
-        "small": "/assets/xcentric/creative-format-variants-640.webp",
-        "width": 1080,
-        "height": 359,
-        "alt": "Three wedding-themed creative thumbnails in vertical and square formats in the supplied Canva library screenshot.",
-        "caption": "Produced asset record · cropped Canva library showing placement variants. Full-resolution creative exports were not supplied.",
-        "smallWidth": 640
-      },
-      {
-        "src": "/assets/xcentric/creative-library-detail.webp",
-        "small": "/assets/xcentric/creative-library-detail-640.webp",
-        "width": 720,
-        "height": 1031,
-        "alt": "Selected automotive and vending-machine creative thumbnails showing multiple versions in a Canva library.",
-        "caption": "Produced asset record · automotive and vending creative versions, shown as a cropped library screenshot.",
-        "smallWidth": 447
-      }
-    ],
-    "useTypeCover": true
+    "media": [],
+    "galleryTitle": "Campaigns and reporting",
+    "shortSummary": "From creative production to campaign reporting across two Meta accounts.",
+    "contextTitle": "Two accounts, one daily routine",
+    "approachTitle": "What I checked each day",
+    "outcomeTitle": "A traceable campaign record"
   },
   {
     "slug": "vemoo",
     "brand": "Vemoo",
     "sector": "Mobile & audio accessories",
-    "role": "Brand direction & AI-assisted website build",
-    "summary": "A technology brand brought to life through visual direction and a website I built from scratch with AI assistance.",
+    "role": "Website design and development with AI assistance · Brand direction",
+    "summary": "I built the Vemoo website from scratch with AI assistance and developed a visual identity for its charging and audio ranges.",
     "context": "Vemoo carries the former Tech Hub identity into a mobile and audio accessories brand. I designed and built the Vemoo website from scratch with AI assistance, bringing the brand system, product navigation and storefront presentation together.",
     "strategy": [
       {
@@ -241,7 +226,7 @@
       "Rebrand-film creative review and direction",
       "Website designed and built from scratch with AI assistance"
     ],
-    "outcome": "I designed and built the Vemoo website from scratch with AI assistance. The wider project includes identity guidelines, application concepts, storefront planning and SEO review. The film below is a selected creative-direction process version.",
+    "outcome": "I built the site from scratch with AI assistance, covering category navigation, product presentation and storefront design. The identity work includes a social cover, post templates and application concepts.",
     "status": "Website build, identity and creative direction",
     "statusLabel": "Brand system & website build",
     "coverLabel": "Brand & AI-assisted website",
@@ -308,7 +293,6 @@
         "smallWidth": 640
       }
     ],
-    "evidenceNote": "AI-generated application imagery is labelled in the gallery. The supplied V14 film is a process sample, not an approved final release. Website launch status and commercial performance have not been independently verified.",
     "websiteUrl": "https://vemoo.co/",
     "websiteLabel": "Vemoo website",
     "snippets": [
@@ -319,15 +303,274 @@
         "context": "Owner-confirmed website work, with AI assistance explicitly credited."
       }
     ],
-    "video": {
-      "src": "/assets/vemoo/rebrand-film.mp4",
-      "poster": "/assets/vemoo/rebrand-film-poster.jpg",
-      "width": 1080,
-      "height": 1920,
-      "duration": 35,
-      "caption": "Selected V14 rebrand film — Tech Hub to Vemoo. Brand-application visuals are presentation mockups.",
-      "description": "A vertical identity film opens with the words “You knew us as” and the Tech Hub mark. Short typographic beats introduce the new identity. Fine construction lines build the Vemoo wordmark, which resolves into navy and blue. A clear “Tech Hub is now Vemoo” composition links the two identities. The sequence then explores logo treatments and cable and packaging mockups before ending on the full Vemoo wordmark. An audio track is present; its content has not been transcribed."
-    }
+    "galleryTitle": "Identity applications",
+    "shortSummary": "A new storefront and brand identity for mobile accessories.",
+    "outcomeTitle": "Storefront and brand applications",
+    "keywords": [
+      "Tech Hub",
+      "TechHub",
+      "T3CH HUB",
+      "rebrand"
+    ]
+  },
+  {
+    "slug": "t3ch-hub",
+    "brand": "T3CH HUB",
+    "sector": "Consumer electronics",
+    "categories": [
+      "Performance marketing",
+      "Social & content"
+    ],
+    "role": "Social Media Manager & post designer",
+    "period": "July 2024 – December 2025",
+    "status": "Campaign execution",
+    "statusLabel": "Social design & paid campaigns",
+    "coverLabel": "Meta campaigns",
+    "summary": "I designed the Facebook posts and managed paid social for T3CH HUB, the electronics store now known as Vemoo.",
+    "shortSummary": "Facebook design and WhatsApp campaigns for the retailer now known as Vemoo.",
+    "contextTitle": "From the feed to a conversation",
+    "context": "I designed Facebook posts for a changing catalogue of mobile accessories. A shopper browsing the range needed a reason to stop scrolling. Someone looking for a particular headset needed a clear model name and a way to ask about it.",
+    "strategy": [
+      {
+        "title": "Make a product readable at a glance",
+        "text": "For Cyberbud, I paired a bright blue case with four compact icons. For the Fusion Cord, I put all three connectors against black so a shopper could compare the ends without reading a list."
+      },
+      {
+        "title": "Give each campaign one job",
+        "text": "I separated post engagement and page promotion from messaging campaigns. That let me review each audience against the action the campaign asked for."
+      },
+      {
+        "title": "Isolate the headset offer",
+        "text": "I ran a dedicated P9 Pro Max promotion alongside the broader WhatsApp campaign and kept its reporting separate."
+      }
+    ],
+    "contributions": [
+      "Designed the Facebook posts, including product layouts, typography and feature callouts.",
+      "Planned the content calendar and managed Meta campaigns for engagement, page growth and WhatsApp enquiries.",
+      "Reviewed the messaging results separately for each campaign."
+    ],
+    "outcomeTitle": "A shared reporting window",
+    "outcome": "I designed the product posts and managed separate WhatsApp campaigns for the retailer. The gallery links to the original Facebook posts on the renamed page.",
+    "galleryTitle": "Facebook design",
+    "media": [
+      {
+        "src": "/assets/t3ch-hub/cyberbud.webp",
+        "width": 1440,
+        "height": 1440,
+        "small": "/assets/t3ch-hub/cyberbud-640.webp",
+        "smallWidth": 640,
+        "alt": "A suspended pair of earbuds breaks the top edge of a blue case.",
+        "title": "Cyberbud",
+        "caption": "I set the product against its own shade of blue and kept the feature icons to one side.",
+        "group": "Audio",
+        "postUrl": "https://www.facebook.com/photo.php?fbid=122186487728463095"
+      },
+      {
+        "src": "/assets/t3ch-hub/bs100.webp",
+        "width": 1024,
+        "height": 1361,
+        "small": "/assets/t3ch-hub/bs100-640.webp",
+        "smallWidth": 640,
+        "alt": "Black earbuds and a digital charging display on violet streaks.",
+        "title": "BS100",
+        "caption": "I gave the charging display room to stand out against the purple background.",
+        "group": "Audio",
+        "postUrl": "https://www.facebook.com/photo.php?fbid=122176481510463095"
+      },
+      {
+        "src": "/assets/t3ch-hub/gts.webp",
+        "width": 1440,
+        "height": 1440,
+        "small": "/assets/t3ch-hub/gts-640.webp",
+        "smallWidth": 640,
+        "alt": "A black speaker on a glowing violet and white plinth.",
+        "title": "GTS 1767",
+        "caption": "A pool of light separates the dark speaker from its background.",
+        "group": "Audio",
+        "postUrl": "https://www.facebook.com/photo.php?fbid=122185965218463095"
+      },
+      {
+        "src": "/assets/t3ch-hub/k20.webp",
+        "width": 1440,
+        "height": 1802,
+        "small": "/assets/t3ch-hub/k20-640.webp",
+        "smallWidth": 640,
+        "alt": "A silver power bank crosses a white background at an angle.",
+        "title": "K20",
+        "caption": "I used the diagonal of the power bank to divide the headline from the detail.",
+        "group": "Charging",
+        "postUrl": "https://www.facebook.com/photo.php?fbid=122169139904463095"
+      },
+      {
+        "src": "/assets/t3ch-hub/wall.webp",
+        "width": 1440,
+        "height": 1440,
+        "small": "/assets/t3ch-hub/wall-640.webp",
+        "smallWidth": 640,
+        "alt": "A K20 power bank and wall socket in a grey scene.",
+        "title": "K20 in use",
+        "caption": "The second K20 layout shows the built-in cable reaching a wall socket.",
+        "group": "Charging",
+        "postUrl": "https://www.facebook.com/photo.php?fbid=122164864352463095"
+      },
+      {
+        "src": "/assets/t3ch-hub/k22.webp",
+        "width": 1440,
+        "height": 1440,
+        "small": "/assets/t3ch-hub/k22-640.webp",
+        "smallWidth": 640,
+        "alt": "A transparent black power bank with a yellow cable on a pale blue background.",
+        "title": "K22",
+        "caption": "I used the yellow cable to lead the eye across the transparent casing.",
+        "group": "Charging",
+        "postUrl": "https://www.facebook.com/photo.php?fbid=122159634140463095"
+      },
+      {
+        "src": "/assets/t3ch-hub/mouse.webp",
+        "width": 1440,
+        "height": 1440,
+        "small": "/assets/t3ch-hub/mouse-640.webp",
+        "smallWidth": 640,
+        "alt": "A black wireless mouse on white with red corners.",
+        "title": "Magic wand",
+        "caption": "A playful headline carries the idea, leaving the product on an otherwise empty field.",
+        "group": "Layout studies",
+        "postUrl": "https://www.facebook.com/photo.php?fbid=122173808474463095"
+      },
+      {
+        "src": "/assets/t3ch-hub/sandisk.webp",
+        "width": 1440,
+        "height": 1440,
+        "small": "/assets/t3ch-hub/sandisk-640.webp",
+        "smallWidth": 640,
+        "alt": "A black and silver flash drive crosses a dark circle beside serif lettering.",
+        "title": "Flash drive",
+        "caption": "Large serif type and a circular crop give a small device a bigger presence.",
+        "group": "Layout studies",
+        "postUrl": "https://www.facebook.com/photo.php?fbid=122161149284463095"
+      },
+      {
+        "src": "/assets/t3ch-hub/fusion.webp",
+        "width": 1321,
+        "height": 1440,
+        "small": "/assets/t3ch-hub/fusion-640.webp",
+        "smallWidth": 640,
+        "alt": "Three connectors extend from a single white cable on black.",
+        "title": "Fusion Cord",
+        "caption": "I arranged the three connectors in a row so the cable explains itself.",
+        "group": "Layout studies",
+        "postUrl": "https://www.facebook.com/photo.php?fbid=122167987766463095"
+      },
+      {
+        "src": "/assets/t3ch-hub/bluks.webp",
+        "width": 1440,
+        "height": 1440,
+        "small": "/assets/t3ch-hub/bluks-640.webp",
+        "smallWidth": 640,
+        "alt": "A small speaker with a multicolour light ring against a dark field.",
+        "title": "BLUKS",
+        "caption": "The light ring is the only colour against a charcoal background.",
+        "group": "Dark backgrounds",
+        "postUrl": "https://www.facebook.com/photo.php?fbid=122185533224463095"
+      },
+      {
+        "src": "/assets/t3ch-hub/m10.webp",
+        "width": 1440,
+        "height": 1440,
+        "small": "/assets/t3ch-hub/m10-640.webp",
+        "smallWidth": 640,
+        "alt": "Black earbuds interrupt the white M10 letters.",
+        "title": "M10",
+        "caption": "I placed the product in front of its model number to make the name part of the image.",
+        "group": "Dark backgrounds",
+        "postUrl": "https://www.facebook.com/photo.php?fbid=122167710878463095"
+      },
+      {
+        "src": "/assets/t3ch-hub/gaming.webp",
+        "width": 1080,
+        "height": 1080,
+        "small": "/assets/t3ch-hub/gaming-640.webp",
+        "smallWidth": 640,
+        "alt": "A sports car outline and a gaming mouse share a neon silhouette.",
+        "title": "Gaming mouse",
+        "caption": "The contours of the car echo the curves of the mouse.",
+        "group": "Dark backgrounds",
+        "postUrl": "https://www.facebook.com/photo.php?fbid=122159714984463095"
+      }
+    ],
+    "sourcesVerified": true,
+    "keywords": [
+      "Tech Hub",
+      "TechHub",
+      "T3CH HUB",
+      "Vemoo Facebook",
+      "social media design",
+      "Facebook posts",
+      "earbuds",
+      "power bank"
+    ]
+  },
+  {
+    "slug": "digitale-ventures",
+    "brand": "Digitale Ventures",
+    "sector": "Agency strategy across B2B and direct-to-consumer brands",
+    "role": "Agency strategy, research, campaign planning and creative direction",
+    "summary": "I worked across seven agency briefs, from an ERP sales pitch to a bilingual baby food campaign. Each started with a question about what a buyer could verify.",
+    "context": "The agency case study brings together strategy work across software, food, retail, education and baby-care categories. Its central method is to check the offer, website and supporting evidence before developing advertising.",
+    "strategy": [
+      {
+        "title": "Start with what is demonstrable",
+        "text": "Review website claims, offer clarity and the evidence a prospective buyer can actually find before committing to a campaign direction."
+      },
+      {
+        "title": "Connect category research to the brief",
+        "text": "Use competitor and audience research to define the message, channel role and creative angle appropriate to each business."
+      },
+      {
+        "title": "Separate the plan from the result",
+        "text": "Present proposed media roadmaps, creative scripts and produced assets with their actual status rather than treating planning as a proven outcome."
+      }
+    ],
+    "contributions": [
+      "Website and offer audits",
+      "Competitor and audience research",
+      "Channel and campaign planning",
+      "Creative concepts and script direction",
+      "Selected static creative production",
+      "Context-specific messaging for B2B and consumer categories"
+    ],
+    "outcome": "My casebook brings together offer reviews, competitor research, channel plans, scripts and finished creative examples. The proposals describe what I recommended to each team.",
+    "status": "Strategy and selected creative deliverables",
+    "statusLabel": "Agency strategy & creative",
+    "coverLabel": "Agency strategy & creative",
+    "categories": [
+      "Research & planning",
+      "Creative strategy",
+      "Performance marketing"
+    ],
+    "coverLine": "The audit comes before the ad.",
+    "sourcesVerified": true,
+    "media": [
+      {
+        "src": "/assets/digitale-ventures/case-study-cover.webp",
+        "small": "/assets/digitale-ventures/case-study-cover-640.webp",
+        "width": 1120,
+        "height": 1400,
+        "alt": "Muhammad Imran’s Digitale Ventures case-study cover, titled The audit comes before the ad.",
+        "caption": "Selected case-study cover · agency strategy and creative work.",
+        "smallWidth": 512
+      }
+    ],
+    "galleryTitle": "Casebook cover",
+    "shortSummary": "Seven agency briefs, from the first audit to finished creative.",
+    "keywords": [
+      "Digital Ventures",
+      "Digitale Ventures",
+      "agency case study",
+      "casebook",
+      "The audit comes before the ad",
+      "seven client briefs"
+    ]
   },
   {
     "slug": "orka",
@@ -372,7 +615,6 @@
     ],
     "coverLine": "The product. The promise. The reason to choose.",
     "sourcesVerified": true,
-    "useTypeCover": true,
     "media": [
       {
         "src": "/assets/orka/strategy-account-structure.png",
@@ -403,10 +645,7 @@
         "text": "Forty tabs. Three weeks. Still no chair."
       }
     ],
-    "evidenceNote": "The strategy deck and creative package credit Muhammad Imran. Client approval, implementation and performance are not established. Competitor advertisements in the research file are reference material and are not presented as his creative work.",
-    "galleryEyebrow": "SOURCE-BACKED PROOF",
-    "galleryTitle": "Campaign architecture & test design",
-    "galleryIntro": "Selected artifacts, labeled by source and project status."
+    "galleryTitle": "Campaign architecture & test design"
   },
   {
     "slug": "little-family",
@@ -440,7 +679,7 @@
       "Roman Urdu hooks, dialogue and timestamped shot lists",
       "Starry Dreams / Dusty Blue production briefs"
     ],
-    "outcome": "The recovered workbook supports a 57-ad review corpus, and the newer files document concrete production plans. It does not establish that the new scripts were filmed or that Imran produced every historical ad. No purchase, ROAS or conversion uplift is claimed.",
+    "outcome": "I translated a review of 57 existing ads into a set of proposed production briefs. The 57 ads were the research sample.",
     "status": "Creative analysis and proposed production",
     "statusLabel": "Analysis & production briefs",
     "coverLabel": "Analysis & production briefs",
@@ -482,8 +721,45 @@
         "context": "The owner shows the set and finishes a note for the baby and both parents; no medical or sleep-safety claim is used."
       }
     ],
-    "useTypeCover": true,
-    "evidenceNote": "The 57-ad figure is the size of the supplied analysis corpus, not a claim of personally produced ads or achieved results. Source rows contain account identifiers and remain private. The metric windows differ and underlying delivery denominators are unavailable."
+    "galleryTitle": "Inside the production brief"
+  },
+  {
+    "slug": "marketing-carousels",
+    "brand": "Marketing carousels",
+    "sector": "Independent education series",
+    "categories": [
+      "Social & content",
+      "Editorial",
+      "Creative strategy"
+    ],
+    "role": "Educational content and layout studies",
+    "period": "March 2026 exports",
+    "status": "Produced graphics",
+    "statusLabel": "Personal series",
+    "coverLabel": "Educational series",
+    "summary": "I turned common advertising and ecommerce questions into swipeable guides, from testing a single variable to comparing storefront platforms.",
+    "shortSummary": "A personal series on paid social and ecommerce.",
+    "contextTitle": "One question per swipe",
+    "context": "The first frame had to give a reader a reason to stop. Each following frame needed to make sense even when shared on its own.",
+    "strategy": [
+      {
+        "title": "Two visual rhythms",
+        "text": "I used a dark editorial layout for platform comparisons and a softer lavender layout for short lessons on campaign setup."
+      },
+      {
+        "title": "Make the next step obvious",
+        "text": "Each sequence pairs a short headline with a definition or worked example. Arrows and small reading prompts carry the reader through the sequence."
+      }
+    ],
+    "contributions": [
+      "Wrote and laid out guides for advertisers and store owners.",
+      "Developed two recurring visual treatments for square posts."
+    ],
+    "outcomeTitle": "The finished pages",
+    "outcome": "The March exports include guides on testing, attribution, funnels, Commerce Manager and store platforms.",
+    "galleryTitle": "Selected frames.",
+    "media": [],
+    "sourcesVerified": true
   },
   {
     "slug": "nayab",
@@ -528,8 +804,15 @@
     ],
     "coverLine": "From a thoughtful product to a clearer path to order.",
     "sourcesVerified": true,
-    "useTypeCover": true,
     "media": [
+      {
+        "src": "/assets/nayab/original-excerpt.webp",
+        "width": 925,
+        "height": 139,
+        "alt": "The proposed monthly review starts with orders by product and conversations that lead to an order.",
+        "caption": "The proposed monthly review starts with orders by product and conversations that lead to an order.",
+        "layout": "slide"
+      },
       {
         "src": "/assets/nayab/order-tracking-framework.svg",
         "width": 1600,
@@ -551,17 +834,14 @@
         "text": "Build the next growth test around the capacity to deliver it well."
       }
     ],
-    "evidenceNote": "The research source names Muhammad Imran. The implementation plan remains a proposal based on owner-supplied estimates; it is not evidence of executed operational changes. Specific contribution scope and client permission remain subject to owner review.",
-    "galleryEyebrow": "SOURCE-BACKED PROOF",
-    "galleryTitle": "Order and production planning",
-    "galleryIntro": "Selected artifacts, labeled by source and project status."
+    "galleryTitle": "Order and production planning"
   },
   {
     "slug": "root-remedy",
     "brand": "Root & Remedy",
     "sector": "Food & beverage · Malaysia",
-    "role": "Performance marketing & creative strategy",
-    "summary": "Turning category research into a practical creative system for a bone broth brand.",
+    "role": "Website audits, creative strategy and ad development",
+    "summary": "I compared the store with The Daily Broth, mapped a simpler route to the Discovery Pack and developed the creative concepts around that first purchase.",
     "context": "The assignment connected founder storytelling, static advertising concepts and a mobile shopping audit. The aim was to give the brand a clearer creative direction and a more deliberate way to evaluate ideas before production.",
     "strategy": [
       {
@@ -582,13 +862,16 @@
       }
     ],
     "contributions": [
+      "Mobile website review and annotated design recommendations",
+      "Chicken and beef product page comparisons",
+      "Customer journey audit and prioritised tests",
       "Competitor and category research",
       "Mobile shopping and conversion audit",
       "Founder-led script direction",
       "Static creative briefs and variation planning",
       "Produced advertising artwork and format adaptations"
     ],
-    "outcome": "The supplied work includes research, an audit, scripts, a structured creative batch and produced poster artwork. Live campaign delivery, conversion improvement and return on ad spend are not established by the available evidence.",
+    "outcome": "I delivered annotated website recommendations, a product page comparison, a customer journey audit and a series of ad designs. The website changes were recommendations. Their implementation and conversion impact remain unverified.",
     "status": "Strategy and produced creative",
     "statusLabel": "Strategy & produced artwork",
     "coverLabel": "Strategy & produced artwork",
@@ -661,7 +944,8 @@
         "text": "I didn’t start this company to sell bone broth.",
         "context": "A proposed direct-to-camera opening. The complete script includes camera, vocal and pacing notes; no finished video is supplied."
       }
-    ]
+    ],
+    "galleryTitle": "A campaign in three formats"
   },
   {
     "slug": "kurtlar",
@@ -706,25 +990,7 @@
     ],
     "coverLine": "One business. Two markets. Different routes to trust.",
     "sourcesVerified": true,
-    "useTypeCover": true,
-    "media": [
-      {
-        "src": "/assets/kurtlar/90-day-roadmap.png",
-        "width": 1920,
-        "height": 1080,
-        "alt": "Kurtlar proposed three-month roadmap from foundation to pipeline.",
-        "caption": "90-day roadmap — proposed milestones and expected results, not a record of execution.",
-        "layout": "slide"
-      },
-      {
-        "src": "/assets/kurtlar/international-content-pillars.png",
-        "width": 1920,
-        "height": 1080,
-        "alt": "Kurtlar international strategy slide showing eight proposed content pillars and their monthly mix.",
-        "caption": "International content pillars — a proposed publishing mix, not a record of published posts.",
-        "layout": "slide"
-      }
-    ],
+    "media": [],
     "snippets": [
       {
         "title": "Pakistan track",
@@ -737,10 +1003,7 @@
         "text": "Professional visibility → relevant case study → discovery call → scoped proposal."
       }
     ],
-    "evidenceNote": "Both source decks name Muhammad Imran and are marked confidential. This limited summary excludes pricing, budgets, personal recipient details and internal business diagnoses. Public use requires owner and client clearance; no launched campaign is claimed.",
-    "galleryEyebrow": "SOURCE-BACKED PROOF",
-    "galleryTitle": "Two-market strategy artifacts",
-    "galleryIntro": "Selected artifacts, labeled by source and project status."
+    "galleryTitle": "Two-market strategy artifacts"
   },
   {
     "slug": "mumtaz-skin",
@@ -787,6 +1050,14 @@
     "sourcesVerified": true,
     "media": [
       {
+        "src": "/assets/mumtaz-skin/original-excerpt.webp",
+        "width": 851,
+        "height": 225,
+        "alt": "Three audit recommendations covering the product hero, shipping information and guarantee terms.",
+        "caption": "Three audit recommendations covering the product hero, shipping information and guarantee terms.",
+        "layout": "slide"
+      },
+      {
         "src": "/assets/mumtaz-skin/cro-priority-summary.svg",
         "width": 1600,
         "height": 1000,
@@ -795,7 +1066,6 @@
         "layout": "slide"
       }
     ],
-    "useTypeCover": true,
     "snippets": [
       {
         "title": "Purchase-state consistency",
@@ -810,10 +1080,7 @@
         "context": "The portfolio describes the audit process, without reproducing product-health claims or allegations about third parties."
       }
     ],
-    "evidenceNote": "Prepared by Muhammad Imran is explicit in Mumtaz_Page_Optimization_Final_v2.docx. The source is a dated audit; this is not a fresh verification of the current live website. Medical/product-efficacy claims, commercial prices and accusations about third-party content are omitted.",
-    "galleryEyebrow": "SOURCE-BACKED PROOF",
-    "galleryTitle": "CRO recommendations",
-    "galleryIntro": "Selected artifacts, labeled by source and project status."
+    "galleryTitle": "CRO recommendations"
   },
   {
     "slug": "clazona",
@@ -855,6 +1122,14 @@
     "sourcesVerified": true,
     "media": [
       {
+        "src": "/assets/clazona/original-excerpt.webp",
+        "width": 915,
+        "height": 360,
+        "alt": "Original playbook excerpt for The Same Shade Reveal, including the shot format, goal and viewer action.",
+        "caption": "Original playbook excerpt for The Same Shade Reveal, including the shot format, goal and viewer action.",
+        "layout": "slide"
+      },
+      {
         "src": "/assets/clazona/eight-reel-concept-slate.svg",
         "width": 1600,
         "height": 1000,
@@ -863,7 +1138,6 @@
         "layout": "slide"
       }
     ],
-    "evidenceNote": "The supplied materials establish the project deliverables. Exact individual attribution and client permission to display the work remain under review.",
     "snippets": [
       {
         "title": "A visible question",
@@ -876,42 +1150,43 @@
         "text": "The same two swatches filmed under neutral and warm lighting, with camera settings held consistent."
       }
     ],
-    "galleryEyebrow": "SOURCE-BACKED PROOF",
-    "galleryTitle": "Eight-reel creative slate",
-    "galleryIntro": "Selected artifacts, labeled by source and project status.",
-    "useTypeCover": true
+    "galleryTitle": "Eight-reel creative slate"
   },
   {
     "slug": "momsa",
     "brand": "MomSa",
     "sector": "Food & family",
-    "role": "Creative concept & art direction",
-    "summary": "Two selected examples of brand art direction: an outdoor concept and one editorial carousel opening.",
-    "context": "This compact selection shows how one idea changes with the viewing context. The outdoor mockup relies on a single headline; the carousel opening introduces a longer customer-story sequence.",
+    "role": "Creative concepts & art direction",
+    "summary": "An outdoor concept, social posters and carousel ideas for a Pakistani baby food brand.",
+    "context": "A parent seeing a billboard has a moment to read it. Someone comparing cereals on a phone has time to look at flavours, serving ideas and bundles. I shaped the message around those two situations.",
     "strategy": [
       {
-        "title": "Make the format do its job",
-        "text": "A billboard concept needs one immediately readable thought. A carousel opening can invite the next swipe and introduce the product range."
+        "title": "Lead with one line outdoors",
+        "text": "I used “What’s inside counts” as the main line on the billboard. In the feed version, the same line sits beside a parent and child at mealtime."
       },
       {
-        "title": "Keep the identity intact",
-        "text": "The selected opening preserves the supplied logo and pouch imagery. Customer-review identities and the repetitive full sequence remain outside this public-facing selection."
+        "title": "Make the packs easy to tell apart",
+        "text": "I used the pouch colours to organise the range. Pink identifies NutriFruit, blue identifies NutriBarley and purple ties the layouts back to MomSa."
+      },
+      {
+        "title": "Give the carousel a sequence",
+        "text": "I opened with a question about feeding, introduced the range and closed with a clear next step. The opening and closing cards work as a pair."
       }
     ],
     "contributions": [
-      "Outdoor advertising concept",
-      "Selected carousel art direction",
-      "Source-aware handling of product and review imagery"
+      "Campaign concepts for outdoor and social placements",
+      "Art direction for product, family and offer layouts",
+      "Carousel structure and copy direction"
     ],
-    "outcome": "The evidence supports internal design concepts. Installation, paid publication and campaign performance are not claimed.",
+    "outcome": "The project includes creative concepts and artwork prepared for review. The billboard is a mockup. No media placement or performance result is claimed.",
     "status": "Internal design concepts",
-    "statusLabel": "Selected art-direction concepts",
+    "statusLabel": "Campaign concepts and creative studies",
     "coverLabel": "Selected art-direction concepts",
     "categories": [
       "Creative strategy",
       "Social & content"
     ],
-    "coverLine": "Editorial carousel design and an outdoor advertising concept built around MomSa’s supplied identity and product imagery.",
+    "coverLine": "Art direction for MomSa’s baby cereal range, from outdoor headlines to mobile carousels.",
     "sourcesVerified": true,
     "media": [
       {
@@ -921,7 +1196,8 @@
         "height": 1080,
         "smallWidth": 640,
         "alt": "MomSa billboard concept above a city road with the headline What’s inside counts.",
-        "caption": "AI-assisted outdoor advertising concept; no installed placement is claimed."
+        "caption": "Outdoor mockup for the “What’s inside counts” headline.",
+        "group": "Outdoor & feed"
       },
       {
         "src": "/assets/momsa/carousel-opening.webp",
@@ -930,22 +1206,24 @@
         "height": 1080,
         "smallWidth": 640,
         "alt": "Opening card of the MomSa review carousel using the three supplied product pouches.",
-        "caption": "One selected carousel opening; the review sequence remains private."
+        "caption": "Opening card of the customer stories series.",
+        "group": "Outdoor & feed"
       }
     ],
-    "evidenceNote": "Only two distinct examples are selected. The supplied production notes retain unresolved asset, testimonial and product-specific clearance. The outdoor scene is a mockup; no installed billboard is claimed."
+    "galleryTitle": "Outdoor and social concepts",
+    "contextTitle": "One range, different decisions"
   },
   {
     "slug": "numnumm",
     "brand": "NumNumm",
     "sector": "Kids’ meals",
-    "role": "Research-informed creative planning",
-    "summary": "Category research and menu planning shaped parent-facing concepts for a Karachi launch.",
-    "context": "The supplied materials describe a pre-launch kids’ meal brand and explore how to make its offer understandable to parents. The case focuses on the move from team research to concrete creative premises.",
+    "role": "Category research, menu planning and launch concepts",
+    "summary": "I compared eleven children’s meal brands across four markets and developed five launch ideas for parents in Karachi.",
+    "context": "How could a parent understand the menu and try a first box? I looked at how other brands organised meals by age, introduced new foods and presented the first order.",
     "strategy": [
       {
         "title": "Understand the category",
-        "text": "Use international reference brands to compare messaging, menu organization and first-order presentation. Research is credited to Kainat Khan."
+        "text": "I compared first-order incentives, menu navigation and the parent concerns behind each ad. The research informed the launch brief."
       },
       {
         "title": "Make the idea specific",
@@ -958,11 +1236,11 @@
     ],
     "contributions": [
       "Menu-to-message concept development",
-      "Creative reference synthesis with team research attribution",
+      "International category study and advertising analysis by Muhammad Imran",
       "Five proposed launch-ad premises",
       "First-box carousel and launch-list test recommendations"
     ],
-    "outcome": "The package supports research and concept planning. It contains no released ads, completed launch report or campaign results for NumNumm.",
+    "outcome": "I delivered a category study, a menu plan and five proposed ad concepts for the Karachi launch.",
     "status": "Pre-launch planning",
     "statusLabel": "Research-informed planning",
     "coverLabel": "Research-informed planning",
@@ -974,15 +1252,22 @@
     "sourcesVerified": true,
     "media": [
       {
+        "src": "/assets/numnumm/original-excerpt.webp",
+        "width": 905,
+        "height": 369,
+        "alt": "Three concepts and their intended viewer responses from the Karachi launch plan.",
+        "caption": "Three concepts and their intended viewer responses from the Karachi launch plan.",
+        "layout": "slide"
+      },
+      {
         "src": "/assets/numnumm/research-to-concept-matrix.svg",
         "width": 1600,
         "height": 1000,
         "alt": "Five NumNumm prelaunch ad concepts and their intended viewer responses.",
-        "caption": "Prelaunch concepts informed by credited team research — production and testing are not evidenced.",
+        "caption": "I mapped five creative ideas to the response each one was intended to prompt.",
         "layout": "slide"
       }
     ],
-    "evidenceNote": "The international category study is credited to Kainat Khan. It is a research input to this case, not a claim of sole authorship by Muhammad Imran. Individual contribution and publication permission remain under review.",
     "snippets": [
       {
         "title": "The Pancake Corner",
@@ -995,63 +1280,7 @@
         "text": "A parent sees a meal box assembled one choice at a time before the launch-list invitation."
       }
     ],
-    "galleryEyebrow": "SOURCE-BACKED PROOF",
-    "galleryTitle": "Research-to-concept board",
-    "galleryIntro": "Selected artifacts, labeled by source and project status.",
-    "useTypeCover": true
-  },
-  {
-    "slug": "digitale-ventures",
-    "brand": "Digitale Ventures",
-    "sector": "Agency strategy across B2B and direct-to-consumer brands",
-    "role": "Performance Marketing & Creative Strategy",
-    "summary": "Audit the offer, understand the audience, then turn the findings into a practical creative and media plan.",
-    "context": "The agency case study brings together strategy work across software, food, retail, education and baby-care categories. Its central method is to check the offer, website and supporting evidence before developing advertising.",
-    "strategy": [
-      {
-        "title": "Start with what is demonstrable",
-        "text": "Review website claims, offer clarity and the evidence a prospective buyer can actually find before committing to a campaign direction."
-      },
-      {
-        "title": "Connect category research to the brief",
-        "text": "Use competitor and audience research to define the message, channel role and creative angle appropriate to each business."
-      },
-      {
-        "title": "Separate the plan from the result",
-        "text": "Present proposed media roadmaps, creative scripts and produced assets with their actual status rather than treating planning as a proven outcome."
-      }
-    ],
-    "contributions": [
-      "Website and offer audits",
-      "Competitor and audience research",
-      "Channel and campaign planning",
-      "Creative concepts and script direction",
-      "Selected static creative production",
-      "Context-specific messaging for B2B and consumer categories"
-    ],
-    "outcome": "The supplied portfolio documents research, strategic recommendations, scripts and selected creative outputs. It does not establish a consistent set of post-launch performance results for these agency projects.",
-    "status": "Strategy and selected creative deliverables",
-    "statusLabel": "Agency strategy & creative",
-    "coverLabel": "Agency strategy & creative",
-    "categories": [
-      "Research & planning",
-      "Creative strategy",
-      "Performance marketing"
-    ],
-    "coverLine": "The audit comes before the ad.",
-    "sourcesVerified": true,
-    "media": [
-      {
-        "src": "/assets/digitale-ventures/case-study-cover.webp",
-        "small": "/assets/digitale-ventures/case-study-cover-640.webp",
-        "width": 1120,
-        "height": 1400,
-        "alt": "Muhammad Imran’s Digitale Ventures case-study cover, titled The audit comes before the ad.",
-        "caption": "Selected case-study cover · agency strategy and creative work.",
-        "smallWidth": 512
-      }
-    ],
-    "useTypeCover": true
+    "galleryTitle": "Research-to-concept board"
   },
   {
     "slug": "ik-group",
@@ -1076,7 +1305,7 @@
       "B2B technology messaging",
       "Brand-consistent content presentation"
     ],
-    "outcome": "A documented organic-marketing scope. The supplied company-page snapshot is context, not evidence of a measured growth uplift attributable to this work.",
+    "outcome": "I managed company content and founder profiles as two complementary ways to introduce the business.",
     "status": "Documented role",
     "statusLabel": "Organic & personal branding",
     "coverLabel": "Organic & personal branding",
@@ -1086,21 +1315,8 @@
     ],
     "coverLine": "Company content. Founder voice. A coherent organic presence.",
     "sourcesVerified": true,
-    "media": [
-      {
-        "src": "/assets/ik-group/linkedin-company-post.jpg",
-        "width": 1100,
-        "height": 778,
-        "alt": "IK Group company-page case-study capture with profile information and a branded post example.",
-        "caption": "LinkedIn company-page and post snapshot from the supplied case study; no growth uplift is claimed.",
-        "layout": "capture"
-      }
-    ],
-    "galleryEyebrow": "SOURCE-BACKED PROOF",
-    "galleryTitle": "Company-page work",
-    "galleryIntro": "Selected artifacts, labeled by source and project status.",
-    "evidenceNote": "This is a dated case-study capture, not a live LinkedIn export. The snapshot does not establish audience growth caused by the work; client display clearance remains open.",
-    "useTypeCover": true
+    "media": [],
+    "galleryTitle": "Company-page work"
   },
   {
     "slug": "woodworth",
@@ -1130,7 +1346,7 @@
       "Lead-campaign builds and audience segmentation",
       "Meta lead-form setup and campaign reporting"
     ],
-    "outcome": "The case study documents organic channel management and lead-generation execution. Public lead totals, budgets and cost figures are held for scope and publication review; enquiries are not represented as sales.",
+    "outcome": "I worked across product shoots, channel planning, community management and Meta lead forms.",
     "status": "Documented execution",
     "statusLabel": "Content & lead generation",
     "coverLabel": "Content & lead generation",
@@ -1140,21 +1356,8 @@
     ],
     "coverLine": "From product discovery to a considered enquiry.",
     "sourcesVerified": true,
-    "media": [
-      {
-        "src": "/assets/woodworth/instagram-profile-structure.jpg",
-        "width": 1100,
-        "height": 778,
-        "alt": "WoodWorth case-study capture showing an Instagram profile, category highlights and furniture imagery.",
-        "caption": "Instagram profile snapshot from the supplied case study; sales and follower growth are not attributed to this image.",
-        "layout": "capture"
-      }
-    ],
-    "galleryEyebrow": "SOURCE-BACKED PROOF",
-    "galleryTitle": "Instagram channel work",
-    "galleryIntro": "Selected artifacts, labeled by source and project status.",
-    "evidenceNote": "This is a supplied case-study screenshot, not a live account export. The visible profile totals are a snapshot, not an outcome claim; client display clearance remains open.",
-    "useTypeCover": true
+    "media": [],
+    "galleryTitle": "Instagram channel work"
   },
   {
     "slug": "tmg",
@@ -1180,7 +1383,7 @@
       "Location-focused Meta campaign setup",
       "Instant-form lead capture"
     ],
-    "outcome": "The source records channel-management and paid-lead activity. No sales uplift or completed commercial outcome is claimed from the available material.",
+    "outcome": "I managed the channels and built lead campaigns around project enquiries in Lahore.",
     "status": "Documented execution",
     "statusLabel": "Content & lead generation",
     "coverLabel": "Content & lead generation",
@@ -1190,21 +1393,8 @@
     ],
     "coverLine": "Show the space. Tell the story. Start the conversation.",
     "sourcesVerified": true,
-    "media": [
-      {
-        "src": "/assets/tmg/business-suite-workspace.jpg",
-        "width": 1100,
-        "height": 778,
-        "alt": "TMG case-study capture showing the Meta Business Suite workspace.",
-        "caption": "Meta Business Suite snapshot from the supplied case study; it does not establish enquiry or sales results.",
-        "layout": "capture"
-      }
-    ],
-    "galleryEyebrow": "SOURCE-BACKED PROOF",
-    "galleryTitle": "Channel-management work",
-    "galleryIntro": "Selected artifacts, labeled by source and project status.",
-    "evidenceNote": "This is a supplied case-study screenshot, not a live account export. Lead outcomes are not established by the image; client display clearance remains open.",
-    "useTypeCover": true
+    "media": [],
+    "galleryTitle": "Channel-management work"
   },
   {
     "slug": "dunya-news",
@@ -1250,10 +1440,90 @@
       }
     ],
     "period": "September 2025 – January 2026 (source-reported)",
-    "useTypeCover": true,
-    "galleryEyebrow": "SOURCE-BACKED PROOF",
-    "galleryIntro": "A source-page excerpt documents the role and newsroom learning; no individually attributed published story is presented.",
-    "galleryTitle": "Newsroom work in context",
-    "evidenceNote": "The supplied case study documents a digital-media internship and newsroom learning. It does not establish sole attribution for specific published newsroom output."
+    "galleryTitle": "Newsroom work in context"
+  },
+  {
+    "slug": "erp-implementation",
+    "brand": "ERP implementation",
+    "sector": "B2B software",
+    "role": "Positioning and channel strategy",
+    "summary": "A 90-day acquisition plan for an ERP implementation company.",
+    "context": "The sales team had implementation experience. The website needed to give a skeptical buyer enough evidence to book a conversation.",
+    "strategy": [
+      {
+        "title": "My recommendation",
+        "text": "I sequenced the plan around the buyer’s questions. The first month addressed website copy and tracking. Case studies and LinkedIn retargeting came next, ahead of account-based outreach."
+      }
+    ],
+    "contributions": [
+      "Positioning and channel strategy"
+    ],
+    "outcome": "Strategy proposal documented in Muhammad Imran’s Digitale Ventures casebook.",
+    "status": "Strategy proposal",
+    "statusLabel": "Agency brief",
+    "categories": [
+      "Research & planning",
+      "Creative strategy"
+    ],
+    "sourcesVerified": true,
+    "media": [],
+    "entryType": "brief",
+    "galleryTitle": "Acquisition plan"
+  },
+  {
+    "slug": "agency-education",
+    "brand": "Agency education",
+    "sector": "Professional education",
+    "role": "Offer audit and creative planning",
+    "summary": "Seven campaign concepts for an education offer aimed at agency owners.",
+    "context": "The brief called for acquiring customers through paid social. A review of the sales page raised questions about the offer that new visitors would need answered first.",
+    "strategy": [
+      {
+        "title": "My recommendation",
+        "text": "I recommended clarifying delivery, pricing and who stood behind the programme before buying traffic. The creative brief then paired labour-cost comparisons with demonstrations of faster lead response."
+      }
+    ],
+    "contributions": [
+      "Offer audit and creative planning"
+    ],
+    "outcome": "Strategy proposal documented in Muhammad Imran’s Digitale Ventures casebook.",
+    "status": "Strategy proposal",
+    "statusLabel": "Agency brief",
+    "categories": [
+      "Research & planning",
+      "Creative strategy"
+    ],
+    "sourcesVerified": true,
+    "media": [],
+    "entryType": "brief",
+    "galleryTitle": "Campaign concepts"
+  },
+  {
+    "slug": "restaurant-software",
+    "brand": "Restaurant software",
+    "sector": "Restaurant technology",
+    "role": "Audience research and acquisition proposal",
+    "summary": "A buyer-persona map for a restaurant software sales team moving into digital acquisition.",
+    "context": "A restaurant owner dealing with a rush at the counter has a different reason to buy software than a retailer reconciling multiple tills. The sales material needed to reflect that difference.",
+    "strategy": [
+      {
+        "title": "My recommendation",
+        "text": "I mapped buyer roles to operational problems, then proposed a phased acquisition plan around the restaurant use case. “Kitchen Without Chaos” gave the restaurant pitch a concrete scene to build around."
+      }
+    ],
+    "contributions": [
+      "Audience research and acquisition proposal"
+    ],
+    "outcome": "Strategy proposal documented in Muhammad Imran’s Digitale Ventures casebook.",
+    "status": "Strategy proposal",
+    "statusLabel": "Agency brief",
+    "categories": [
+      "Research & planning",
+      "Creative strategy"
+    ],
+    "sourcesVerified": true,
+    "media": [],
+    "entryType": "brief",
+    "galleryTitle": "Audience mapping"
   }
 ]

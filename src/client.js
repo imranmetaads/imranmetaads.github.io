@@ -1,4 +1,9 @@
+import './connect.js';
+import './stories.js';
+import './vemoo.js';
 import './studio.js';
+import './editions.js';
+import './movement.js';
 import Fuse from 'fuse.js';
 import {animate} from 'motion/mini';
 import PhotoSwipeLightbox from 'photoswipe/lightbox';
@@ -36,7 +41,7 @@ $$('[data-save]').forEach(button=>button.addEventListener('click',()=>{
 updateSaved();
 
 let indexPromise;
-const searchOptions={keys:[{name:'brand',weight:3},{name:'categories',weight:2},'summary','sector'],threshold:.34,ignoreLocation:true};
+const searchOptions={keys:[{name:'brand',weight:3},{name:'categories',weight:2},'summary','sector','keywords'],threshold:.34,ignoreLocation:true};
 function loadIndex(){return indexPromise??=fetch(new URL('./search-index.json',import.meta.url)).then(r=>{if(!r.ok)throw new Error('Search unavailable');return r.json();}).then(data=>({data,fuse:new Fuse(data,searchOptions)})).catch(error=>{indexPromise=null;throw error;});}
 const search=$('#work-search');
 if(search){
@@ -78,9 +83,34 @@ document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLower
 searchDialog?.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();searchDialog.close();return;}if(!['ArrowDown','ArrowUp'].includes(e.key))return;const stops=[globalInput,...$$('#global-results a')];let i=stops.indexOf(document.activeElement);if(i<0)return;e.preventDefault();stops[(i+(e.key==='ArrowDown'?1:-1)+stops.length)%stops.length].focus();});
 
 if($('[data-gallery]')){
- const lightbox=new PhotoSwipeLightbox({gallery:'.gallery-grid',children:'a[data-gallery]',pswpModule:()=>import('photoswipe'),bgOpacity:.96,showHideAnimationType:reduced.matches?'none':'fade',arrowPrevTitle:'Previous image',arrowNextTitle:'Next image',closeTitle:'Close gallery',zoomTitle:'Zoom image',padding:{top:54,bottom:96,left:20,right:20}});
+ $$('.enlarge').forEach(button => {
+  button.addEventListener('click', () => button.closest('figure').querySelector('[data-gallery]').click());
+ });
+ let storySource;
+ $$('.story-print[data-enlarge]').forEach(link=>link.addEventListener('click',event=>{
+   if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey)return;
+   const asset=$$('a[data-gallery]').find(a=>a.href===link.href);
+   if(!asset)return;
+   event.preventDefault();
+   storySource=link;
+   link.closest('[data-story]').dispatchEvent(new Event('inspect'));
+   asset.click();
+ }));
+ const lightbox=new PhotoSwipeLightbox({gallery:'.gallery-grid',children:'a[data-gallery]',pswpModule:()=>import('photoswipe'),bgOpacity:.97,secondaryZoomLevel:2,maxZoomLevel:4,showHideAnimationType:reduced.matches?'none':'fade',arrowPrevTitle:'Previous image',arrowNextTitle:'Next image',closeTitle:'Close gallery',zoomTitle:'Zoom image',padding:{top:54,bottom:96,left:20,right:20}});
  lightbox.on('afterInit',()=>{lightbox.pswp.element?.setAttribute('aria-label','Project image gallery');});
  lightbox.on('uiRegister',()=>{lightbox.pswp.ui.registerElement({name:'project-caption',order:9,isButton:false,appendTo:'root',onInit:(el,pswp)=>{pswp.on('change',()=>{el.textContent=pswp.currSlide.data.element?.dataset.caption||'';});}});});
+ lightbox.on('close',()=>{
+  const page=lightbox.pswp.currSlide?.data.element;
+  if(storySource){
+   const source=storySource;
+   storySource=null;
+   lightbox.pswp.options.returnFocus=false;
+   lightbox.pswp.on('destroy',()=>requestAnimationFrame(()=>source.focus({preventScroll:true})));
+  }else if(page?.matches('[data-sheet]')){
+   lightbox.pswp.options.returnFocus=false;
+   lightbox.pswp.on('destroy',()=>requestAnimationFrame(()=>page.dispatchEvent(new CustomEvent('reader-close',{bubbles:true,detail:page}))));
+  }
+ });
  lightbox.init();
 }
 

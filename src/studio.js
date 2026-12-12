@@ -1,51 +1,103 @@
 // Finite, progressive motion. The content and real links work before this loads.
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-const fine = matchMedia('(hover: hover) and (pointer: fine)');
-const deck = document.querySelector('[data-creative-deck]');
-const panels = [...document.querySelectorAll('[data-hero-panel]')];
-const selectors = [...document.querySelectorAll('[data-hero-select]')];
-let current = 0;
-function choose(index) {
-  current = (index + panels.length) % panels.length;
-  panels.forEach((panel, i) => { panel.hidden = i !== current; });
-  selectors.forEach((button, i) => button.setAttribute('aria-pressed', String(i === current)));
-  const position = document.querySelector('.board-position');
-  if (position) position.textContent = `${String(current + 1).padStart(2, '0')} / ${String(panels.length).padStart(2, '0')}`;
-  if (!reduced.matches) {
-    panels[current].getAnimations().forEach(a => a.cancel());
-    panels[current].animate([
-      {opacity: .5, transform: 'translate3d(28px, 12px, 0) rotate(2deg) scale(.97)'},
-      {opacity: 1, transform: 'translate3d(0,0,0) rotate(0) scale(1)'}
-    ], {duration: 520, easing: 'cubic-bezier(.2,.7,.2,1)'});
-  }
-}
-selectors.forEach((button, i) => {
-  button.addEventListener('click', () => choose(i));
-  button.addEventListener('keydown', event => {
-    if (!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
-    event.preventDefault();
-    const next = event.key === 'Home' ? 0 : event.key === 'End' ? panels.length - 1 : current + (event.key === 'ArrowRight' ? 1 : -1);
-    choose(next); selectors[current].focus();
-  });
-});
-if (deck) {
-  let start, swiped = false, frame;
-  deck.addEventListener('pointerdown', e => { if (e.button !== 0) return; start = {x:e.clientX,y:e.clientY}; swiped = false; });
-  deck.addEventListener('pointermove', e => {
-    if (start && Math.abs(e.clientX-start.x)>45 && Math.abs(e.clientX-start.x)>Math.abs(e.clientY-start.y)*1.5) swiped=true;
-    if (start || !fine.matches || reduced.matches || frame) return;
-    frame=requestAnimationFrame(() => {
-      const rect=deck.getBoundingClientRect();
-      deck.style.setProperty('--deck-x',`${(e.clientX-rect.left-rect.width/2)/rect.width*3}deg`);
-      deck.style.setProperty('--deck-y',`${-(e.clientY-rect.top-rect.height/2)/rect.height*3}deg`);
-      frame=null;
+const reel = document.querySelector('[data-reel]');
+if (reel) {
+  const tiles = [...reel.querySelectorAll('a')];
+  const toggle = document.querySelector('[data-play]');
+  let position = 0;
+  let pitch = 0;
+  let frame;
+  let previous = 0;
+  let fling = 0;
+  let drag;
+  let moved = false;
+  let playing = !reduced.matches;
+  let onScreen = true;
+  let hovering = false;
+  const center = Math.floor(tiles.length / 2);
+
+  function paint() {
+    const count = tiles.length;
+    tiles.forEach((tile, index) => {
+      const slot = ((index - position) % count + count) % count - center;
+      const bend = Math.min(1.35, Math.abs(slot * pitch) / (reel.clientWidth * .5));
+      tile.style.transform = 'translate(-50%, -50%) translate(' + (slot * pitch) + 'px,' + (bend ** 2 * pitch * .22) + 'px) rotate(' + (Math.sign(slot) * bend * 7) + 'deg)';
     });
+  }
+  function tick(now) {
+    frame = null;
+    const elapsed = Math.min(40,now - previous);
+    previous = now;
+    if (!onScreen || drag) return;
+    if (Math.abs(fling) > .00001) {
+      position += fling * elapsed;
+      fling *= Math.exp(-elapsed / 180);
+    } else if (playing && !hovering) {
+      position += elapsed / 5400;
+    } else return;
+    paint();
+    start();
+  }
+  function start() {
+    if (!frame && onScreen && !drag) frame = requestAnimationFrame(tick);
+  }
+  function setPlayback(value) {
+    playing = value;
+    toggle.textContent = value ? 'Pause' : 'Play';
+    toggle.setAttribute('aria-label',value ? 'Pause gallery' : 'Play gallery');
+    if (!value) fling = 0;
+    start();
+  }
+  function step(amount) {
+    setPlayback(false);
+    position += amount;
+    paint();
+  }
+  new ResizeObserver(() => {
+    pitch = tiles[0].offsetWidth + (reel.clientWidth < 700 ? 12 : 20);
+    paint();
+  }).observe(reel);
+  new IntersectionObserver(entries => {
+    onScreen = entries[0].isIntersecting;
+    start();
+  }).observe(reel);
+  reel.addEventListener('pointerenter', e => {hovering = e.pointerType === 'mouse';});
+  reel.addEventListener('pointerleave', () => {hovering = false; start();});
+  reel.addEventListener('dragstart', e => e.preventDefault());
+  reel.addEventListener('pointerdown', e => {
+    if (e.button !== 0) return;
+    moved = false;
+    fling = 0;
+    drag = {x:e.clientX, t:e.timeStamp, start:e.clientX};
   });
-  deck.addEventListener('pointerup', e => { if(start && swiped) choose(current+(e.clientX<start.x?1:-1)); start=null; });
-  deck.addEventListener('pointercancel',()=>{start=null;swiped=false;});
-  deck.addEventListener('pointerleave',()=>{start=null;deck.style.removeProperty('--deck-x');deck.style.removeProperty('--deck-y');});
-  deck.addEventListener('click',e=>{if(swiped){e.preventDefault();e.stopPropagation();swiped=false;}},true);
-  if (!reduced.matches) deck.animate([{opacity:.5,translate:'0 24px',rotate:'2deg'},{opacity:1,translate:'0 0',rotate:'0deg'}],{duration:900,easing:'cubic-bezier(.2,.7,.2,1)'});
+  reel.addEventListener('pointermove', e => {
+    if (!drag || !pitch) return;
+    if (!moved && Math.abs(e.clientX - drag.start) < 6) return;
+    moved = true;
+    reel.setPointerCapture(e.pointerId);
+    const delta = (drag.x - e.clientX) / pitch;
+    position += delta;
+    fling = reduced.matches ? 0 : Math.max(-.005,Math.min(.005,delta / Math.max(8,e.timeStamp-drag.t)));
+    drag.x = e.clientX;
+    drag.t = e.timeStamp;
+    paint();
+  });
+  function finishDrag() { drag = null; start(); }
+  reel.addEventListener('pointerup',finishDrag);
+  reel.addEventListener('pointercancel',finishDrag);
+  reel.addEventListener('click',e => { if (moved && e.detail) e.preventDefault(); },true);
+  reel.addEventListener('focusin',e => {
+    if (!e.target.matches(':focus-visible')) return;
+    setPlayback(false);
+    position = tiles.indexOf(e.target) - center;
+    paint();
+  });
+  toggle.addEventListener('click',()=>setPlayback(!playing));
+  document.querySelector('[data-prev]').addEventListener('click',()=>step(-1));
+  document.querySelector('[data-next]').addEventListener('click',()=>step(1));
+  reduced.addEventListener('change',()=>setPlayback(!reduced.matches));
+  reel.classList.add('ready');
+  setPlayback(playing);
 }
 
 document.querySelectorAll('[data-guide]').forEach(guide => {
@@ -73,8 +125,8 @@ if('IntersectionObserver' in window){
     if(!reduced.matches)entry.target.animate([{opacity:.75,transform:'translate3d(0,22px,0)'},{opacity:1,transform:'none'}],{duration:650,easing:'cubic-bezier(.2,.7,.2,1)'});
     observer.unobserve(entry.target);
   });},{threshold:.12});
-  document.querySelectorAll('.featured-grid .project-card,.process-grid article,.guide-section').forEach(el=>observer.observe(el));
+  document.querySelectorAll('.process-grid article,.guide-section').forEach(el=>observer.observe(el));
 }
 reduced.addEventListener('change',()=>{
-  if(reduced.matches){document.getAnimations().forEach(a=>a.cancel());deck?.style.removeProperty('--deck-x');deck?.style.removeProperty('--deck-y');}
+  if(reduced.matches){document.getAnimations().forEach(a=>a.cancel());}
 });

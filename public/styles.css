@@ -1,3 +1,4 @@
+html,body{background:#0b0c10}
 @font-face{font-family:Manrope;src:url('./assets/fonts/manrope.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
 
 :root{--ink:#17191c;--paper:#f5f4f0;--white:#fff;--accent:#a9c7ff;--muted:#60615d;--line:#d4d4cc;--dark-line:#3d403a;--body:Manrope,Arial,sans-serif;--display:Manrope,Arial,sans-serif;--serif:Georgia,serif;--gutter:clamp(22px,5.5vw,100px);--max:1440px;--ease:cubic-bezier(.2,.7,.2,1)}

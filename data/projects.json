@@ -119,8 +119,71 @@
         "alt": "RAYA brand palette showing charcoal, white, brown, dusty blue and muted mauve.",
         "caption": "Selected guideline page 11 — colour system.",
         "smallWidth": 640
+      },
+      {
+        "src": "/assets/by-raya/word-1.webp",
+        "small": "/assets/by-raya/word-1-preview.webp",
+        "smallWidth": 566,
+        "width": 1309,
+        "height": 1851,
+        "title": "The Door",
+        "page": 2,
+        "alt": "By RAYA · The Door, Word document page 2. A seven-scene film script with camera, sound and timing cues.",
+        "caption": "A seven-scene film script with camera, sound and timing cues.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/by-raya/folio-raya-creative-03.webp",
+        "small": "/assets/by-raya/folio-raya-creative-03-sm.webp",
+        "width": 1613,
+        "height": 2280,
+        "smallWidth": 637,
+        "page": 3,
+        "title": "Plans for the Plans",
+        "caption": "A dinner invitation becomes a 20-second comedy about overthinking.",
+        "alt": "By RAYA · Plans for the Plans, page 3. A dinner invitation becomes a 20-second comedy about overthinking.",
+        "layout": "word",
+        "addedDocument": true
+      },
+      {
+        "src": "/assets/by-raya/word-2.webp",
+        "small": "/assets/by-raya/word-2-preview.webp",
+        "smallWidth": 566,
+        "width": 1309,
+        "height": 1851,
+        "title": "Labels",
+        "page": 4,
+        "alt": "By RAYA · Labels, Word document page 4. A 20-second campaign concept built around the words on a sweatshirt.",
+        "caption": "A 20-second campaign concept built around the words on a sweatshirt.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/by-raya/folio-raya-creative-05.webp",
+        "small": "/assets/by-raya/folio-raya-creative-05-sm.webp",
+        "width": 1613,
+        "height": 2280,
+        "smallWidth": 637,
+        "page": 5,
+        "title": "Said Out Loud",
+        "caption": "Four voices share the thoughts behind the collection.",
+        "alt": "By RAYA · Said Out Loud, page 5. Four voices share the thoughts behind the collection.",
+        "layout": "word",
+        "addedDocument": true
+      },
+      {
+        "src": "/assets/by-raya/word-3.webp",
+        "small": "/assets/by-raya/word-3-preview.webp",
+        "smallWidth": 600,
+        "width": 1430,
+        "height": 1851,
+        "title": "Storefront review",
+        "page": 6,
+        "alt": "By RAYA · Storefront review, Word document page 6. My mobile shopping recommendations and the order I proposed for the fixes.",
+        "caption": "My mobile shopping recommendations and the order I proposed for the fixes.",
+        "layout": "word"
       }
     ],
+    "evidenceNote": "The November plan focused on Pakistan. The earlier two-market budgets were proposals.",
     "snippets": [
       {
         "title": "The Door",
@@ -148,7 +211,7 @@
     "brand": "Xcentric",
     "sector": "Paid social and multi-account campaign operations",
     "role": "Social Media Executive · Meta Ads, creative production and reporting",
-    "summary": "I produced placement variants, organised multilingual copy and checked campaign delivery across two Meta accounts.",
+    "summary": "I ran paid social across two Meta accounts, from the build sheets and ad creative to spend reviews and daily client reporting.",
     "context": "I needed to trace each ad back to the language, creative and destination chosen for it. I started each build in Google Sheets and used the same campaign names in Ads Manager and the daily reports.",
     "strategy": [
       {
@@ -172,7 +235,7 @@
       "Daily reporting in Meta and Google Sheets",
       "Cross-checking client-side reporting platforms"
     ],
-    "outcome": "I kept creative versions, ad setup and reporting tied to the same campaign names so the team could trace each variation back to its placement.",
+    "outcome": "The build sheets connect each copy variation to its campaign. The Meta breakdowns and daily logs show how I followed the spend through to reporting.",
     "status": "Documented execution",
     "statusLabel": "Documented campaign execution",
     "coverLabel": "Documented campaign execution",
@@ -182,12 +245,147 @@
     ],
     "coverLine": "Creative versions. Campaign structure. A consistent reporting rhythm.",
     "sourcesVerified": true,
-    "media": [],
+    "media": [
+      {
+        "src": "/assets/xcentric/july-campaign-spend.webp",
+        "width": 1617,
+        "height": 668,
+        "alt": "Campaign spend · July. I sorted campaigns by amount spent, then compared reach, link clicks and cost per result. The date selector shows 1–23 July 2026.",
+        "caption": "I sorted campaigns by amount spent, then compared reach, link clicks and cost per result. The date selector shows 1–23 July 2026.",
+        "title": "Campaign spend · July",
+        "group": "Meta Ads",
+        "layout": "slide",
+        "small": "/assets/xcentric/july-campaign-spend-920.webp",
+        "smallWidth": 920
+      },
+      {
+        "src": "/assets/xcentric/august-campaign-spend.webp",
+        "width": 1152,
+        "height": 460,
+        "alt": "Campaign spend · August. The 1–31 August 2026 view puts delivery status next to clicks, cost per result and spend. I used this view to decide which campaigns needed attention.",
+        "caption": "The 1–31 August 2026 view puts delivery status next to clicks, cost per result and spend. I used this view to decide which campaigns needed attention.",
+        "title": "Campaign spend · August",
+        "group": "Meta Ads",
+        "layout": "slide",
+        "small": "/assets/xcentric/august-campaign-spend-920.webp",
+        "smallWidth": 920
+      },
+      {
+        "src": "/assets/xcentric/august-second-account.webp",
+        "width": 1246,
+        "height": 463,
+        "alt": "A second account · August. I checked attribution settings and delivery alongside spend for 1–31 August 2026. Each row belongs to one campaign.",
+        "caption": "I checked attribution settings and delivery alongside spend for 1–31 August 2026. Each row belongs to one campaign.",
+        "title": "A second account · August",
+        "group": "Meta Ads",
+        "layout": "slide",
+        "small": "/assets/xcentric/august-second-account-920.webp",
+        "smallWidth": 920
+      },
+      {
+        "src": "/assets/xcentric/custom-breakdown.webp",
+        "width": 1799,
+        "height": 890,
+        "alt": "Campaign and ad set breakdown. I grouped ad sets under each campaign to see where the budget went. This report covers 1–23 July 2026.",
+        "caption": "I grouped ad sets under each campaign to see where the budget went. This report covers 1–23 July 2026.",
+        "title": "Campaign and ad set breakdown",
+        "group": "Meta Ads",
+        "layout": "slide",
+        "small": "/assets/xcentric/custom-breakdown-920.webp",
+        "smallWidth": 920
+      },
+      {
+        "src": "/assets/xcentric/copy-build-sheet.webp",
+        "width": 780,
+        "height": 394,
+        "alt": "Copy and localisation. I kept the market, locale and language next to the primary copy options, so the person building each ad could check the pairing.",
+        "caption": "I kept the market, locale and language next to the primary copy options, so the person building each ad could check the pairing.",
+        "title": "Copy and localisation",
+        "group": "Google Sheets",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/xcentric/variants-sheet.webp",
+        "width": 500,
+        "height": 335,
+        "alt": "Testing copy variants. The same row carries two alternate openings for the same topic. I used that structure to prepare copy tests in batches.",
+        "caption": "The same row carries two alternate openings for the same topic. I used that structure to prepare copy tests in batches.",
+        "title": "Testing copy variants",
+        "group": "Google Sheets",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/xcentric/daily-tracker.webp",
+        "width": 740,
+        "height": 468,
+        "alt": "Two sets of July tracking columns from Google Sheets, showing date, status and ad activity.",
+        "caption": "I recorded dates, delivery, impressions and clicks together. These July columns come from the same rows, with campaign identifiers omitted.",
+        "title": "Daily performance log",
+        "group": "Google Sheets",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/xcentric/daily-pacing.webp",
+        "width": 584,
+        "height": 496,
+        "alt": "Daily traffic columns alongside spending percentages in Google Sheets.",
+        "caption": "I compared daily activity with the blue spending column to check budget pacing. Two column ranges from the July sheet are shown side by side.",
+        "title": "Budget pacing",
+        "group": "Google Sheets",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/xcentric/reporting-chart.webp",
+        "width": 1945,
+        "height": 367,
+        "alt": "Client dashboard. I checked trends in the client dashboard against Meta reporting. This chart covers 24 June–24 July 2026.",
+        "caption": "I checked trends in the client dashboard against Meta reporting. This chart covers 24 June–24 July 2026.",
+        "title": "Client dashboard",
+        "group": "Client reporting",
+        "layout": "slide",
+        "small": "/assets/xcentric/reporting-chart-920.webp",
+        "smallWidth": 920
+      },
+      {
+        "src": "/assets/xcentric/publisher-report.webp",
+        "width": 753,
+        "height": 241,
+        "alt": "Publisher reconciliation. The publisher report for 23 July 2026 shows impressions, clicks and searches by category. I used it to check traffic outside Ads Manager.",
+        "caption": "The publisher report for 23 July 2026 shows impressions, clicks and searches by category. I used it to check traffic outside Ads Manager.",
+        "title": "Publisher reconciliation",
+        "group": "Client reporting",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/xcentric/creative-format-variants.webp",
+        "small": "/assets/xcentric/creative-format-variants-640.webp",
+        "width": 1080,
+        "height": 359,
+        "alt": "Three wedding-themed creative thumbnails in vertical and square formats in the supplied Canva library screenshot.",
+        "caption": "I prepared square and vertical wedding creatives for feed, Stories and Reels.",
+        "smallWidth": 640,
+        "group": "Creative",
+        "title": "Placement variants"
+      },
+      {
+        "src": "/assets/xcentric/creative-library-detail.webp",
+        "small": "/assets/xcentric/creative-library-detail-640.webp",
+        "width": 720,
+        "height": 1031,
+        "alt": "Selected automotive and vending-machine creative thumbnails showing multiple versions in a Canva library.",
+        "caption": "I kept successive automotive and vending concepts together in Canva to track each variation.",
+        "smallWidth": 447,
+        "group": "Creative",
+        "title": "Creative versions"
+      }
+    ],
+    "useTypeCover": true,
     "galleryTitle": "Campaigns and reporting",
-    "shortSummary": "From creative production to campaign reporting across two Meta accounts.",
+    "shortSummary": "Campaign spend, ad sets and daily reporting across two Meta accounts.",
     "contextTitle": "Two accounts, one daily routine",
     "approachTitle": "What I checked each day",
-    "outcomeTitle": "A traceable campaign record"
+    "outcomeTitle": "A traceable campaign record",
+    "evidenceNote": "The July and August captures use different date ranges. Each report is shown with its own period."
   },
   {
     "slug": "vemoo",
@@ -238,6 +436,48 @@
     "coverLine": "From brand identity to an AI-assisted website built from scratch.",
     "sourcesVerified": true,
     "media": [
+      {
+        "src": "/assets/vemoo/charge-play.webp",
+        "width": 1795,
+        "height": 649,
+        "alt": "Charge & Play. Vemoo social cover artwork. I paired the charging and audio ranges in one composition.",
+        "caption": "Vemoo social cover artwork. I paired the charging and audio ranges in one composition.",
+        "title": "Charge & Play",
+        "group": "Campaign",
+        "layout": "slide",
+        "small": "/assets/vemoo/charge-play-920.webp",
+        "smallWidth": 920
+      },
+      {
+        "src": "/assets/vemoo/power.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Power. A short benefit line paired with the charging symbol.",
+        "caption": "A short benefit line paired with the charging symbol.",
+        "title": "Power",
+        "group": "Social posts",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/vemoo/audio.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Audio. A light background and waveform distinguish the audio range.",
+        "caption": "A light background and waveform distinguish the audio range.",
+        "title": "Audio",
+        "group": "Social posts",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/vemoo/spotlight.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Product spotlight. A product post showing the identity on a connector concept.",
+        "caption": "A product post showing the identity on a connector concept.",
+        "title": "Product spotlight",
+        "group": "Social posts",
+        "layout": "slide"
+      },
       {
         "src": "/assets/vemoo/packaging-concept.webp",
         "small": "/assets/vemoo/packaging-concept-640.webp",
@@ -291,8 +531,21 @@
         "alt": "Vemoo navy, blue, cyan, violet, pale and white color swatches.",
         "caption": "Palette specification from the supplied guide.",
         "smallWidth": 640
+      },
+      {
+        "src": "/assets/vemoo/word-11.webp",
+        "small": "/assets/vemoo/word-11-preview.webp",
+        "smallWidth": 600,
+        "width": 1430,
+        "height": 1851,
+        "title": "Storefront SEO review",
+        "page": 7,
+        "alt": "Vemoo · Storefront SEO review, Word document page 7. An audit export listing title, content and social preview issues for collection pages. It records the site at the time of review.",
+        "caption": "An audit export listing title, content and social preview issues for collection pages. It records the site at the time of review.",
+        "layout": "word"
       }
     ],
+    "evidenceNote": "AI-generated application imagery is labelled in the gallery. V14 documents the creative process. Website launch status and commercial performance have not been independently verified.",
     "websiteUrl": "https://vemoo.co/",
     "websiteLabel": "Vemoo website",
     "snippets": [
@@ -303,7 +556,16 @@
         "context": "Owner-confirmed website work, with AI assistance explicitly credited."
       }
     ],
-    "galleryTitle": "Identity applications",
+    "video": {
+      "src": "/assets/vemoo/rebrand-film.mp4",
+      "poster": "/assets/vemoo/rebrand-film-poster.jpg",
+      "width": 1080,
+      "height": 1920,
+      "duration": 35,
+      "caption": "I used the transition from the old Tech Hub mark to the new Vemoo wordmark to introduce the rebrand. This silent cut shows the identity in motion.",
+      "description": "A vertical identity film opens with the words “You knew us as” and the Tech Hub mark. Short typographic beats introduce the new identity. Fine construction lines build the Vemoo wordmark, which resolves into navy and blue. A clear “Tech Hub is now Vemoo” composition links the two identities. The sequence then explores logo treatments and cable and packaging mockups before ending on the full Vemoo wordmark. An audio track is present; its content has not been transcribed."
+    },
+    "galleryTitle": "Charge & Play",
     "shortSummary": "A new storefront and brand identity for mobile accessories.",
     "outcomeTitle": "Storefront and brand applications",
     "keywords": [
@@ -350,7 +612,7 @@
       "Reviewed the messaging results separately for each campaign."
     ],
     "outcomeTitle": "A shared reporting window",
-    "outcome": "I designed the product posts and managed separate WhatsApp campaigns for the retailer. The gallery links to the original Facebook posts on the renamed page.",
+    "outcome": "From 1 August through 30 November 2024, Meta recorded 771 conversations started for the WhatsApp campaign and 33 for the P9 Pro Max promotion. The figures count conversation starts. Purchase data was unavailable.",
     "galleryTitle": "Facebook design",
     "media": [
       {
@@ -496,9 +758,37 @@
         "caption": "The contours of the car echo the curves of the mouse.",
         "group": "Dark backgrounds",
         "postUrl": "https://www.facebook.com/photo.php?fbid=122159714984463095"
+      },
+      {
+        "src": "/assets/t3ch-hub/page.webp",
+        "width": 611,
+        "height": 227,
+        "alt": "T3CH HUB’s Facebook cover brings accessories and electronics under one storefront.",
+        "caption": "T3CH HUB’s Facebook cover brings accessories and electronics under one storefront.",
+        "layout": "slide",
+        "group": "Campaign records"
+      },
+      {
+        "src": "/assets/t3ch-hub/campaign-2.webp",
+        "width": 751,
+        "height": 307,
+        "alt": "WhatsApp campaign · 771 messaging conversations started, 1 August–30 November 2024. Costs obscured.",
+        "caption": "WhatsApp campaign · 771 messaging conversations started, 1 August–30 November 2024. Costs obscured.",
+        "layout": "slide",
+        "group": "Campaign records"
+      },
+      {
+        "src": "/assets/t3ch-hub/campaign-3.webp",
+        "width": 728,
+        "height": 307,
+        "alt": "P9 Pro Max headset campaign · 33 messaging conversations started, 1 August–30 November 2024. Costs obscured.",
+        "caption": "P9 Pro Max headset campaign · 33 messaging conversations started, 1 August–30 November 2024. Costs obscured.",
+        "layout": "slide",
+        "group": "Campaign records"
       }
     ],
     "sourcesVerified": true,
+    "evidenceNote": "These figures are for the two named campaigns. They do not measure the individual Facebook designs in the gallery.",
     "keywords": [
       "Tech Hub",
       "TechHub",
@@ -561,7 +851,8 @@
         "smallWidth": 512
       }
     ],
-    "galleryTitle": "Casebook cover",
+    "useTypeCover": true,
+    "galleryTitle": "The agency casebook",
     "shortSummary": "Seven agency briefs, from the first audit to finished creative.",
     "keywords": [
       "Digital Ventures",
@@ -615,6 +906,7 @@
     ],
     "coverLine": "The product. The promise. The reason to choose.",
     "sourcesVerified": true,
+    "useTypeCover": true,
     "media": [
       {
         "src": "/assets/orka/strategy-account-structure.png",
@@ -631,6 +923,30 @@
         "alt": "ORKA Furniture strategy slide showing staged creative signals and purchase evaluation.",
         "caption": "Proposed creative-testing framework — the thresholds are strategy inputs, not validated results.",
         "layout": "slide"
+      },
+      {
+        "src": "/assets/orka/word-9.webp",
+        "small": "/assets/orka/word-9-preview.webp",
+        "smallWidth": 600,
+        "width": 1430,
+        "height": 1851,
+        "title": "What’s Left at 6 P.M.",
+        "page": 4,
+        "alt": "ORKA Furniture · What’s Left at 6 P.M., Word document page 4. A proposed chair campaign with targeting, ad copy and art direction.",
+        "caption": "A proposed chair campaign with targeting, ad copy and art direction.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/orka/word-10.webp",
+        "small": "/assets/orka/word-10-preview.webp",
+        "smallWidth": 600,
+        "width": 1430,
+        "height": 1851,
+        "title": "The showroom test",
+        "page": 5,
+        "alt": "ORKA Furniture · The showroom test, Word document page 5. An alternative concept built around the difference between a showroom visit and a workday.",
+        "caption": "An alternative concept built around the difference between a showroom visit and a workday.",
+        "layout": "word"
       }
     ],
     "snippets": [
@@ -645,7 +961,10 @@
         "text": "Forty tabs. Three weeks. Still no chair."
       }
     ],
-    "galleryTitle": "Campaign architecture & test design"
+    "evidenceNote": "The competitor ads are research references. I used them to develop ORKA’s creative brief.",
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Campaign architecture & test design",
+    "galleryIntro": "Selected artifacts, labeled by source and project status."
   },
   {
     "slug": "little-family",
@@ -679,7 +998,7 @@
       "Roman Urdu hooks, dialogue and timestamped shot lists",
       "Starry Dreams / Dusty Blue production briefs"
     ],
-    "outcome": "I translated a review of 57 existing ads into a set of proposed production briefs. The 57 ads were the research sample.",
+    "outcome": "The recovered workbook supports a 57-ad review corpus, and the newer files document concrete production plans. It does not establish that the new scripts were filmed or that Imran produced every historical ad. No purchase, ROAS or conversion uplift is claimed.",
     "status": "Creative analysis and proposed production",
     "statusLabel": "Analysis & production briefs",
     "coverLabel": "Analysis & production briefs",
@@ -699,6 +1018,56 @@
         "smallWidth": 640,
         "alt": "Excerpt from a Little Family production brief showing the proposed concept Seedha Raho, Photo Hai and its opening hook.",
         "caption": "Production-brief excerpt · proposed visual-comedy test, not a finished advertisement."
+      },
+      {
+        "src": "/assets/little-family/word-7.webp",
+        "small": "/assets/little-family/word-7-preview.webp",
+        "smallWidth": 600,
+        "width": 1430,
+        "height": 1851,
+        "title": "Bedding concepts",
+        "page": 3,
+        "alt": "Little Family · Bedding concepts, Word document page 3. Three proposed videos showing colour, scale and gifting in Roman Urdu.",
+        "caption": "Three proposed videos showing colour, scale and gifting in Roman Urdu.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/little-family/word-8.webp",
+        "small": "/assets/little-family/word-8-preview.webp",
+        "smallWidth": 600,
+        "width": 1430,
+        "height": 1851,
+        "title": "Product demonstrations",
+        "page": 4,
+        "alt": "Little Family · Product demonstrations, Word document page 4. Hooks and shot sequences for the star pattern, full set and mosquito net.",
+        "caption": "Hooks and shot sequences for the star pattern, full set and mosquito net.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/little-family/folio-family-creative-05.webp",
+        "small": "/assets/little-family/folio-family-creative-05-sm.webp",
+        "width": 1762,
+        "height": 2280,
+        "smallWidth": 696,
+        "page": 5,
+        "title": "Carry nest walkthrough",
+        "caption": "A hands-on demonstration to answer a product listing question.",
+        "alt": "Little Family · Carry nest walkthrough, page 5. A hands-on demonstration to answer a product listing question.",
+        "layout": "word",
+        "addedDocument": true
+      },
+      {
+        "src": "/assets/little-family/folio-family-creative-06.webp",
+        "small": "/assets/little-family/folio-family-creative-06-sm.webp",
+        "width": 1762,
+        "height": 2280,
+        "smallWidth": 696,
+        "page": 6,
+        "title": "The 30-second overview",
+        "caption": "A proposed sequence showing the bedding set at a glance.",
+        "alt": "Little Family · The 30-second overview, page 6. A proposed sequence showing the bedding set at a glance.",
+        "layout": "word",
+        "addedDocument": true
       }
     ],
     "snippets": [
@@ -721,6 +1090,8 @@
         "context": "The owner shows the set and finishes a note for the baby and both parents; no medical or sleep-safety claim is used."
       }
     ],
+    "useTypeCover": true,
+    "evidenceNote": "The 57 ads were the research sample. I used them to write new scripts for the team.",
     "galleryTitle": "Inside the production brief"
   },
   {
@@ -732,7 +1103,7 @@
       "Editorial",
       "Creative strategy"
     ],
-    "role": "Educational content and layout studies",
+    "role": "Educational copy and carousel design",
     "period": "March 2026 exports",
     "status": "Produced graphics",
     "statusLabel": "Personal series",
@@ -758,7 +1129,48 @@
     "outcomeTitle": "The finished pages",
     "outcome": "The March exports include guides on testing, attribution, funnels, Commerce Manager and store platforms.",
     "galleryTitle": "Selected frames.",
-    "media": [],
+    "media": [
+      {
+        "src": "/assets/marketing-carousels/guide-1.webp",
+        "width": 1215,
+        "height": 1215,
+        "alt": "A/B testing · A single-variable test explained in a single frame.",
+        "caption": "A/B testing · A single-variable test explained in a single frame.",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/marketing-carousels/guide-2.webp",
+        "width": 1094,
+        "height": 1094,
+        "alt": "Shopify and WooCommerce · The opening card introduces the comparison.",
+        "caption": "Shopify and WooCommerce · The opening card introduces the comparison.",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/marketing-carousels/guide-3.webp",
+        "width": 1094,
+        "height": 1094,
+        "alt": "Commerce Manager · A product catalogue explained in everyday language.",
+        "caption": "Commerce Manager · A product catalogue explained in everyday language.",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/marketing-carousels/guide-4.webp",
+        "width": 1215,
+        "height": 1215,
+        "alt": "The funnel guide opens with the cost of an unclear customer journey.",
+        "caption": "The funnel guide opens with the cost of an unclear customer journey.",
+        "layout": "slide"
+      },
+      {
+        "src": "/assets/marketing-carousels/guide-5.webp",
+        "width": 1215,
+        "height": 1215,
+        "alt": "Ecommerce ads · A worked example of attribution windows.",
+        "caption": "Ecommerce ads · A worked example of attribution windows.",
+        "layout": "slide"
+      }
+    ],
     "sourcesVerified": true
   },
   {
@@ -804,6 +1216,7 @@
     ],
     "coverLine": "From a thoughtful product to a clearer path to order.",
     "sourcesVerified": true,
+    "useTypeCover": true,
     "media": [
       {
         "src": "/assets/nayab/original-excerpt.webp",
@@ -820,6 +1233,18 @@
         "alt": "NAYAB proposed order record and four customer update moments from the growth implementation plan.",
         "caption": "Proposed order workflow — the source plan does not establish that the process was adopted.",
         "layout": "slide"
+      },
+      {
+        "src": "/assets/nayab/word-18.webp",
+        "small": "/assets/nayab/word-18-preview.webp",
+        "smallWidth": 566,
+        "width": 1309,
+        "height": 1851,
+        "title": "Market research",
+        "page": 3,
+        "alt": "NAYAB by Nayab Gohar · Market research, Word document page 3. Competitor positioning, purchase friction and potential growth opportunities.",
+        "caption": "Competitor positioning, purchase friction and potential growth opportunities.",
+        "layout": "word"
       }
     ],
     "snippets": [
@@ -834,7 +1259,10 @@
         "text": "Build the next growth test around the capacity to deliver it well."
       }
     ],
-    "galleryTitle": "Order and production planning"
+    "evidenceNote": "The proposed changes draw on interviews and estimates from the owner.",
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Order and production planning",
+    "galleryIntro": "Selected artifacts, labeled by source and project status."
   },
   {
     "slug": "root-remedy",
@@ -936,6 +1364,99 @@
         "alt": "Vertical Root & Remedy ingredient-led creative on a dark green background.",
         "caption": "Produced format variation — ingredient composition, story.",
         "smallWidth": 360
+      },
+      {
+        "src": "/assets/root-remedy/folio-root-01.webp",
+        "small": "/assets/root-remedy/folio-root-01-sm.webp",
+        "width": 1762,
+        "height": 2280,
+        "smallWidth": 696,
+        "page": 1,
+        "title": "Creative brief",
+        "caption": "The motivations behind the proposed fifteen-ad test.",
+        "alt": "Root & Remedy · Creative brief, page 1. The motivations behind the proposed fifteen-ad test.",
+        "layout": "word",
+        "addedDocument": true
+      },
+      {
+        "src": "/assets/root-remedy/word-4.webp",
+        "small": "/assets/root-remedy/word-4-preview.webp",
+        "smallWidth": 600,
+        "width": 1430,
+        "height": 1851,
+        "title": "Static ad concepts",
+        "page": 2,
+        "alt": "Root & Remedy · Static ad concepts, Word document page 2. Ten ways to frame the product and the audience question behind each one.",
+        "caption": "Ten ways to frame the product and the audience question behind each one.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/root-remedy/folio-root-03.webp",
+        "small": "/assets/root-remedy/folio-root-03-sm.webp",
+        "width": 1762,
+        "height": 2280,
+        "smallWidth": 696,
+        "page": 3,
+        "title": "Video concepts",
+        "caption": "Five video ideas, each with a distinct purpose.",
+        "alt": "Root & Remedy · Video concepts, page 3. Five video ideas, each with a distinct purpose.",
+        "layout": "word",
+        "addedDocument": true
+      },
+      {
+        "src": "/assets/root-remedy/word-5.webp",
+        "small": "/assets/root-remedy/word-5-preview.webp",
+        "smallWidth": 600,
+        "width": 1430,
+        "height": 1851,
+        "title": "Creative testing plan",
+        "page": 4,
+        "alt": "Root & Remedy · Creative testing plan, Word document page 4. How I split the work between still images and video, and what I would measure.",
+        "caption": "How I split the work between still images and video, and what I would measure.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/root-remedy/folio-root-05.webp",
+        "small": "/assets/root-remedy/folio-root-05-sm.webp",
+        "width": 1762,
+        "height": 2280,
+        "smallWidth": 696,
+        "page": 5,
+        "title": "Testing sequence",
+        "caption": "How the first round of ads would inform the next set of variations.",
+        "alt": "Root & Remedy · Testing sequence, page 5. How the first round of ads would inform the next set of variations.",
+        "layout": "word",
+        "addedDocument": true
+      },
+      {
+        "src": "/assets/root-remedy/word-6.webp",
+        "small": "/assets/root-remedy/word-6-preview.webp",
+        "smallWidth": 600,
+        "width": 1430,
+        "height": 1851,
+        "title": "The Coffee Intervention",
+        "page": 1,
+        "alt": "Root & Remedy · The Coffee Intervention, Word document page 1. The premise, opening lines and first scene of a proposed 45-second video.",
+        "caption": "The premise, opening lines and first scene of a proposed 45-second video.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/root-remedy/mobile-review-7.webp",
+        "width": 720,
+        "height": 1560,
+        "title": "Root & Remedy",
+        "caption": "The audited product page shows the desktop layout compressed into a phone screen.",
+        "alt": "The audited product page shows the desktop layout compressed into a phone screen.",
+        "layout": "mobile-audit"
+      },
+      {
+        "src": "/assets/root-remedy/mobile-review-8.webp",
+        "width": 720,
+        "height": 1560,
+        "title": "The Daily Broth",
+        "caption": "The competitor reference uses the full mobile width for one product image.",
+        "alt": "The competitor reference uses the full mobile width for one product image.",
+        "layout": "mobile-audit"
       }
     ],
     "snippets": [
@@ -990,6 +1511,7 @@
     ],
     "coverLine": "One business. Two markets. Different routes to trust.",
     "sourcesVerified": true,
+    "useTypeCover": true,
     "media": [],
     "snippets": [
       {
@@ -1003,7 +1525,10 @@
         "text": "Professional visibility → relevant case study → discovery call → scoped proposal."
       }
     ],
-    "galleryTitle": "Two-market strategy artifacts"
+    "evidenceNote": "I prepared separate proposals for domestic and international audiences.",
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Two-market strategy artifacts",
+    "galleryIntro": "Selected artifacts, labeled by source and project status."
   },
   {
     "slug": "mumtaz-skin",
@@ -1064,8 +1589,46 @@
         "alt": "Selected recommendations from the Mumtaz Skin CRO audit, organized by priority.",
         "caption": "Selected recommendations from the source audit — implementation and conversion impact are not evidenced.",
         "layout": "slide"
+      },
+      {
+        "src": "/assets/mumtaz-skin/word-16.webp",
+        "small": "/assets/mumtaz-skin/word-16-preview.webp",
+        "smallWidth": 600,
+        "width": 1430,
+        "height": 1851,
+        "title": "Product page walkthrough",
+        "page": 4,
+        "alt": "Mumtaz Skin · Product page walkthrough, Word document page 4. My assessment of the first screen and the information a shopper encounters.",
+        "caption": "My assessment of the first screen and the information a shopper encounters.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/mumtaz-skin/word-17.webp",
+        "small": "/assets/mumtaz-skin/word-17-preview.webp",
+        "smallWidth": 600,
+        "width": 1430,
+        "height": 1851,
+        "title": "Priority matrix",
+        "page": 27,
+        "alt": "Mumtaz Skin · Priority matrix, Word document page 27. Proposed fixes ranked by impact, effort and implementation needs.",
+        "caption": "Proposed fixes ranked by impact, effort and implementation needs.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/mumtaz-skin/folio-26-22.webp",
+        "small": "/assets/mumtaz-skin/folio-26-22-sm.webp",
+        "width": 1762,
+        "height": 2280,
+        "smallWidth": 696,
+        "page": 22,
+        "title": "Landing page structure",
+        "caption": "A proposed page sequence organised around the questions shoppers ask.",
+        "alt": "Mumtaz Skin · Landing page structure, page 22. A proposed page sequence organised around the questions shoppers ask.",
+        "layout": "word",
+        "addedDocument": true
       }
     ],
+    "useTypeCover": true,
     "snippets": [
       {
         "title": "Purchase-state consistency",
@@ -1080,7 +1643,10 @@
         "context": "The portfolio describes the audit process, without reproducing product-health claims or allegations about third parties."
       }
     ],
-    "galleryTitle": "CRO recommendations"
+    "evidenceNote": "The audit records the storefront at the time of the review.",
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "CRO recommendations",
+    "galleryIntro": "Selected artifacts, labeled by source and project status."
   },
   {
     "slug": "clazona",
@@ -1136,8 +1702,97 @@
         "alt": "Eight Clazona Beauty reel concepts with proposed durations and production effort.",
         "caption": "Production-planning concepts from the source playbook — filming and publication are not evidenced.",
         "layout": "slide"
+      },
+      {
+        "src": "/assets/clazona/word-14.webp",
+        "small": "/assets/clazona/word-14-preview.webp",
+        "smallWidth": 566,
+        "width": 1309,
+        "height": 1851,
+        "title": "Production playbook",
+        "page": 3,
+        "alt": "Clazona Beauty · Production playbook, Word document page 3. Eight planned reels with their opening lines, formats and intended viewer actions.",
+        "caption": "Eight planned reels with their opening lines, formats and intended viewer actions.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/clazona/word-15.webp",
+        "small": "/assets/clazona/word-15-preview.webp",
+        "smallWidth": 566,
+        "width": 1309,
+        "height": 1851,
+        "title": "The Same Shade Reveal",
+        "page": 4,
+        "alt": "Clazona Beauty · The Same Shade Reveal, Word document page 4. A timed shoot script with dialogue, camera notes and edit cues.",
+        "caption": "A timed shoot script with dialogue, camera notes and edit cues.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/clazona/folio-23-12.webp",
+        "small": "/assets/clazona/folio-23-12-sm.webp",
+        "width": 1613,
+        "height": 2280,
+        "smallWidth": 637,
+        "page": 12,
+        "title": "The Two-Swatch Decision",
+        "caption": "A reel designed to help shoppers choose between similar colours.",
+        "alt": "Clazona Beauty · The Two-Swatch Decision, page 12. A reel designed to help shoppers choose between similar colours.",
+        "layout": "word",
+        "addedDocument": true
+      },
+      {
+        "src": "/assets/clazona/folio-23-14.webp",
+        "small": "/assets/clazona/folio-23-14-sm.webp",
+        "width": 1613,
+        "height": 2280,
+        "smallWidth": 637,
+        "page": 14,
+        "title": "Opening variations",
+        "caption": "Three ways to open a split-screen lip liner test.",
+        "alt": "Clazona Beauty · Opening variations, page 14. Three ways to open a split-screen lip liner test.",
+        "layout": "word",
+        "addedDocument": true
+      },
+      {
+        "src": "/assets/clazona/folio-clazona-02.webp",
+        "small": "/assets/clazona/folio-clazona-02-sm.webp",
+        "width": 1613,
+        "height": 2280,
+        "smallWidth": 637,
+        "page": 2,
+        "title": "Three functions, three looks",
+        "caption": "A lip colour for each event in the bridal shoot plan.",
+        "alt": "Clazona Beauty · Three functions, three looks, page 2. A lip colour for each event in the bridal shoot plan.",
+        "layout": "word",
+        "addedDocument": true
+      },
+      {
+        "src": "/assets/clazona/word-13.webp",
+        "small": "/assets/clazona/word-13-preview.webp",
+        "smallWidth": 566,
+        "width": 1309,
+        "height": 1851,
+        "title": "Bridal reel direction",
+        "page": 3,
+        "alt": "Clazona Beauty · Bridal reel direction, Word document page 3. The closing scenes of a bridal colour demonstration and notes for the shoot.",
+        "caption": "The closing scenes of a bridal colour demonstration and notes for the shoot.",
+        "layout": "word"
+      },
+      {
+        "src": "/assets/clazona/folio-clazona-04.webp",
+        "small": "/assets/clazona/folio-clazona-04-sm.webp",
+        "width": 1613,
+        "height": 2280,
+        "smallWidth": 637,
+        "page": 4,
+        "title": "The Baraat Lip Shade Test",
+        "caption": "A proposed bridal colour comparison for video.",
+        "alt": "Clazona Beauty · The Baraat Lip Shade Test, page 4. A proposed bridal colour comparison for video.",
+        "layout": "word",
+        "addedDocument": true
       }
     ],
+    "evidenceNote": "I developed the creative strategy and shoot scripts through the agency. The scripts describe planned reels.",
     "snippets": [
       {
         "title": "A visible question",
@@ -1150,7 +1805,10 @@
         "text": "The same two swatches filmed under neutral and warm lighting, with camera settings held consistent."
       }
     ],
-    "galleryTitle": "Eight-reel creative slate"
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Eight-reel creative slate",
+    "galleryIntro": "Selected artifacts, labeled by source and project status.",
+    "useTypeCover": true
   },
   {
     "slug": "momsa",
@@ -1190,6 +1848,206 @@
     "sourcesVerified": true,
     "media": [
       {
+        "src": "/assets/momsa/three-pouches.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Three MomSa pouches beside a miniature wooden trolley.",
+        "caption": "One order for all three flavours.",
+        "group": "Posters",
+        "small": "/assets/momsa/three-pouches-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/trust.webp",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Pink NutriFruit poster with a child holding a spoon.",
+        "caption": "The pink pack sets the palette for the entire poster.",
+        "group": "Posters",
+        "small": "/assets/momsa/trust-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/first-food.webp",
+        "width": 1086,
+        "height": 1448,
+        "alt": "A high chair behind the three MomSa cereal pouches.",
+        "caption": "A first meal introduces the full range.",
+        "group": "Posters",
+        "small": "/assets/momsa/first-food-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/urdu-nutrinuts.webp",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Urdu headline beside a purple NutriNuts pouch and bowl.",
+        "caption": "A short Urdu headline leaves the pouch in focus.",
+        "group": "Posters",
+        "small": "/assets/momsa/urdu-nutrinuts-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/urdu-illustration.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "An illustrated mother and child beside a NutriNuts pack.",
+        "caption": "An illustrated take on the Urdu campaign.",
+        "group": "Posters",
+        "small": "/assets/momsa/urdu-illustration-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/urdu-bowl.webp",
+        "width": 1081,
+        "height": 1351,
+        "alt": "An overhead bowl, wooden spoon and pack below Urdu copy.",
+        "caption": "A top-down layout connects the pack to the bowl.",
+        "group": "Posters",
+        "small": "/assets/momsa/urdu-bowl-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/local-range.webp",
+        "width": 1600,
+        "height": 2000,
+        "alt": "Three cereal varieties framed by grains and bold purple lettering.",
+        "caption": "A local alternative to imported cereals.",
+        "group": "Posters",
+        "small": "/assets/momsa/local-range-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/story.webp",
+        "width": 1129,
+        "height": 2000,
+        "alt": "Vertical NutriNuts design with a mother feeding a child.",
+        "caption": "A vertical Story framed by oversized lettering.",
+        "group": "Posters",
+        "small": "/assets/momsa/story-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/family-table.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "A family gathered around a high chair in a pale purple poster.",
+        "caption": "A family scene paired with a short letter.",
+        "group": "Posters",
+        "small": "/assets/momsa/family-table-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/fruit-pair.webp",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Two NutriFruit packs with fruit and pink clouds.",
+        "caption": "NutriFruit twin pack.",
+        "group": "Bundles",
+        "small": "/assets/momsa/fruit-pair-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/barley-pair.webp",
+        "width": 1122,
+        "height": 1402,
+        "alt": "Two blue NutriBarley pouches with grains.",
+        "caption": "NutriBarley twin pack.",
+        "group": "Bundles",
+        "small": "/assets/momsa/barley-pair-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/rotation.webp",
+        "width": 825,
+        "height": 1024,
+        "alt": "Three cereal packs under colour-coded weekday messages.",
+        "caption": "A different flavour for each day.",
+        "group": "Bundles",
+        "small": "/assets/momsa/rotation-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/barley-trio.webp",
+        "width": 825,
+        "height": 1024,
+        "alt": "A pale blue design showing three NutriBarley packs.",
+        "caption": "A three-pack built around stocking up.",
+        "group": "Bundles",
+        "small": "/assets/momsa/barley-trio-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/fruit-trio.webp",
+        "width": 1126,
+        "height": 1397,
+        "alt": "Three pink NutriFruit pouches with a turquoise button.",
+        "caption": "The same offer adapted for NutriFruit.",
+        "group": "Bundles",
+        "small": "/assets/momsa/fruit-trio-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/unsure.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Food containers above the words Still unsure?",
+        "caption": "01 / An opening question.",
+        "group": "Carousel",
+        "small": "/assets/momsa/unsure-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/questions.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "An illustrated mother and child below the headline.",
+        "caption": "02 / The uncertainty around feeding.",
+        "group": "Carousel",
+        "small": "/assets/momsa/questions-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/scratch.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "An illustrated parent holding a child.",
+        "caption": "03 / Reassurance for parents.",
+        "group": "Carousel",
+        "small": "/assets/momsa/scratch-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/meet-momsa.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Three cereal packs against a cloud background.",
+        "caption": "04 / The product reveal.",
+        "group": "Carousel",
+        "small": "/assets/momsa/meet-momsa-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/breakfast.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "A bowl of cereal and a heart-shaped serving dish.",
+        "caption": "05 / Breakfast and snack ideas.",
+        "group": "Carousel",
+        "small": "/assets/momsa/breakfast-640.webp",
+        "smallWidth": 640
+      },
+      {
+        "src": "/assets/momsa/choose.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "A closing message with a pink pouch.",
+        "caption": "06 / An invitation to explore the range.",
+        "group": "Carousel",
+        "small": "/assets/momsa/choose-640.webp",
+        "smallWidth": 640
+      },
+      {
         "src": "/assets/momsa/billboard-concept.webp",
         "small": "/assets/momsa/billboard-concept-640.webp",
         "width": 1080,
@@ -1200,6 +2058,16 @@
         "group": "Outdoor & feed"
       },
       {
+        "src": "/assets/momsa/inside-feed.webp",
+        "width": 1080,
+        "height": 1080,
+        "alt": "A mother and child beside the “What’s inside counts” headline.",
+        "caption": "The same headline adapted for the feed.",
+        "group": "Outdoor & feed",
+        "small": "/assets/momsa/inside-feed-640.webp",
+        "smallWidth": 640
+      },
+      {
         "src": "/assets/momsa/carousel-opening.webp",
         "small": "/assets/momsa/carousel-opening-640.webp",
         "width": 1080,
@@ -1208,9 +2076,32 @@
         "alt": "Opening card of the MomSa review carousel using the three supplied product pouches.",
         "caption": "Opening card of the customer stories series.",
         "group": "Outdoor & feed"
+      },
+      {
+        "src": "/assets/momsa/shop-now.webp",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Three pouches below the words Their stories. Your first step.",
+        "caption": "Closing card with the product range and shop link.",
+        "group": "Outdoor & feed",
+        "small": "/assets/momsa/shop-now-640.webp",
+        "smallWidth": 640
       }
     ],
-    "galleryTitle": "Outdoor and social concepts",
+    "evidenceNote": "The work is shown for creative direction. Offers and product statements appear as written in the original designs.",
+    "galleryTitle": "Campaign artwork",
+    "clips": [
+      {
+        "src": "/assets/momsa/carousel-motion-1.mp4",
+        "title": "Still unsure?",
+        "poster": "/assets/momsa/unsure-640.webp"
+      },
+      {
+        "src": "/assets/momsa/carousel-motion-2.mp4",
+        "title": "Enough questions",
+        "poster": "/assets/momsa/questions-640.webp"
+      }
+    ],
     "contextTitle": "One range, different decisions"
   },
   {
@@ -1266,8 +2157,21 @@
         "alt": "Five NumNumm prelaunch ad concepts and their intended viewer responses.",
         "caption": "I mapped five creative ideas to the response each one was intended to prompt.",
         "layout": "slide"
+      },
+      {
+        "src": "/assets/numnumm/word-20.webp",
+        "small": "/assets/numnumm/word-20-preview.webp",
+        "smallWidth": 600,
+        "width": 1851,
+        "height": 1309,
+        "title": "Karachi launch concepts",
+        "page": 2,
+        "alt": "NumNumm · Karachi launch concepts, Word document page 2. Five creative proposals connecting audience research to a first campaign test.",
+        "caption": "Five creative proposals connecting audience research to a first campaign test.",
+        "layout": "word"
       }
     ],
+    "evidenceNote": "The study and launch concepts are planning work. Campaign results were outside this brief.",
     "snippets": [
       {
         "title": "The Pancake Corner",
@@ -1280,7 +2184,10 @@
         "text": "A parent sees a meal box assembled one choice at a time before the launch-list invitation."
       }
     ],
-    "galleryTitle": "Research-to-concept board"
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Research-to-concept board",
+    "galleryIntro": "Selected artifacts, labeled by source and project status.",
+    "useTypeCover": true
   },
   {
     "slug": "ik-group",
@@ -1305,7 +2212,7 @@
       "B2B technology messaging",
       "Brand-consistent content presentation"
     ],
-    "outcome": "I managed company content and founder profiles as two complementary ways to introduce the business.",
+    "outcome": "A documented organic-marketing scope. The supplied company-page snapshot is context, not evidence of a measured growth uplift attributable to this work.",
     "status": "Documented role",
     "statusLabel": "Organic & personal branding",
     "coverLabel": "Organic & personal branding",
@@ -1315,8 +2222,21 @@
     ],
     "coverLine": "Company content. Founder voice. A coherent organic presence.",
     "sourcesVerified": true,
-    "media": [],
-    "galleryTitle": "Company-page work"
+    "media": [
+      {
+        "src": "/assets/ik-group/channel-excerpt.webp",
+        "width": 388,
+        "height": 214,
+        "alt": "Branded LinkedIn post excerpt from the company page.",
+        "caption": "Branded LinkedIn post excerpt from the company page.",
+        "layout": "slide"
+      }
+    ],
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Company-page work",
+    "galleryIntro": "Selected artifacts, labeled by source and project status.",
+    "evidenceNote": "The LinkedIn capture shows how I presented the company and its projects. It records the channel at one point in time.",
+    "useTypeCover": true
   },
   {
     "slug": "woodworth",
@@ -1346,7 +2266,7 @@
       "Lead-campaign builds and audience segmentation",
       "Meta lead-form setup and campaign reporting"
     ],
-    "outcome": "I worked across product shoots, channel planning, community management and Meta lead forms.",
+    "outcome": "The case study documents organic channel management and lead-generation execution. Public lead totals, budgets and cost figures are held for scope and publication review; enquiries are not represented as sales.",
     "status": "Documented execution",
     "statusLabel": "Content & lead generation",
     "coverLabel": "Content & lead generation",
@@ -1356,8 +2276,21 @@
     ],
     "coverLine": "From product discovery to a considered enquiry.",
     "sourcesVerified": true,
-    "media": [],
-    "galleryTitle": "Instagram channel work"
+    "media": [
+      {
+        "src": "/assets/woodworth/channel-excerpt.webp",
+        "width": 457,
+        "height": 192,
+        "alt": "Instagram profile highlights and furniture feed excerpt from the case study.",
+        "caption": "Instagram profile highlights and furniture feed excerpt from the case study.",
+        "layout": "slide"
+      }
+    ],
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Instagram channel work",
+    "galleryIntro": "Selected artifacts, labeled by source and project status.",
+    "evidenceNote": "The profile captures a single point in the content calendar.",
+    "useTypeCover": true
   },
   {
     "slug": "tmg",
@@ -1383,7 +2316,7 @@
       "Location-focused Meta campaign setup",
       "Instant-form lead capture"
     ],
-    "outcome": "I managed the channels and built lead campaigns around project enquiries in Lahore.",
+    "outcome": "The source records channel-management and paid-lead activity. No sales uplift or completed commercial outcome is claimed from the available material.",
     "status": "Documented execution",
     "statusLabel": "Content & lead generation",
     "coverLabel": "Content & lead generation",
@@ -1393,8 +2326,21 @@
     ],
     "coverLine": "Show the space. Tell the story. Start the conversation.",
     "sourcesVerified": true,
-    "media": [],
-    "galleryTitle": "Channel-management work"
+    "media": [
+      {
+        "src": "/assets/tmg/channel-excerpt.webp",
+        "width": 592,
+        "height": 229,
+        "alt": "Channel workspace showing the connected accounts and publishing controls.",
+        "caption": "Channel workspace showing the connected accounts and publishing controls.",
+        "layout": "slide"
+      }
+    ],
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryTitle": "Channel-management work",
+    "galleryIntro": "Selected artifacts, labeled by source and project status.",
+    "evidenceNote": "The channel view documents the setup. It contains no verified lead totals.",
+    "useTypeCover": true
   },
   {
     "slug": "dunya-news",
@@ -1440,7 +2386,11 @@
       }
     ],
     "period": "September 2025 – January 2026 (source-reported)",
-    "galleryTitle": "Newsroom work in context"
+    "useTypeCover": true,
+    "galleryEyebrow": "SOURCE-BACKED PROOF",
+    "galleryIntro": "A source-page excerpt documents the role and newsroom learning; no individually attributed published story is presented.",
+    "galleryTitle": "Newsroom work in context",
+    "evidenceNote": "This internship covered digital publishing and newsroom workflow."
   },
   {
     "slug": "erp-implementation",
@@ -1466,7 +2416,16 @@
       "Creative strategy"
     ],
     "sourcesVerified": true,
-    "media": [],
+    "media": [
+      {
+        "src": "/assets/erp-implementation/brief-excerpt.webp",
+        "width": 813,
+        "height": 123,
+        "alt": "The three stages from the proposed channel plan, reproduced from page 7.",
+        "caption": "The three stages from the proposed channel plan, reproduced from page 7.",
+        "layout": "slide"
+      }
+    ],
     "entryType": "brief",
     "galleryTitle": "Acquisition plan"
   },
@@ -1494,7 +2453,16 @@
       "Creative strategy"
     ],
     "sourcesVerified": true,
-    "media": [],
+    "media": [
+      {
+        "src": "/assets/agency-education/brief-excerpt.webp",
+        "width": 815,
+        "height": 265,
+        "alt": "Seven proposed creative angles from page 24 of the agency casebook.",
+        "caption": "Seven proposed creative angles from page 24 of the agency casebook.",
+        "layout": "slide"
+      }
+    ],
     "entryType": "brief",
     "galleryTitle": "Campaign concepts"
   },
@@ -1522,7 +2490,16 @@
       "Creative strategy"
     ],
     "sourcesVerified": true,
-    "media": [],
+    "media": [
+      {
+        "src": "/assets/restaurant-software/brief-excerpt.webp",
+        "width": 815,
+        "height": 380,
+        "alt": "Four buyer scenarios from the persona map on page 27.",
+        "caption": "Four buyer scenarios from the persona map on page 27.",
+        "layout": "slide"
+      }
+    ],
     "entryType": "brief",
     "galleryTitle": "Audience mapping"
   }

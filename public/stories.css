@@ -255,12 +255,3 @@
 }
 html:not(.js) .story-zoom{display:none}
 
-
-.case-feature .story-art{height:clamp(250px,28vw,410px);background:radial-gradient(ellipse at 70% 20%,var(--bloom),var(--night));overflow:hidden}
-.story-route b{font-size:clamp(36px,6vw,90px)}
-.story-cover .story-route b{font-size:13cqw}
-.story-art.brand-marketing-carousels .story-route b{font-size:clamp(32px,5vw,78px)}
-.story-cover .story-art.brand-marketing-carousels .story-route b{font-size:13cqw}
-.xc-cover,.reel .tile-xcentric{background:#050918}
-.xc-cover img,.reel .tile-xcentric img{object-fit:contain}
-.cn-fieldwork .cn-fieldwork-art img:only-child{width:100%;object-fit:contain}

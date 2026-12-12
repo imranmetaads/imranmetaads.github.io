@@ -1,8 +1,8 @@
 # Muhammad Imran · Selected work
 
-[Open the portfolio](https://imranmetaads.github.io/)
+[Open the portfolio](https://imranmetaads.github.io/) · [Document library](https://imranmetaads.github.io/work/#document-library)
 
-Public artwork, selected excerpts and project summaries. Interactive illustrations describe project decisions and workflow. Private account records and full client documents are excluded.
+22 projects, campaign reporting, creative galleries, brand guides and case studies. The media directory contains standard TAR archives of the additional web images and silent videos grouped by project. The build extracts each file into its individual URL. Visitors load only the individual assets they need.
 
 ## Local build
 

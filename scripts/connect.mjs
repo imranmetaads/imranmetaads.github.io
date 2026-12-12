@@ -1,7 +1,7 @@
 /** Compact case references for the four supporting pages. */
-export function connect({bySlug, picture, E, release}) {
+export function connect({bySlug, picture, E}) {
   function sample(slug, suffix) {
-    const candidates = (bySlug(slug)?.media || []).filter(item => !release || !item.reviewOnly);
+    const candidates = (bySlug(slug)?.media || []);
     return candidates.find(item => item.src.endsWith(suffix)) || candidates[0];
   }
 
@@ -11,7 +11,7 @@ export function connect({bySlug, picture, E, release}) {
   }
 
   const arrow = '<span class="cn-arrow" aria-hidden="true">↗</span>';
-  const work = (slug, anchor = '') => '/work/' + slug + '/' + (release ? '' : anchor);
+  const work = (slug, anchor = '') => '/work/' + slug + '/' + anchor;
 
   const about = `<div class="cn-profile"><a href="${work('by-raya','#brand-guide')}">
     <span class="cn-profile-pair" aria-hidden="true">${print('by-raya','garment-label.webp')}${print('by-raya','shopping-bag.webp')}</span>
@@ -28,7 +28,7 @@ export function connect({bySlug, picture, E, release}) {
   ).join('')}</section>`;
 
   const experience = `<a class="cn-fieldwork" href="${work('xcentric','#campaign-film')}">
-    <span class="cn-fieldwork-art" aria-hidden="true">${'<img class="cn-art" src="/assets/xcentric/identity.svg" width="1000" height="740" alt="">'}${print('xcentric','creative-library-detail.webp')}</span>
+    <span class="cn-fieldwork-art" aria-hidden="true">${print('xcentric','creative-format-variants.webp')}${print('xcentric','creative-library-detail.webp')}</span>
     <span class="cn-label"><small>Xcentric · Campaign operations</small><strong>How I built and reviewed campaigns.</strong>
     <span>Explore the creative formats, build sheets and campaign reporting.</span></span><span class="cn-play" aria-hidden="true">▶</span></a>`;
 

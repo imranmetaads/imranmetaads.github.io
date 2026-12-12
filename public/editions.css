@@ -190,3 +190,8 @@ body.reading-document .site-header{background:#0b0c10}
  #xcentric-reel .cut-copy strong,#root-remedy-reel .cut-copy strong{font-size:clamp(51px,15vw,90px)}
  .reel-nav a{font-size:13px}
 }
+
+.library-entry{display:flex;align-items:center;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;margin-bottom:clamp(23px,3vw,46px)}
+.library-entry h2{margin:0}
+.library-entry a{display:inline-flex;min-height:46px;align-items:center;color:#abc6ff;font-size:clamp(15px,1.2vw,20px);border-bottom:1px solid #6486c8}
+.library-entry a:hover,.library-entry a:focus-visible{color:white;border-color:currentColor}

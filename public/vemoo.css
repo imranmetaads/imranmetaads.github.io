@@ -47,7 +47,7 @@
  .vm-screen .vm-logo{width:78%}
  .vm-screen .vm-logo div{font-size:2.25cqw;letter-spacing:.29em}
  .vm-scene-2{background:radial-gradient(ellipse at 30% 0%,#173679,transparent 65%),#050c20}
- .vm-scene-2:before{content:'CONNECTOR DESIGN';position:absolute;top:11%;left:0;right:0;text-align:center;letter-spacing:.24em;color:#aac5ff;font-size:12px}
+ .vm-scene-2:before{content:'SOCIAL CAMPAIGN';position:absolute;top:11%;left:0;right:0;text-align:center;letter-spacing:.24em;color:#aac5ff;font-size:12px}
  .vm-scene-1>img,.vm-scene-3>img{object-fit:contain;transform:none}
  .vm-label{bottom:6px;left:8px;font-size:11px}
  .vm-top{font-size:13px}
@@ -81,7 +81,7 @@
  .vm-design strong{font-size:clamp(32px,4.55vw,78px);line-height:1.15;letter-spacing:-.065em;margin:.18em 0}
  .vm-design p{margin:0;font-size:clamp(15px,1.32vw,22px);line-height:1.42;max-width:20em;color:#c9d5f4}
  .vm-palette{height:5px;width:54%;background:linear-gradient(100deg,#2849ff 40%,#269afb 40% 70%,#7cd6ff 70%);margin-top:2vw;transform-origin:left}
- .vm-scene-2 .vm-signal{display:none}
+ .vm-scene-2 .vm-label,.vm-scene-2 .vm-signal{display:none}
 }
 @media(min-width:701px) and (prefers-reduced-motion:no-preference){
  .vm-scene[aria-hidden=false] .vm-design>*{animation:vm-up .7s .14s cubic-bezier(.2,.72,.18,1) both}

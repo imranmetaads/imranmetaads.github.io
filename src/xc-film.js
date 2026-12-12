@@ -3,11 +3,11 @@ const clamp=n=>Math.min(1,Math.max(0,n));
 const land=n=>1-(1-clamp(n))**4;
 const blue='#9ec2ff', mint='#79ffe0', white='#f3f7ff';
 export const scenes=[
- ['Paid social','An illustrated walkthrough of my work across two Meta accounts.','My role','contribution'],
- ['Creative','I adapted the same idea for feed, Stories and Reels.','My approach','approach'],
- ['Copy','I organised copy options by market, language and placement.','My approach','approach'],
- ['Spend','I sorted the campaigns by spend and checked cost per result.','My role','contribution'],
- ['Reporting','I checked the client dashboard against the publisher report.','Delivery','status']
+ ['Paid social.','Creative production and reporting across two Meta accounts.','View all evidence','selected-artifacts'],
+ ['Creative','I adapted the same idea for feed, Stories and Reels.','Open creative','evidence-3'],
+ ['Copy','I organised copy options by market, language and placement.','Open build sheets','evidence-1'],
+ ['Spend','I sorted the campaigns by spend and checked cost per result.','Open Meta Ads','evidence-0'],
+ ['Reporting','I checked the client dashboard against the publisher report.','Open reports','evidence-2']
 ];
 
 export function frame(canvas,images,seconds,mobile=false){
@@ -23,6 +23,16 @@ export function frame(canvas,images,seconds,mobile=false){
  const dot=(x,y,r,color)=>{c.fillStyle=color;c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill()};
  const box=(x,y,w,h,r,color)=>{
    c.fillStyle=color;c.beginPath();c.roundRect(x,y,w,h,r);c.fill();
+ };
+ const artwork=(i,x,y,w,angle=0,delay=0)=>{
+   const img=images[i];if(!img.naturalWidth)return;
+   const height=w*img.naturalHeight/img.naturalWidth;
+   const p=land((u-delay)/.85);
+   c.save();c.translate(x,y+(1-p)*140);c.rotate(angle+(1-p)*.15);
+   c.globalAlpha=p;
+   box(-w/2-6,-height/2-6,w+12,height+12,17,'#5774a7');
+   c.beginPath();c.roundRect(-w/2,-height/2,w,height,12);c.clip();
+   c.drawImage(img,-w/2,-height/2,w,height);c.restore();
  };
  const tag=(str,x,y,accent=blue)=>{
    c.save();c.font='600 27px Manrope';const width=c.measureText(str).width+56;
@@ -71,32 +81,47 @@ export function frame(canvas,images,seconds,mobile=false){
    }
    c.restore();
  } else if(k===1){
-   for(const [i,w,h,label] of [[0,300,300,'1:1'],[1,290,516,'9:16']]){
-     const x=pivot+(i?175:-165),y=cy+Math.sin(u*1.8+i*3)*15;
-     c.save();c.translate(x,y);c.rotate((i?1:-1)*.08*drift);
-     c.scale(.72+.28*land(u/.7),.72+.28*land(u/.7));
-     box(-w/2,-h/2,w,h,22,i?mint:blue);box(-w/2+5,-h/2+5,w-10,h-10,19,'#09172f');
-     for(let j=0;j<9;j++)line(-w*.32,-h*.32+j*8,w*.32,-h*.32+j*8,'#739cfb66',2);
-     text(label,0,37,78,white,600,'center');c.restore();
+   artwork(1,pivot+155-23*drift,cy-35-26*drift,365,-.07+.045*drift,.1);
+   artwork(0,pivot-36+18*drift,cy+125,690,.035-.06*drift,.32);
+   if(u>.69)tag('9:16    /    1:1',pivot-184,cy-70,mint);
+ } else if(k===2){
+   artwork(2,pivot,cy+16,712,-.038+.014*Math.sin(u),.15);
+   ['EN','FR','ES'].forEach((label,i)=>{
+     const z=land((u-.45-i*.15)/.55);
+     c.save();c.translate(pivot-150+150*i,cy-211+(1-z)*72);c.globalAlpha=z;tag(label,0,0,i===1?mint:blue);c.restore();
+   });
+   const progress=clamp((u-.77)/2.8);
+   line(pivot-330,cy+265,pivot-330+655*progress,cy+265,mint,4);
+   dot(pivot-330+655*progress,cy+265,8,mint);
+ } else if(k===3){
+   const w=mobile?780:824;
+   artwork(3,pivot-14,cy,w,0,.03);
+   const z=land((u-.52)/1.1);
+   if(z>0){
+     c.save();c.globalAlpha=z;
+     const x=pivot-14-w*.071;
+     box(x-5,cy-142,w*.081+12,288,5,'#286dff25');
+     c.strokeStyle='#1751fa';c.lineWidth=4;c.strokeRect(x-5,cy-142,w*.081+12,288);
+     line(x+30,cy-144,x+30,cy-219,mint,3);dot(x+30,cy-146,7,'#1742ef');
+     tag('Amount spent',x+30,cy-233,mint);
+     const focus=cy-101+225*clamp((u-1.1)/2.35);
+     box(pivot-14-w/2,focus-8,w,16,4,'#3369ff29');
+     dot(x-15,focus,5,'#003cb7');c.restore();
    }
  } else {
-   const rows=[[],[],['English','French','Spanish'],['Amount spent','Delivery','Cost per result'],['Daily log','Client dashboard','Publisher report']][k];
-   rows.forEach((label,i)=>{
-     const p=land((u-i*.25)/.74),y=cy+(i-1)*144;
-     c.save();c.globalAlpha=p;c.translate((1-p)*125,0);
-     box(pivot-326,y-57,652,112,19,'#0c1834');
-     dot(pivot-269,y,10,i===1?mint:blue);
-     text(label,pivot-224,y+14,42,white);
-     const z=land((u-1-i*.28)/.5);
-     if(z>0){c.globalAlpha=z;line(pivot+230,y,pivot+245,y+15,mint,6);line(pivot+245,y+15,pivot+277,y-18,mint,6)}
-     c.restore();
-   });
+   // Sweep over the original chart pixels. No interpolated results or invented values.
+   const w=mobile?790:845,x=pivot-w/2-12;
+   c.save();c.beginPath();c.rect(x-10,cy-304,(w+20)*land(u/3.3),265);c.clip();
+   artwork(4,pivot-12,cy-151,w,0,0);c.restore();
+   const scan=x+w*land(u/3.3);
+   if(u<3.18)line(scan,cy-246,scan,cy-55,mint,3);
+   artwork(5,pivot-20,cy+128,620,0,.62);
  }
  c.restore();
  const tx=inset+(1-land(u/.68))*(k===0?0:60);
  const baseline=mobile?212:390;
  const titles=['Xcentric','Creative','Copy','Spend','Reporting'];
- const labels=['META ADS   /   02 ACCOUNTS','PLACEMENT VARIANTS','GOOGLE SHEETS','CAMPAIGN CHECKS','REPORTING WORKFLOW'];
+ const labels=['META ADS   /   02 ACCOUNTS','PLACEMENT VARIANTS','GOOGLE SHEETS','META ADS   /   1–23 JUL 2026','DASHBOARD   /   24 JUN–24 JUL 2026'];
  const sub=[['Paid social','in practice.'],['One idea.','Two formats.'],['Three languages.','One build sheet.'],['Campaigns,','row by row.'],['Cross-checking','the numbers.']][k];
  c.save();c.globalAlpha=k===0?1:land(u/.38);
  text(labels[k],tx,baseline-(mobile?112:147),mobile?25:22,blue);
@@ -107,7 +132,7 @@ export function frame(canvas,images,seconds,mobile=false){
  if(!mobile){dot(inset+5,60,6,mint);text('XCENTRIC  /  PAID SOCIAL',inset+24,69,23,white);}
  const y=H-74;
  text('0'+(k+1)+'    /    05',inset,y,25,mint);
- text('Workflow illustration',W-inset,y,25,white,500,'right');
+ text(k===4?'Publisher report  ·  23 Jul 2026':'Muhammad Imran',W-inset,y,25,white,500,'right');
  line(inset,y+30,W-inset,y+30,'#6389bb70',3);
  line(inset,y+30,inset+(W-2*inset)*t/20,y+30,mint,4);
  if(k<4 && u>3.68){

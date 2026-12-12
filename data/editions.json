@@ -1,1 +1,2888 @@
-{}
+{
+  "vemoo": [
+    {
+      "id": "brand-guide",
+      "title": "Brand guidelines",
+      "edition": "Edition 02 · November 2026",
+      "intro": "I used the loop in the wordmark to connect the packaging, social posts and Shopify storefront. The guide also sets out how to distinguish Vemoo cables from accessories made by other brands.",
+      "stops": [
+        [
+          1,
+          "Cover"
+        ],
+        [
+          8,
+          "Logo"
+        ],
+        [
+          15,
+          "Colour"
+        ],
+        [
+          17,
+          "Type"
+        ],
+        [
+          24,
+          "Packaging"
+        ],
+        [
+          26,
+          "Shopify"
+        ],
+        [
+          29,
+          "Social"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/vemoo/folio-brand-guide-01.webp",
+          "small": "/assets/vemoo/folio-brand-guide-01-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 1,
+          "title": "Brand identity",
+          "alt": "Vemoo · Brand guidelines · 01 / Brand identity",
+          "caption": "Vemoo · Brand guidelines · 01 / Brand identity",
+          "medium": "/assets/vemoo/guide-01.webp"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-02.webp",
+          "small": "/assets/vemoo/folio-brand-guide-02-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 2,
+          "title": "Brand promise",
+          "alt": "Vemoo · Brand guidelines · 02 / Brand promise",
+          "caption": "Vemoo · Brand guidelines · 02 / Brand promise"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-03.webp",
+          "small": "/assets/vemoo/folio-brand-guide-03-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 3,
+          "title": "Own brand and resale",
+          "alt": "Vemoo · Brand guidelines · 03 / Own brand and resale",
+          "caption": "Vemoo · Brand guidelines · 03 / Own brand and resale"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-04.webp",
+          "small": "/assets/vemoo/folio-brand-guide-04-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 4,
+          "title": "Five principles",
+          "alt": "Vemoo · Brand guidelines · 04 / Five principles",
+          "caption": "Vemoo · Brand guidelines · 04 / Five principles"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-05.webp",
+          "small": "/assets/vemoo/folio-brand-guide-05-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 5,
+          "title": "Positioning",
+          "alt": "Vemoo · Brand guidelines · 05 / Positioning",
+          "caption": "Vemoo · Brand guidelines · 05 / Positioning"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-06.webp",
+          "small": "/assets/vemoo/folio-brand-guide-06-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 6,
+          "title": "Tone of voice",
+          "alt": "Vemoo · Brand guidelines · 06 / Tone of voice",
+          "caption": "Vemoo · Brand guidelines · 06 / Tone of voice"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-07.webp",
+          "small": "/assets/vemoo/folio-brand-guide-07-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 7,
+          "title": "Product copy",
+          "alt": "Vemoo · Brand guidelines · 07 / Product copy",
+          "caption": "Vemoo · Brand guidelines · 07 / Product copy"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-08.webp",
+          "small": "/assets/vemoo/folio-brand-guide-08-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 8,
+          "title": "Primary wordmark",
+          "alt": "Vemoo · Brand guidelines · 08 / Primary wordmark",
+          "caption": "Vemoo · Brand guidelines · 08 / Primary wordmark"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-09.webp",
+          "small": "/assets/vemoo/folio-brand-guide-09-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 9,
+          "title": "Logo family",
+          "alt": "Vemoo · Brand guidelines · 09 / Logo family",
+          "caption": "Vemoo · Brand guidelines · 09 / Logo family",
+          "medium": "/assets/vemoo/guide-09.webp"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-10.webp",
+          "small": "/assets/vemoo/folio-brand-guide-10-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 10,
+          "title": "Anatomy of the mark",
+          "alt": "Vemoo · Brand guidelines · 10 / Anatomy of the mark",
+          "caption": "Vemoo · Brand guidelines · 10 / Anatomy of the mark"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-11.webp",
+          "small": "/assets/vemoo/folio-brand-guide-11-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 11,
+          "title": "Clear space",
+          "alt": "Vemoo · Brand guidelines · 11 / Clear space",
+          "caption": "Vemoo · Brand guidelines · 11 / Clear space"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-12.webp",
+          "small": "/assets/vemoo/folio-brand-guide-12-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 12,
+          "title": "Minimum sizes",
+          "alt": "Vemoo · Brand guidelines · 12 / Minimum sizes",
+          "caption": "Vemoo · Brand guidelines · 12 / Minimum sizes"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-13.webp",
+          "small": "/assets/vemoo/folio-brand-guide-13-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 13,
+          "title": "Backgrounds",
+          "alt": "Vemoo · Brand guidelines · 13 / Backgrounds",
+          "caption": "Vemoo · Brand guidelines · 13 / Backgrounds"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-14.webp",
+          "small": "/assets/vemoo/folio-brand-guide-14-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 14,
+          "title": "Incorrect usage",
+          "alt": "Vemoo · Brand guidelines · 14 / Incorrect usage",
+          "caption": "Vemoo · Brand guidelines · 14 / Incorrect usage"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-15.webp",
+          "small": "/assets/vemoo/folio-brand-guide-15-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 15,
+          "title": "Colour palette",
+          "alt": "Vemoo · Brand guidelines · 15 / Colour palette",
+          "caption": "Vemoo · Brand guidelines · 15 / Colour palette",
+          "medium": "/assets/vemoo/guide-15.webp"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-16.webp",
+          "small": "/assets/vemoo/folio-brand-guide-16-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 16,
+          "title": "Colour proportions",
+          "alt": "Vemoo · Brand guidelines · 16 / Colour proportions",
+          "caption": "Vemoo · Brand guidelines · 16 / Colour proportions"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-17.webp",
+          "small": "/assets/vemoo/folio-brand-guide-17-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 17,
+          "title": "Typography",
+          "alt": "Vemoo · Brand guidelines · 17 / Typography",
+          "caption": "Vemoo · Brand guidelines · 17 / Typography"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-18.webp",
+          "small": "/assets/vemoo/folio-brand-guide-18-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 18,
+          "title": "Shopify type scale",
+          "alt": "Vemoo · Brand guidelines · 18 / Shopify type scale",
+          "caption": "Vemoo · Brand guidelines · 18 / Shopify type scale"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-19.webp",
+          "small": "/assets/vemoo/folio-brand-guide-19-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 19,
+          "title": "Product photography",
+          "alt": "Vemoo · Brand guidelines · 19 / Product photography",
+          "caption": "Vemoo · Brand guidelines · 19 / Product photography"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-20.webp",
+          "small": "/assets/vemoo/folio-brand-guide-20-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 20,
+          "title": "Image standards",
+          "alt": "Vemoo · Brand guidelines · 20 / Image standards",
+          "caption": "Vemoo · Brand guidelines · 20 / Image standards"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-21.webp",
+          "small": "/assets/vemoo/folio-brand-guide-21-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 21,
+          "title": "Loop motif and icons",
+          "alt": "Vemoo · Brand guidelines · 21 / Loop motif and icons",
+          "caption": "Vemoo · Brand guidelines · 21 / Loop motif and icons"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-22.webp",
+          "small": "/assets/vemoo/folio-brand-guide-22-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 22,
+          "title": "Naming products",
+          "alt": "Vemoo · Brand guidelines · 22 / Naming products",
+          "caption": "Vemoo · Brand guidelines · 22 / Naming products"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-23.webp",
+          "small": "/assets/vemoo/folio-brand-guide-23-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 23,
+          "title": "Maker and seller",
+          "alt": "Vemoo · Brand guidelines · 23 / Maker and seller",
+          "caption": "Vemoo · Brand guidelines · 23 / Maker and seller"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-24.webp",
+          "small": "/assets/vemoo/folio-brand-guide-24-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 24,
+          "title": "Cable packaging",
+          "alt": "Vemoo · Brand guidelines · 24 / Cable packaging",
+          "caption": "Vemoo · Brand guidelines · 24 / Cable packaging"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-25.webp",
+          "small": "/assets/vemoo/folio-brand-guide-25-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 25,
+          "title": "Product markings",
+          "alt": "Vemoo · Brand guidelines · 25 / Product markings",
+          "caption": "Vemoo · Brand guidelines · 25 / Product markings"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-26.webp",
+          "small": "/assets/vemoo/folio-brand-guide-26-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 26,
+          "title": "Storefront header",
+          "alt": "Vemoo · Brand guidelines · 26 / Storefront header",
+          "caption": "Vemoo · Brand guidelines · 26 / Storefront header"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-27.webp",
+          "small": "/assets/vemoo/folio-brand-guide-27-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 27,
+          "title": "Product page",
+          "alt": "Vemoo · Brand guidelines · 27 / Product page",
+          "caption": "Vemoo · Brand guidelines · 27 / Product page"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-28.webp",
+          "small": "/assets/vemoo/folio-brand-guide-28-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 28,
+          "title": "Campaign banners",
+          "alt": "Vemoo · Brand guidelines · 28 / Campaign banners",
+          "caption": "Vemoo · Brand guidelines · 28 / Campaign banners"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-29.webp",
+          "small": "/assets/vemoo/folio-brand-guide-29-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 29,
+          "title": "Social posts",
+          "alt": "Vemoo · Brand guidelines · 29 / Social posts",
+          "caption": "Vemoo · Brand guidelines · 29 / Social posts"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-30.webp",
+          "small": "/assets/vemoo/folio-brand-guide-30-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 30,
+          "title": "Stories and avatars",
+          "alt": "Vemoo · Brand guidelines · 30 / Stories and avatars",
+          "caption": "Vemoo · Brand guidelines · 30 / Stories and avatars"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-31.webp",
+          "small": "/assets/vemoo/folio-brand-guide-31-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 31,
+          "title": "Production files",
+          "alt": "Vemoo · Brand guidelines · 31 / Production files",
+          "caption": "Vemoo · Brand guidelines · 31 / Production files"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-32.webp",
+          "small": "/assets/vemoo/folio-brand-guide-32-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 32,
+          "title": "Quality checks",
+          "alt": "Vemoo · Brand guidelines · 32 / Quality checks",
+          "caption": "Vemoo · Brand guidelines · 32 / Quality checks"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-33.webp",
+          "small": "/assets/vemoo/folio-brand-guide-33-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 33,
+          "title": "Identity at a glance",
+          "alt": "Vemoo · Brand guidelines · 33 / Identity at a glance",
+          "caption": "Vemoo · Brand guidelines · 33 / Identity at a glance"
+        },
+        {
+          "src": "/assets/vemoo/folio-brand-guide-34.webp",
+          "small": "/assets/vemoo/folio-brand-guide-34-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 34,
+          "title": "Closing mark",
+          "alt": "Vemoo · Brand guidelines · 34 / Closing mark",
+          "caption": "Vemoo · Brand guidelines · 34 / Closing mark"
+        }
+      ]
+    },
+    {
+      "id": "applications",
+      "title": "Application studies",
+      "edition": "Concept presentation",
+      "intro": "The first three pages show how the mark fits a box, a connector and a bag. The last three are AI-generated mockups of those concepts.",
+      "stops": [
+        [
+          1,
+          "Box"
+        ],
+        [
+          2,
+          "Connector"
+        ],
+        [
+          3,
+          "Bag"
+        ],
+        [
+          4,
+          "Mockups"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/vemoo/folio-applications-01.webp",
+          "small": "/assets/vemoo/folio-applications-01-sm.webp",
+          "width": 2280,
+          "height": 1597,
+          "smallWidth": 800,
+          "page": 1,
+          "title": "Packaging artwork",
+          "alt": "Vemoo · Application studies · 01 / Packaging artwork",
+          "caption": "Vemoo · Application studies · 01 / Packaging artwork"
+        },
+        {
+          "src": "/assets/vemoo/folio-applications-02.webp",
+          "small": "/assets/vemoo/folio-applications-02-sm.webp",
+          "width": 2280,
+          "height": 1597,
+          "smallWidth": 800,
+          "page": 2,
+          "title": "Connector marking",
+          "alt": "Vemoo · Application studies · 02 / Connector marking",
+          "caption": "Vemoo · Application studies · 02 / Connector marking"
+        },
+        {
+          "src": "/assets/vemoo/folio-applications-03.webp",
+          "small": "/assets/vemoo/folio-applications-03-sm.webp",
+          "width": 2280,
+          "height": 1597,
+          "smallWidth": 800,
+          "page": 3,
+          "title": "Retail bag artwork",
+          "alt": "Vemoo · Application studies · 03 / Retail bag artwork",
+          "caption": "Vemoo · Application studies · 03 / Retail bag artwork"
+        },
+        {
+          "src": "/assets/vemoo/folio-applications-04.webp",
+          "small": "/assets/vemoo/folio-applications-04-sm.webp",
+          "width": 2280,
+          "height": 1703,
+          "smallWidth": 800,
+          "page": 4,
+          "title": "Packaging mockup",
+          "alt": "Vemoo · Application studies · 04 / Packaging mockup · AI-generated concept",
+          "caption": "Vemoo · Application studies · 04 / Packaging mockup · AI-generated concept"
+        },
+        {
+          "src": "/assets/vemoo/folio-applications-05.webp",
+          "small": "/assets/vemoo/folio-applications-05-sm.webp",
+          "width": 2280,
+          "height": 1703,
+          "smallWidth": 800,
+          "page": 5,
+          "title": "Connector mockup",
+          "alt": "Vemoo · Application studies · 05 / Connector mockup · AI-generated concept",
+          "caption": "Vemoo · Application studies · 05 / Connector mockup · AI-generated concept"
+        },
+        {
+          "src": "/assets/vemoo/folio-applications-06.webp",
+          "small": "/assets/vemoo/folio-applications-06-sm.webp",
+          "width": 2280,
+          "height": 1703,
+          "smallWidth": 800,
+          "page": 6,
+          "title": "Bag mockup",
+          "alt": "Vemoo · Application studies · 06 / Bag mockup · AI-generated concept",
+          "caption": "Vemoo · Application studies · 06 / Bag mockup · AI-generated concept"
+        }
+      ]
+    }
+  ],
+  "by-raya": [
+    {
+      "id": "brand-guide",
+      "title": "Brand guidelines",
+      "edition": "Edition 01",
+      "intro": "I paired a consistent wordmark with a different accent colour for each collection. The guide takes that idea from campaign photography to garment labels.",
+      "stops": [
+        [
+          1,
+          "Cover"
+        ],
+        [
+          3,
+          "Collections"
+        ],
+        [
+          5,
+          "Logo"
+        ],
+        [
+          11,
+          "Colour"
+        ],
+        [
+          17,
+          "Images"
+        ],
+        [
+          19,
+          "Social"
+        ],
+        [
+          21,
+          "Packaging"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/by-raya/folio-brand-guide-01.webp",
+          "small": "/assets/by-raya/folio-brand-guide-01-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 1,
+          "title": "Identity",
+          "alt": "By RAYA · Brand guidelines · 01 / Identity",
+          "caption": "By RAYA · Brand guidelines · 01 / Identity"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-02.webp",
+          "small": "/assets/by-raya/folio-brand-guide-02-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 2,
+          "title": "Introduction",
+          "alt": "By RAYA · Brand guidelines · 02 / Introduction",
+          "caption": "By RAYA · Brand guidelines · 02 / Introduction"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-03.webp",
+          "small": "/assets/by-raya/folio-brand-guide-03-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 3,
+          "title": "Collection architecture",
+          "alt": "By RAYA · Brand guidelines · 03 / Collection architecture",
+          "caption": "By RAYA · Brand guidelines · 03 / Collection architecture",
+          "medium": "/assets/by-raya/guide-architecture.webp"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-04.webp",
+          "small": "/assets/by-raya/folio-brand-guide-04-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 4,
+          "title": "Principles",
+          "alt": "By RAYA · Brand guidelines · 04 / Principles",
+          "caption": "By RAYA · Brand guidelines · 04 / Principles"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-05.webp",
+          "small": "/assets/by-raya/folio-brand-guide-05-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 5,
+          "title": "Wordmark",
+          "alt": "By RAYA · Brand guidelines · 05 / Wordmark",
+          "caption": "By RAYA · Brand guidelines · 05 / Wordmark"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-06.webp",
+          "small": "/assets/by-raya/folio-brand-guide-06-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 6,
+          "title": "Logo family",
+          "alt": "By RAYA · Brand guidelines · 06 / Logo family",
+          "caption": "By RAYA · Brand guidelines · 06 / Logo family"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-07.webp",
+          "small": "/assets/by-raya/folio-brand-guide-07-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 7,
+          "title": "Clear space",
+          "alt": "By RAYA · Brand guidelines · 07 / Clear space",
+          "caption": "By RAYA · Brand guidelines · 07 / Clear space"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-08.webp",
+          "small": "/assets/by-raya/folio-brand-guide-08-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 8,
+          "title": "Minimum sizes",
+          "alt": "By RAYA · Brand guidelines · 08 / Minimum sizes",
+          "caption": "By RAYA · Brand guidelines · 08 / Minimum sizes"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-09.webp",
+          "small": "/assets/by-raya/folio-brand-guide-09-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 9,
+          "title": "Logo applications",
+          "alt": "By RAYA · Brand guidelines · 09 / Logo applications",
+          "caption": "By RAYA · Brand guidelines · 09 / Logo applications"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-10.webp",
+          "small": "/assets/by-raya/folio-brand-guide-10-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 10,
+          "title": "Misuse",
+          "alt": "By RAYA · Brand guidelines · 10 / Misuse",
+          "caption": "By RAYA · Brand guidelines · 10 / Misuse"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-11.webp",
+          "small": "/assets/by-raya/folio-brand-guide-11-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 11,
+          "title": "Colour palette",
+          "alt": "By RAYA · Brand guidelines · 11 / Colour palette",
+          "caption": "By RAYA · Brand guidelines · 11 / Colour palette",
+          "medium": "/assets/by-raya/guide-colour.webp"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-12.webp",
+          "small": "/assets/by-raya/folio-brand-guide-12-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 12,
+          "title": "Colour hierarchy",
+          "alt": "By RAYA · Brand guidelines · 12 / Colour hierarchy",
+          "caption": "By RAYA · Brand guidelines · 12 / Colour hierarchy"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-13.webp",
+          "small": "/assets/by-raya/folio-brand-guide-13-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 13,
+          "title": "Typefaces",
+          "alt": "By RAYA · Brand guidelines · 13 / Typefaces",
+          "caption": "By RAYA · Brand guidelines · 13 / Typefaces"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-14.webp",
+          "small": "/assets/by-raya/folio-brand-guide-14-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 14,
+          "title": "Type scale",
+          "alt": "By RAYA · Brand guidelines · 14 / Type scale",
+          "caption": "By RAYA · Brand guidelines · 14 / Type scale"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-15.webp",
+          "small": "/assets/by-raya/folio-brand-guide-15-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 15,
+          "title": "Graphic language",
+          "alt": "By RAYA · Brand guidelines · 15 / Graphic language",
+          "caption": "By RAYA · Brand guidelines · 15 / Graphic language"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-16.webp",
+          "small": "/assets/by-raya/folio-brand-guide-16-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 16,
+          "title": "Layout grid",
+          "alt": "By RAYA · Brand guidelines · 16 / Layout grid",
+          "caption": "By RAYA · Brand guidelines · 16 / Layout grid"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-17.webp",
+          "small": "/assets/by-raya/folio-brand-guide-17-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 17,
+          "title": "Photography",
+          "alt": "By RAYA · Brand guidelines · 17 / Photography",
+          "caption": "By RAYA · Brand guidelines · 17 / Photography"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-18.webp",
+          "small": "/assets/by-raya/folio-brand-guide-18-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 18,
+          "title": "Image selection",
+          "alt": "By RAYA · Brand guidelines · 18 / Image selection",
+          "caption": "By RAYA · Brand guidelines · 18 / Image selection"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-19.webp",
+          "small": "/assets/by-raya/folio-brand-guide-19-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 19,
+          "title": "Social identity",
+          "alt": "By RAYA · Brand guidelines · 19 / Social identity",
+          "caption": "By RAYA · Brand guidelines · 19 / Social identity"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-20.webp",
+          "small": "/assets/by-raya/folio-brand-guide-20-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 20,
+          "title": "Story layouts",
+          "alt": "By RAYA · Brand guidelines · 20 / Story layouts",
+          "caption": "By RAYA · Brand guidelines · 20 / Story layouts"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-21.webp",
+          "small": "/assets/by-raya/folio-brand-guide-21-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 21,
+          "title": "Packaging",
+          "alt": "By RAYA · Brand guidelines · 21 / Packaging",
+          "caption": "By RAYA · Brand guidelines · 21 / Packaging"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-22.webp",
+          "small": "/assets/by-raya/folio-brand-guide-22-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 22,
+          "title": "Production details",
+          "alt": "By RAYA · Brand guidelines · 22 / Production details",
+          "caption": "By RAYA · Brand guidelines · 22 / Production details"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-23.webp",
+          "small": "/assets/by-raya/folio-brand-guide-23-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 23,
+          "title": "Preflight checklist",
+          "alt": "By RAYA · Brand guidelines · 23 / Preflight checklist",
+          "caption": "By RAYA · Brand guidelines · 23 / Preflight checklist"
+        },
+        {
+          "src": "/assets/by-raya/folio-brand-guide-24.webp",
+          "small": "/assets/by-raya/folio-brand-guide-24-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 24,
+          "title": "Closing statement",
+          "alt": "By RAYA · Brand guidelines · 24 / Closing statement",
+          "caption": "By RAYA · Brand guidelines · 24 / Closing statement"
+        }
+      ]
+    }
+  ],
+  "t3ch-hub": [
+    {
+      "id": "case-study",
+      "title": "T3CH HUB case study",
+      "edition": "6 September 2026 · Portfolio edition",
+      "intro": "I designed product ads that brought shoppers into WhatsApp. Two campaigns recorded 804 conversation starts from 1 August to 30 November 2024. The dashboard captures below show each campaign separately.",
+      "stops": [
+        [
+          1,
+          "Cover"
+        ],
+        [
+          2,
+          "Brief"
+        ],
+        [
+          3,
+          "Strategy"
+        ],
+        [
+          5,
+          "Results"
+        ],
+        [
+          6,
+          "Journey"
+        ],
+        [
+          8,
+          "Summary"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/t3ch-hub/edition-case-study-01.webp",
+          "small": "/assets/t3ch-hub/edition-case-study-01-sm.webp",
+          "width": 1620,
+          "height": 2025,
+          "smallWidth": 800,
+          "page": 1,
+          "title": "Performance marketing",
+          "caption": "T3CH HUB · Performance marketing · 01 / 09 · Muhammad Imran",
+          "alt": "T3CH HUB · Performance marketing · 01 / 09 · Muhammad Imran"
+        },
+        {
+          "src": "/assets/t3ch-hub/edition-case-study-02.webp",
+          "small": "/assets/t3ch-hub/edition-case-study-02-sm.webp",
+          "width": 1080,
+          "height": 1350,
+          "smallWidth": 800,
+          "page": 2,
+          "title": "The challenge",
+          "caption": "T3CH HUB · The challenge · 02 / 09 · Muhammad Imran",
+          "alt": "T3CH HUB · The challenge · 02 / 09 · Muhammad Imran"
+        },
+        {
+          "src": "/assets/t3ch-hub/edition-case-study-03.webp",
+          "small": "/assets/t3ch-hub/edition-case-study-03-sm.webp",
+          "width": 1620,
+          "height": 2025,
+          "smallWidth": 800,
+          "page": 3,
+          "title": "WhatsApp strategy",
+          "caption": "T3CH HUB · WhatsApp strategy · 03 / 09 · Muhammad Imran",
+          "alt": "T3CH HUB · WhatsApp strategy · 03 / 09 · Muhammad Imran"
+        },
+        {
+          "src": "/assets/t3ch-hub/edition-case-study-04.webp",
+          "small": "/assets/t3ch-hub/edition-case-study-04-sm.webp",
+          "width": 1620,
+          "height": 2025,
+          "smallWidth": 800,
+          "page": 4,
+          "title": "Campaign scope",
+          "caption": "T3CH HUB · Campaign scope · 04 / 09 · Muhammad Imran",
+          "alt": "T3CH HUB · Campaign scope · 04 / 09 · Muhammad Imran"
+        },
+        {
+          "src": "/assets/t3ch-hub/edition-case-study-05.webp",
+          "small": "/assets/t3ch-hub/edition-case-study-05-sm.webp",
+          "width": 1620,
+          "height": 2025,
+          "smallWidth": 800,
+          "page": 5,
+          "title": "Messaging results",
+          "caption": "T3CH HUB · Messaging results · 05 / 09 · Muhammad Imran",
+          "alt": "T3CH HUB · Messaging results · 05 / 09 · Muhammad Imran"
+        },
+        {
+          "src": "/assets/t3ch-hub/edition-case-study-06.webp",
+          "small": "/assets/t3ch-hub/edition-case-study-06-sm.webp",
+          "width": 1080,
+          "height": 1350,
+          "smallWidth": 800,
+          "page": 6,
+          "title": "The customer journey",
+          "caption": "T3CH HUB · The customer journey · 06 / 09 · Muhammad Imran",
+          "alt": "T3CH HUB · The customer journey · 06 / 09 · Muhammad Imran"
+        },
+        {
+          "src": "/assets/t3ch-hub/edition-case-study-07.webp",
+          "small": "/assets/t3ch-hub/edition-case-study-07-sm.webp",
+          "width": 1080,
+          "height": 1350,
+          "smallWidth": 800,
+          "page": 7,
+          "title": "Creative testing",
+          "caption": "T3CH HUB · Creative testing · 07 / 09 · Muhammad Imran",
+          "alt": "T3CH HUB · Creative testing · 07 / 09 · Muhammad Imran"
+        },
+        {
+          "src": "/assets/t3ch-hub/edition-case-study-08.webp",
+          "small": "/assets/t3ch-hub/edition-case-study-08-sm.webp",
+          "width": 1620,
+          "height": 2025,
+          "smallWidth": 800,
+          "page": 8,
+          "title": "Results at a glance",
+          "caption": "T3CH HUB · Results at a glance · 08 / 09 · Muhammad Imran",
+          "alt": "T3CH HUB · Results at a glance · 08 / 09 · Muhammad Imran"
+        },
+        {
+          "src": "/assets/t3ch-hub/edition-case-study-09.webp",
+          "small": "/assets/t3ch-hub/edition-case-study-09-sm.webp",
+          "width": 1620,
+          "height": 2025,
+          "smallWidth": 800,
+          "page": 9,
+          "title": "Closing note",
+          "caption": "T3CH HUB · Closing note · 09 / 09 · Muhammad Imran",
+          "alt": "T3CH HUB · Closing note · 09 / 09 · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "pdf",
+      "credit": "Muhammad Imran"
+    },
+    {
+      "id": "brand-guide",
+      "title": "Brand guidelines",
+      "edition": "October 2026 · Before Vemoo",
+      "intro": "The earlier Tech Hub identity uses a compact monogram and a bright blue palette. These pages show how the mark scales from a cable box to a small profile image.",
+      "stops": [
+        [
+          1,
+          "Cover"
+        ],
+        [
+          3,
+          "Logo"
+        ],
+        [
+          5,
+          "Colour"
+        ],
+        [
+          7,
+          "Motif"
+        ],
+        [
+          9,
+          "Packaging"
+        ],
+        [
+          10,
+          "Social"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/t3ch-hub/folio-brand-guide-01.webp",
+          "small": "/assets/t3ch-hub/folio-brand-guide-01-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 1,
+          "title": "Tech Hub identity",
+          "alt": "T3CH HUB · Brand guidelines · 01 / Tech Hub identity",
+          "caption": "T3CH HUB · Brand guidelines · 01 / Tech Hub identity"
+        },
+        {
+          "src": "/assets/t3ch-hub/folio-brand-guide-02.webp",
+          "small": "/assets/t3ch-hub/folio-brand-guide-02-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 2,
+          "title": "Principles",
+          "alt": "T3CH HUB · Brand guidelines · 02 / Principles",
+          "caption": "T3CH HUB · Brand guidelines · 02 / Principles"
+        },
+        {
+          "src": "/assets/t3ch-hub/folio-brand-guide-03.webp",
+          "small": "/assets/t3ch-hub/folio-brand-guide-03-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 3,
+          "title": "Logo system",
+          "alt": "T3CH HUB · Brand guidelines · 03 / Logo system",
+          "caption": "T3CH HUB · Brand guidelines · 03 / Logo system"
+        },
+        {
+          "src": "/assets/t3ch-hub/folio-brand-guide-04.webp",
+          "small": "/assets/t3ch-hub/folio-brand-guide-04-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 4,
+          "title": "Clear space",
+          "alt": "T3CH HUB · Brand guidelines · 04 / Clear space",
+          "caption": "T3CH HUB · Brand guidelines · 04 / Clear space"
+        },
+        {
+          "src": "/assets/t3ch-hub/folio-brand-guide-05.webp",
+          "small": "/assets/t3ch-hub/folio-brand-guide-05-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 5,
+          "title": "Colour palette",
+          "alt": "T3CH HUB · Brand guidelines · 05 / Colour palette",
+          "caption": "T3CH HUB · Brand guidelines · 05 / Colour palette"
+        },
+        {
+          "src": "/assets/t3ch-hub/folio-brand-guide-06.webp",
+          "small": "/assets/t3ch-hub/folio-brand-guide-06-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 6,
+          "title": "Typography",
+          "alt": "T3CH HUB · Brand guidelines · 06 / Typography",
+          "caption": "T3CH HUB · Brand guidelines · 06 / Typography"
+        },
+        {
+          "src": "/assets/t3ch-hub/folio-brand-guide-07.webp",
+          "small": "/assets/t3ch-hub/folio-brand-guide-07-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 7,
+          "title": "Graphic motif",
+          "alt": "T3CH HUB · Brand guidelines · 07 / Graphic motif",
+          "caption": "T3CH HUB · Brand guidelines · 07 / Graphic motif"
+        },
+        {
+          "src": "/assets/t3ch-hub/folio-brand-guide-08.webp",
+          "small": "/assets/t3ch-hub/folio-brand-guide-08-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 8,
+          "title": "Voice and copy",
+          "alt": "T3CH HUB · Brand guidelines · 08 / Voice and copy",
+          "caption": "T3CH HUB · Brand guidelines · 08 / Voice and copy"
+        },
+        {
+          "src": "/assets/t3ch-hub/folio-brand-guide-09.webp",
+          "small": "/assets/t3ch-hub/folio-brand-guide-09-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 9,
+          "title": "Cable packaging",
+          "alt": "T3CH HUB · Brand guidelines · 09 / Cable packaging",
+          "caption": "T3CH HUB · Brand guidelines · 09 / Cable packaging"
+        },
+        {
+          "src": "/assets/t3ch-hub/folio-brand-guide-10.webp",
+          "small": "/assets/t3ch-hub/folio-brand-guide-10-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 10,
+          "title": "Social applications",
+          "alt": "T3CH HUB · Brand guidelines · 10 / Social applications",
+          "caption": "T3CH HUB · Brand guidelines · 10 / Social applications"
+        },
+        {
+          "src": "/assets/t3ch-hub/folio-brand-guide-11.webp",
+          "small": "/assets/t3ch-hub/folio-brand-guide-11-sm.webp",
+          "width": 2280,
+          "height": 1425,
+          "smallWidth": 800,
+          "page": 11,
+          "title": "Preflight checklist",
+          "alt": "T3CH HUB · Brand guidelines · 11 / Preflight checklist",
+          "caption": "T3CH HUB · Brand guidelines · 11 / Preflight checklist"
+        }
+      ]
+    },
+    {
+      "id": "store-audit",
+      "title": "Storefront audit",
+      "edition": "Selected pages · Store preview",
+      "intro": "The review follows two shopping paths through a draft store and proposes layout changes. The screenshots record that version of the site.",
+      "stops": [
+        [
+          3,
+          "Collections"
+        ],
+        [
+          4,
+          "Product"
+        ],
+        [
+          6,
+          "Layout"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/t3ch-hub/folio-store-audit-03.webp",
+          "small": "/assets/t3ch-hub/folio-store-audit-03-sm.webp",
+          "width": 1613,
+          "height": 2280,
+          "smallWidth": 637,
+          "page": 3,
+          "title": "Empty collections",
+          "alt": "T3CH HUB · Storefront audit · 03 / Empty collections",
+          "caption": "T3CH HUB · Storefront audit · 03 / Empty collections"
+        },
+        {
+          "src": "/assets/t3ch-hub/folio-store-audit-04.webp",
+          "small": "/assets/t3ch-hub/folio-store-audit-04-sm.webp",
+          "width": 1613,
+          "height": 2280,
+          "smallWidth": 637,
+          "page": 4,
+          "title": "Headphone purchase path",
+          "alt": "T3CH HUB · Storefront audit · 04 / Headphone purchase path",
+          "caption": "T3CH HUB · Storefront audit · 04 / Headphone purchase path"
+        },
+        {
+          "src": "/assets/t3ch-hub/folio-store-audit-06.webp",
+          "small": "/assets/t3ch-hub/folio-store-audit-06-sm.webp",
+          "width": 1613,
+          "height": 2280,
+          "smallWidth": 637,
+          "page": 6,
+          "title": "Layout specifications",
+          "alt": "T3CH HUB · Storefront audit · 06 / Layout specifications",
+          "caption": "T3CH HUB · Storefront audit · 06 / Layout specifications"
+        }
+      ]
+    }
+  ],
+  "orka": [
+    {
+      "id": "ad-research",
+      "title": "Competitor ad analysis",
+      "edition": "Creative research · Selected pages",
+      "intro": "I compared how three chair brands use feature callouts, product demonstrations and room photography. The reference ads belong to the brands shown. My work is the analysis and proposed response.",
+      "stops": [
+        [
+          1,
+          "Overview"
+        ],
+        [
+          2,
+          "LiberNovo"
+        ],
+        [
+          7,
+          "Secretlab"
+        ],
+        [
+          13,
+          "Sihoo"
+        ],
+        [
+          16,
+          "Findings"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/orka/edition-ad-research-01.webp",
+          "small": "/assets/orka/edition-ad-research-01-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 1,
+          "title": "Competitor overview",
+          "alt": "Competitor ad analysis · 01 / Competitor overview · Muhammad Imran",
+          "caption": "Competitor ad analysis · 01 / Competitor overview · Muhammad Imran"
+        },
+        {
+          "src": "/assets/orka/edition-ad-research-02.webp",
+          "small": "/assets/orka/edition-ad-research-02-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 2,
+          "title": "Feature claims",
+          "alt": "Competitor ad analysis · 02 / Feature claims · Muhammad Imran",
+          "caption": "Competitor ad analysis · 02 / Feature claims · Muhammad Imran"
+        },
+        {
+          "src": "/assets/orka/edition-ad-research-03.webp",
+          "small": "/assets/orka/edition-ad-research-03-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 3,
+          "title": "Creative variants",
+          "alt": "Competitor ad analysis · 03 / Creative variants · Muhammad Imran",
+          "caption": "Competitor ad analysis · 03 / Creative variants · Muhammad Imran"
+        },
+        {
+          "src": "/assets/orka/edition-ad-research-04.webp",
+          "small": "/assets/orka/edition-ad-research-04-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 4,
+          "title": "Product detail",
+          "alt": "Competitor ad analysis · 04 / Product detail · Muhammad Imran",
+          "caption": "Competitor ad analysis · 04 / Product detail · Muhammad Imran"
+        },
+        {
+          "src": "/assets/orka/edition-ad-research-05.webp",
+          "small": "/assets/orka/edition-ad-research-05-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 5,
+          "title": "Feature callouts",
+          "alt": "Competitor ad analysis · 05 / Feature callouts · Muhammad Imran",
+          "caption": "Competitor ad analysis · 05 / Feature callouts · Muhammad Imran"
+        },
+        {
+          "src": "/assets/orka/edition-ad-research-07.webp",
+          "small": "/assets/orka/edition-ad-research-07-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 7,
+          "title": "Secretlab examples",
+          "alt": "Competitor ad analysis · 07 / Secretlab examples · Muhammad Imran",
+          "caption": "Competitor ad analysis · 07 / Secretlab examples · Muhammad Imran"
+        },
+        {
+          "src": "/assets/orka/edition-ad-research-08.webp",
+          "small": "/assets/orka/edition-ad-research-08-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 8,
+          "title": "Setup photography",
+          "alt": "Competitor ad analysis · 08 / Setup photography · Muhammad Imran",
+          "caption": "Competitor ad analysis · 08 / Setup photography · Muhammad Imran"
+        },
+        {
+          "src": "/assets/orka/edition-ad-research-11.webp",
+          "small": "/assets/orka/edition-ad-research-11-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 11,
+          "title": "Comparison carousel",
+          "alt": "Competitor ad analysis · 11 / Comparison carousel · Muhammad Imran",
+          "caption": "Competitor ad analysis · 11 / Comparison carousel · Muhammad Imran"
+        },
+        {
+          "src": "/assets/orka/edition-ad-research-13.webp",
+          "small": "/assets/orka/edition-ad-research-13-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 13,
+          "title": "Sihoo examples",
+          "alt": "Competitor ad analysis · 13 / Sihoo examples · Muhammad Imran",
+          "caption": "Competitor ad analysis · 13 / Sihoo examples · Muhammad Imran"
+        },
+        {
+          "src": "/assets/orka/edition-ad-research-16.webp",
+          "small": "/assets/orka/edition-ad-research-16-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 16,
+          "title": "Market gaps",
+          "alt": "Competitor ad analysis · 16 / Market gaps · Muhammad Imran",
+          "caption": "Competitor ad analysis · 16 / Market gaps · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "docx",
+      "credit": "Muhammad Imran"
+    },
+    {
+      "id": "strategy-deck",
+      "title": "Meta ads strategy",
+      "edition": "Selected pages · August 2026",
+      "intro": "I connected issues on the store with a proposed creative plan for office chairs. These pages cover the shopping experience, the campaign themes and five ad concepts.",
+      "stops": [
+        [
+          8,
+          "Store audit"
+        ],
+        [
+          12,
+          "Strategy"
+        ],
+        [
+          13,
+          "Concepts"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/orka/folio-strategy-deck-08.webp",
+          "small": "/assets/orka/folio-strategy-deck-08-sm.webp",
+          "width": 2280,
+          "height": 1283,
+          "smallWidth": 800,
+          "page": 8,
+          "title": "Website and CRO audit",
+          "alt": "ORKA Furniture · Meta ads strategy · 08 / Website and CRO audit",
+          "caption": "ORKA Furniture · Meta ads strategy · 08 / Website and CRO audit"
+        },
+        {
+          "src": "/assets/orka/folio-strategy-deck-12.webp",
+          "small": "/assets/orka/folio-strategy-deck-12-sm.webp",
+          "width": 2280,
+          "height": 1283,
+          "smallWidth": 800,
+          "page": 12,
+          "title": "Creative strategy",
+          "alt": "ORKA Furniture · Meta ads strategy · 12 / Creative strategy",
+          "caption": "ORKA Furniture · Meta ads strategy · 12 / Creative strategy"
+        },
+        {
+          "src": "/assets/orka/folio-strategy-deck-13.webp",
+          "small": "/assets/orka/folio-strategy-deck-13-sm.webp",
+          "width": 2280,
+          "height": 1283,
+          "smallWidth": 800,
+          "page": 13,
+          "title": "Ad concepts",
+          "alt": "ORKA Furniture · Meta ads strategy · 13 / Ad concepts",
+          "caption": "ORKA Furniture · Meta ads strategy · 13 / Ad concepts"
+        }
+      ]
+    }
+  ],
+  "root-remedy": [
+    {
+      "id": "website-refinement",
+      "title": "Website refinement",
+      "edition": "Design brief · Mobile shopping",
+      "intro": "I marked up the path from the welcome offer to the product page. The screenshots show where I proposed adding search, making delivery details visible and simplifying the first screen on mobile.",
+      "stops": [
+        [
+          1,
+          "Offer"
+        ],
+        [
+          2,
+          "Search"
+        ],
+        [
+          3,
+          "Cards"
+        ],
+        [
+          5,
+          "Mobile"
+        ],
+        [
+          6,
+          "Reference"
+        ],
+        [
+          7,
+          "Copy"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/root-remedy/edition-website-refinement-01.webp",
+          "small": "/assets/root-remedy/edition-website-refinement-01-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 1,
+          "title": "Welcome offer and delivery",
+          "alt": "Website refinement · 01 / Welcome offer and delivery · Muhammad Imran",
+          "caption": "Website refinement · 01 / Welcome offer and delivery · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-website-refinement-02.webp",
+          "small": "/assets/root-remedy/edition-website-refinement-02-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 2,
+          "title": "Search and trust signals",
+          "alt": "Website refinement · 02 / Search and trust signals · Muhammad Imran",
+          "caption": "Website refinement · 02 / Search and trust signals · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-website-refinement-03.webp",
+          "small": "/assets/root-remedy/edition-website-refinement-03-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 3,
+          "title": "Product cards",
+          "alt": "Website refinement · 03 / Product cards · Muhammad Imran",
+          "caption": "Website refinement · 03 / Product cards · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-website-refinement-05.webp",
+          "small": "/assets/root-remedy/edition-website-refinement-05-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 5,
+          "title": "Original mobile view",
+          "alt": "Website refinement · 05 / Original mobile view · Muhammad Imran",
+          "caption": "Website refinement · 05 / Original mobile view · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-website-refinement-06.webp",
+          "small": "/assets/root-remedy/edition-website-refinement-06-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 6,
+          "title": "Competitor reference",
+          "alt": "Website refinement · 06 / Competitor reference · Muhammad Imran",
+          "caption": "Website refinement · 06 / Competitor reference · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-website-refinement-07.webp",
+          "small": "/assets/root-remedy/edition-website-refinement-07-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 7,
+          "title": "Product copy and hierarchy",
+          "alt": "Website refinement · 07 / Product copy and hierarchy · Muhammad Imran",
+          "caption": "Website refinement · 07 / Product copy and hierarchy · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "docx",
+      "credit": "Muhammad Imran"
+    },
+    {
+      "id": "case-study",
+      "title": "Root & Remedy case study",
+      "edition": "Creative strategy · Final v4",
+      "intro": "I tested ideas on paper before choosing the concepts to develop. Follow the founder script, the creative shortlist and the mobile shopping review.",
+      "stops": [
+        [
+          1,
+          "Brief"
+        ],
+        [
+          3,
+          "Script"
+        ],
+        [
+          4,
+          "Scoring"
+        ],
+        [
+          5,
+          "Designs"
+        ],
+        [
+          7,
+          "Audit"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/root-remedy/edition-case-study-01.webp",
+          "small": "/assets/root-remedy/edition-case-study-01-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 1,
+          "title": "The creative brief",
+          "alt": "Root & Remedy case study · 01 / The creative brief · Muhammad Imran",
+          "caption": "Root & Remedy case study · 01 / The creative brief · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-case-study-02.webp",
+          "small": "/assets/root-remedy/edition-case-study-02-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 2,
+          "title": "Category challenge",
+          "alt": "Root & Remedy case study · 02 / Category challenge · Muhammad Imran",
+          "caption": "Root & Remedy case study · 02 / Category challenge · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-case-study-03.webp",
+          "small": "/assets/root-remedy/edition-case-study-03-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 3,
+          "title": "Founder script",
+          "alt": "Root & Remedy case study · 03 / Founder script · Muhammad Imran",
+          "caption": "Root & Remedy case study · 03 / Founder script · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-case-study-04.webp",
+          "small": "/assets/root-remedy/edition-case-study-04-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 4,
+          "title": "Concept scoring",
+          "alt": "Root & Remedy case study · 04 / Concept scoring · Muhammad Imran",
+          "caption": "Root & Remedy case study · 04 / Concept scoring · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-case-study-05.webp",
+          "small": "/assets/root-remedy/edition-case-study-05-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 5,
+          "title": "Produced ads",
+          "alt": "Root & Remedy case study · 05 / Produced ads · Muhammad Imran",
+          "caption": "Root & Remedy case study · 05 / Produced ads · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-case-study-06.webp",
+          "small": "/assets/root-remedy/edition-case-study-06-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 6,
+          "title": "Campaign series",
+          "alt": "Root & Remedy case study · 06 / Campaign series · Muhammad Imran",
+          "caption": "Root & Remedy case study · 06 / Campaign series · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-case-study-07.webp",
+          "small": "/assets/root-remedy/edition-case-study-07-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 7,
+          "title": "Mobile audit",
+          "alt": "Root & Remedy case study · 07 / Mobile audit · Muhammad Imran",
+          "caption": "Root & Remedy case study · 07 / Mobile audit · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-case-study-08.webp",
+          "small": "/assets/root-remedy/edition-case-study-08-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 8,
+          "title": "Side-by-side comparison",
+          "alt": "Root & Remedy case study · 08 / Side-by-side comparison · Muhammad Imran",
+          "caption": "Root & Remedy case study · 08 / Side-by-side comparison · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "pdf",
+      "credit": "Muhammad Imran"
+    },
+    {
+      "id": "product-comparison",
+      "title": "Product page comparison",
+      "edition": "CRO review · 15 August 2026",
+      "intro": "I compared the chicken and beef pages with The Daily Broth, then ranked fixes around the purchase button, bundle selection and proof.",
+      "stops": [
+        [
+          1,
+          "Matrix"
+        ],
+        [
+          2,
+          "Chicken"
+        ],
+        [
+          4,
+          "Beef"
+        ],
+        [
+          7,
+          "Priorities"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/root-remedy/edition-product-comparison-01.webp",
+          "small": "/assets/root-remedy/edition-product-comparison-01-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 1,
+          "title": "Comparison matrix",
+          "alt": "Product page comparison · 01 / Comparison matrix · Muhammad Imran",
+          "caption": "Product page comparison · 01 / Comparison matrix · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-product-comparison-02.webp",
+          "small": "/assets/root-remedy/edition-product-comparison-02-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 2,
+          "title": "Chicken product page",
+          "alt": "Product page comparison · 02 / Chicken product page · Muhammad Imran",
+          "caption": "Product page comparison · 02 / Chicken product page · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-product-comparison-03.webp",
+          "small": "/assets/root-remedy/edition-product-comparison-03-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 3,
+          "title": "Chicken recommendations",
+          "alt": "Product page comparison · 03 / Chicken recommendations · Muhammad Imran",
+          "caption": "Product page comparison · 03 / Chicken recommendations · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-product-comparison-04.webp",
+          "small": "/assets/root-remedy/edition-product-comparison-04-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 4,
+          "title": "Beef product page",
+          "alt": "Product page comparison · 04 / Beef product page · Muhammad Imran",
+          "caption": "Product page comparison · 04 / Beef product page · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-product-comparison-05.webp",
+          "small": "/assets/root-remedy/edition-product-comparison-05-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 5,
+          "title": "Beef recommendations",
+          "alt": "Product page comparison · 05 / Beef recommendations · Muhammad Imran",
+          "caption": "Product page comparison · 05 / Beef recommendations · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-product-comparison-06.webp",
+          "small": "/assets/root-remedy/edition-product-comparison-06-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 6,
+          "title": "Mobile checks",
+          "alt": "Product page comparison · 06 / Mobile checks · Muhammad Imran",
+          "caption": "Product page comparison · 06 / Mobile checks · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-product-comparison-07.webp",
+          "small": "/assets/root-remedy/edition-product-comparison-07-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 7,
+          "title": "Implementation order",
+          "alt": "Product page comparison · 07 / Implementation order · Muhammad Imran",
+          "caption": "Product page comparison · 07 / Implementation order · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "docx",
+      "credit": "Muhammad Imran"
+    },
+    {
+      "id": "fix-list",
+      "title": "Storefront fix list",
+      "edition": "Mobile review · Annotated examples",
+      "intro": "The discovery pack was difficult to find. I proposed placements on the homepage and product pages and showed how the mobile menu could expose it sooner.",
+      "stops": [
+        [
+          1,
+          "Priorities"
+        ],
+        [
+          2,
+          "Menu"
+        ],
+        [
+          3,
+          "Delivery"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/root-remedy/edition-fix-list-01.webp",
+          "small": "/assets/root-remedy/edition-fix-list-01-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 1,
+          "title": "Five priorities",
+          "alt": "Storefront fix list · 01 / Five priorities · Muhammad Imran",
+          "caption": "Storefront fix list · 01 / Five priorities · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-fix-list-02.webp",
+          "small": "/assets/root-remedy/edition-fix-list-02-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 2,
+          "title": "Discovery pack and mobile menu",
+          "alt": "Storefront fix list · 02 / Discovery pack and mobile menu · Muhammad Imran",
+          "caption": "Storefront fix list · 02 / Discovery pack and mobile menu · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-fix-list-03.webp",
+          "small": "/assets/root-remedy/edition-fix-list-03-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 3,
+          "title": "Delivery and welcome offer",
+          "alt": "Storefront fix list · 03 / Delivery and welcome offer · Muhammad Imran",
+          "caption": "Storefront fix list · 03 / Delivery and welcome offer · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "docx",
+      "credit": "Muhammad Imran"
+    },
+    {
+      "id": "journey-audit",
+      "title": "Customer journey audit",
+      "edition": "Website review · 13 August 2026",
+      "intro": "I followed a new shopper through the store, from the first product choice to delivery and returns. The final pages set out the order of fixes and suggested tests.",
+      "stops": [
+        [
+          1,
+          "Scope"
+        ],
+        [
+          2,
+          "Friction"
+        ],
+        [
+          4,
+          "Journey"
+        ],
+        [
+          5,
+          "Actions"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/root-remedy/edition-journey-audit-01.webp",
+          "small": "/assets/root-remedy/edition-journey-audit-01-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 1,
+          "title": "Audit scope",
+          "alt": "Customer journey audit · 01 / Audit scope · Muhammad Imran",
+          "caption": "Customer journey audit · 01 / Audit scope · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-journey-audit-02.webp",
+          "small": "/assets/root-remedy/edition-journey-audit-02-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 2,
+          "title": "Shopping friction",
+          "alt": "Customer journey audit · 02 / Shopping friction · Muhammad Imran",
+          "caption": "Customer journey audit · 02 / Shopping friction · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-journey-audit-03.webp",
+          "small": "/assets/root-remedy/edition-journey-audit-03-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 3,
+          "title": "Messaging and product pages",
+          "alt": "Customer journey audit · 03 / Messaging and product pages · Muhammad Imran",
+          "caption": "Customer journey audit · 03 / Messaging and product pages · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-journey-audit-04.webp",
+          "small": "/assets/root-remedy/edition-journey-audit-04-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 4,
+          "title": "Customer journey",
+          "alt": "Customer journey audit · 04 / Customer journey · Muhammad Imran",
+          "caption": "Customer journey audit · 04 / Customer journey · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-journey-audit-05.webp",
+          "small": "/assets/root-remedy/edition-journey-audit-05-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 5,
+          "title": "Action plan",
+          "alt": "Customer journey audit · 05 / Action plan · Muhammad Imran",
+          "caption": "Customer journey audit · 05 / Action plan · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-journey-audit-06.webp",
+          "small": "/assets/root-remedy/edition-journey-audit-06-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 6,
+          "title": "Tests and recommendations",
+          "alt": "Customer journey audit · 06 / Tests and recommendations · Muhammad Imran",
+          "caption": "Customer journey audit · 06 / Tests and recommendations · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "docx",
+      "credit": "Muhammad Imran"
+    },
+    {
+      "id": "copy-refinement",
+      "title": "On-image copy",
+      "edition": "Five concepts · Copy development",
+      "intro": "I shortened the headline and supporting line on each concept so the main idea could be read in a glance. The product language is presented as draft ad copy.",
+      "stops": [
+        [
+          1,
+          "Headlines"
+        ],
+        [
+          2,
+          "Options"
+        ],
+        [
+          3,
+          "Ingredients"
+        ],
+        [
+          4,
+          "Actions"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/root-remedy/edition-copy-refinement-01.webp",
+          "small": "/assets/root-remedy/edition-copy-refinement-01-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 1,
+          "title": "The Freezer Swap",
+          "alt": "On-image copy · 01 / The Freezer Swap · Muhammad Imran",
+          "caption": "On-image copy · 01 / The Freezer Swap · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-copy-refinement-02.webp",
+          "small": "/assets/root-remedy/edition-copy-refinement-02-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 2,
+          "title": "Headline alternatives",
+          "alt": "On-image copy · 02 / Headline alternatives · Muhammad Imran",
+          "caption": "On-image copy · 02 / Headline alternatives · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-copy-refinement-03.webp",
+          "small": "/assets/root-remedy/edition-copy-refinement-03-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 3,
+          "title": "Ingredient-led copy",
+          "alt": "On-image copy · 03 / Ingredient-led copy · Muhammad Imran",
+          "caption": "On-image copy · 03 / Ingredient-led copy · Muhammad Imran"
+        },
+        {
+          "src": "/assets/root-remedy/edition-copy-refinement-04.webp",
+          "small": "/assets/root-remedy/edition-copy-refinement-04-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 4,
+          "title": "Calls to action",
+          "alt": "On-image copy · 04 / Calls to action · Muhammad Imran",
+          "caption": "On-image copy · 04 / Calls to action · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "docx",
+      "credit": "Muhammad Imran"
+    }
+  ],
+  "digitale-ventures": [
+    {
+      "id": "case-study",
+      "title": "Digitale Ventures",
+      "edition": "Agency case study · 34 pages",
+      "intro": "I audited seven offers before planning the ads. Explore the ERP launch plan, the bone broth campaign, the furniture research and four other client briefs. Private budgets and margins are omitted.",
+      "stops": [
+        [
+          1,
+          "Overview"
+        ],
+        [
+          3,
+          "ERP"
+        ],
+        [
+          8,
+          "Broth"
+        ],
+        [
+          16,
+          "Chairs"
+        ],
+        [
+          21,
+          "Education"
+        ],
+        [
+          25,
+          "Software"
+        ],
+        [
+          29,
+          "Baby food"
+        ],
+        [
+          32,
+          "Baby care"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-01.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-01-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 1,
+          "title": "The audit comes before the ad",
+          "alt": "The audit comes before the ad · 01 / The audit comes before the ad · Muhammad Imran",
+          "caption": "The audit comes before the ad · 01 / The audit comes before the ad · Muhammad Imran",
+          "medium": "/assets/digitale-ventures/case-study-cover.webp",
+          "mediumWidth": 1120
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-02.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-02-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 2,
+          "title": "Seven briefs",
+          "alt": "The audit comes before the ad · 02 / Seven briefs · Muhammad Imran",
+          "caption": "The audit comes before the ad · 02 / Seven briefs · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-03.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-03-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 3,
+          "title": "ERP implementation",
+          "alt": "The audit comes before the ad · 03 / ERP implementation · Muhammad Imran",
+          "caption": "The audit comes before the ad · 03 / ERP implementation · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-04.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-04-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 4,
+          "title": "Assignment and scope",
+          "alt": "The audit comes before the ad · 04 / Assignment and scope · Muhammad Imran",
+          "caption": "The audit comes before the ad · 04 / Assignment and scope · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-05.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-05-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 5,
+          "title": "Trust audit",
+          "alt": "The audit comes before the ad · 05 / Trust audit · Muhammad Imran",
+          "caption": "The audit comes before the ad · 05 / Trust audit · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-06.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-06-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 6,
+          "title": "Competitor landscape",
+          "alt": "The audit comes before the ad · 06 / Competitor landscape · Muhammad Imran",
+          "caption": "The audit comes before the ad · 06 / Competitor landscape · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-07.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-07-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 7,
+          "title": "Channel plan",
+          "alt": "The audit comes before the ad · 07 / Channel plan · Muhammad Imran",
+          "caption": "The audit comes before the ad · 07 / Channel plan · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-08.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-08-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 8,
+          "title": "Bone broth",
+          "alt": "The audit comes before the ad · 08 / Bone broth · Muhammad Imran",
+          "caption": "The audit comes before the ad · 08 / Bone broth · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-09.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-09-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 9,
+          "title": "Category challenge",
+          "alt": "The audit comes before the ad · 09 / Category challenge · Muhammad Imran",
+          "caption": "The audit comes before the ad · 09 / Category challenge · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-10.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-10-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 10,
+          "title": "Founder script",
+          "alt": "The audit comes before the ad · 10 / Founder script · Muhammad Imran",
+          "caption": "The audit comes before the ad · 10 / Founder script · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-11.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-11-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 11,
+          "title": "Creative testing",
+          "alt": "The audit comes before the ad · 11 / Creative testing · Muhammad Imran",
+          "caption": "The audit comes before the ad · 11 / Creative testing · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-12.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-12-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 12,
+          "title": "Produced concepts",
+          "alt": "The audit comes before the ad · 12 / Produced concepts · Muhammad Imran",
+          "caption": "The audit comes before the ad · 12 / Produced concepts · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-13.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-13-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 13,
+          "title": "Campaign library",
+          "alt": "The audit comes before the ad · 13 / Campaign library · Muhammad Imran",
+          "caption": "The audit comes before the ad · 13 / Campaign library · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-14.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-14-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 14,
+          "title": "Mobile audit",
+          "alt": "The audit comes before the ad · 14 / Mobile audit · Muhammad Imran",
+          "caption": "The audit comes before the ad · 14 / Mobile audit · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-15.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-15-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 15,
+          "title": "Store comparison",
+          "alt": "The audit comes before the ad · 15 / Store comparison · Muhammad Imran",
+          "caption": "The audit comes before the ad · 15 / Store comparison · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-16.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-16-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 16,
+          "title": "Office and gaming chairs",
+          "alt": "The audit comes before the ad · 16 / Office and gaming chairs · Muhammad Imran",
+          "caption": "The audit comes before the ad · 16 / Office and gaming chairs · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-17.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-17-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 17,
+          "title": "Product catalogue",
+          "alt": "The audit comes before the ad · 17 / Product catalogue · Muhammad Imran",
+          "caption": "The audit comes before the ad · 17 / Product catalogue · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-18.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-18-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 18,
+          "title": "Product selection",
+          "alt": "The audit comes before the ad · 18 / Product selection · Muhammad Imran",
+          "caption": "The audit comes before the ad · 18 / Product selection · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-19.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-19-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 19,
+          "title": "Shipping review",
+          "alt": "The audit comes before the ad · 19 / Shipping review · Muhammad Imran",
+          "caption": "The audit comes before the ad · 19 / Shipping review · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-20.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-20-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 20,
+          "title": "Creative angles",
+          "alt": "The audit comes before the ad · 20 / Creative angles · Muhammad Imran",
+          "caption": "The audit comes before the ad · 20 / Creative angles · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-21.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-21-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 21,
+          "title": "Agency education",
+          "alt": "The audit comes before the ad · 21 / Agency education · Muhammad Imran",
+          "caption": "The audit comes before the ad · 21 / Agency education · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-22.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-22-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 22,
+          "title": "Offer review",
+          "alt": "The audit comes before the ad · 22 / Offer review · Muhammad Imran",
+          "caption": "The audit comes before the ad · 22 / Offer review · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-23.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-23-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 23,
+          "title": "Landing page audit",
+          "alt": "The audit comes before the ad · 23 / Landing page audit · Muhammad Imran",
+          "caption": "The audit comes before the ad · 23 / Landing page audit · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-24.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-24-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 24,
+          "title": "Seven ad concepts",
+          "alt": "The audit comes before the ad · 24 / Seven ad concepts · Muhammad Imran",
+          "caption": "The audit comes before the ad · 24 / Seven ad concepts · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-25.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-25-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 25,
+          "title": "Restaurant software",
+          "alt": "The audit comes before the ad · 25 / Restaurant software · Muhammad Imran",
+          "caption": "The audit comes before the ad · 25 / Restaurant software · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-26.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-26-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 26,
+          "title": "Sales brief",
+          "alt": "The audit comes before the ad · 26 / Sales brief · Muhammad Imran",
+          "caption": "The audit comes before the ad · 26 / Sales brief · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-27.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-27-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 27,
+          "title": "Buyer personas",
+          "alt": "The audit comes before the ad · 27 / Buyer personas · Muhammad Imran",
+          "caption": "The audit comes before the ad · 27 / Buyer personas · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-28.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-28-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 28,
+          "title": "Three proposed tiers",
+          "alt": "The audit comes before the ad · 28 / Three proposed tiers · Muhammad Imran",
+          "caption": "The audit comes before the ad · 28 / Three proposed tiers · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-29.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-29-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 29,
+          "title": "Baby food",
+          "alt": "The audit comes before the ad · 29 / Baby food · Muhammad Imran",
+          "caption": "The audit comes before the ad · 29 / Baby food · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-30.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-30-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 30,
+          "title": "Audience insight",
+          "alt": "The audit comes before the ad · 30 / Audience insight · Muhammad Imran",
+          "caption": "The audit comes before the ad · 30 / Audience insight · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-31.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-31-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 31,
+          "title": "Bilingual campaign",
+          "alt": "The audit comes before the ad · 31 / Bilingual campaign · Muhammad Imran",
+          "caption": "The audit comes before the ad · 31 / Bilingual campaign · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-32.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-32-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 32,
+          "title": "Baby care",
+          "alt": "The audit comes before the ad · 32 / Baby care · Muhammad Imran",
+          "caption": "The audit comes before the ad · 32 / Baby care · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-33.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-33-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 33,
+          "title": "Script direction",
+          "alt": "The audit comes before the ad · 33 / Script direction · Muhammad Imran",
+          "caption": "The audit comes before the ad · 33 / Script direction · Muhammad Imran"
+        },
+        {
+          "src": "/assets/digitale-ventures/edition-case-study-34.webp",
+          "small": "/assets/digitale-ventures/edition-case-study-34-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 34,
+          "title": "Closing notes",
+          "alt": "The audit comes before the ad · 34 / Closing notes · Muhammad Imran",
+          "caption": "The audit comes before the ad · 34 / Closing notes · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "pdf",
+      "credit": "Muhammad Imran"
+    }
+  ],
+  "xcentric": [
+    {
+      "id": "case-study",
+      "title": "Xcentric case study",
+      "edition": "Paid social · Portfolio edition",
+      "intro": "I ran two accounts through the same daily workflow. This edition uses dated screenshots from the working files and keeps account identifiers, margins and mixed-period totals out of view.",
+      "stops": [
+        [
+          1,
+          "Brief"
+        ],
+        [
+          3,
+          "Creative"
+        ],
+        [
+          4,
+          "Sheets"
+        ],
+        [
+          5,
+          "Spend"
+        ],
+        [
+          6,
+          "Analysis"
+        ],
+        [
+          8,
+          "Reports"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/xcentric/edition-case-study-01.webp",
+          "small": "/assets/xcentric/edition-case-study-01-sm.webp",
+          "smallWidth": 900,
+          "width": 2280,
+          "height": 1613,
+          "page": 1,
+          "title": "Paid social operations",
+          "alt": "Xcentric case study · 01 / Paid social operations · Muhammad Imran",
+          "caption": "Xcentric case study · 01 / Paid social operations · Muhammad Imran"
+        },
+        {
+          "src": "/assets/xcentric/edition-case-study-02.webp",
+          "small": "/assets/xcentric/edition-case-study-02-sm.webp",
+          "smallWidth": 900,
+          "width": 2280,
+          "height": 1613,
+          "page": 2,
+          "title": "Two-account workflow",
+          "alt": "Xcentric case study · 02 / Two-account workflow · Muhammad Imran",
+          "caption": "Xcentric case study · 02 / Two-account workflow · Muhammad Imran"
+        },
+        {
+          "src": "/assets/xcentric/edition-case-study-03.webp",
+          "small": "/assets/xcentric/edition-case-study-03-sm.webp",
+          "smallWidth": 900,
+          "width": 2280,
+          "height": 1613,
+          "page": 3,
+          "title": "Creative production",
+          "alt": "Xcentric case study · 03 / Creative production · Muhammad Imran",
+          "caption": "Xcentric case study · 03 / Creative production · Muhammad Imran"
+        },
+        {
+          "src": "/assets/xcentric/edition-case-study-04.webp",
+          "small": "/assets/xcentric/edition-case-study-04-sm.webp",
+          "smallWidth": 900,
+          "width": 2280,
+          "height": 1613,
+          "page": 4,
+          "title": "Copy build sheet",
+          "alt": "Xcentric case study · 04 / Copy build sheet · Muhammad Imran",
+          "caption": "Xcentric case study · 04 / Copy build sheet · Muhammad Imran"
+        },
+        {
+          "src": "/assets/xcentric/edition-case-study-05.webp",
+          "small": "/assets/xcentric/edition-case-study-05-sm.webp",
+          "smallWidth": 900,
+          "width": 2280,
+          "height": 1613,
+          "page": 5,
+          "title": "Campaign checks",
+          "alt": "Xcentric case study · 05 / Campaign checks · Muhammad Imran",
+          "caption": "Xcentric case study · 05 / Campaign checks · Muhammad Imran"
+        },
+        {
+          "src": "/assets/xcentric/edition-case-study-06.webp",
+          "small": "/assets/xcentric/edition-case-study-06-sm.webp",
+          "smallWidth": 900,
+          "width": 2280,
+          "height": 1613,
+          "page": 6,
+          "title": "Custom pivot reports",
+          "alt": "Xcentric case study · 06 / Custom pivot reports · Muhammad Imran",
+          "caption": "Xcentric case study · 06 / Custom pivot reports · Muhammad Imran"
+        },
+        {
+          "src": "/assets/xcentric/edition-case-study-07.webp",
+          "small": "/assets/xcentric/edition-case-study-07-sm.webp",
+          "smallWidth": 900,
+          "width": 2280,
+          "height": 1613,
+          "page": 7,
+          "title": "Second account",
+          "alt": "Xcentric case study · 07 / Second account · Muhammad Imran",
+          "caption": "Xcentric case study · 07 / Second account · Muhammad Imran"
+        },
+        {
+          "src": "/assets/xcentric/edition-case-study-08.webp",
+          "small": "/assets/xcentric/edition-case-study-08-sm.webp",
+          "smallWidth": 900,
+          "width": 2280,
+          "height": 1613,
+          "page": 8,
+          "title": "Daily reporting",
+          "alt": "Xcentric case study · 08 / Daily reporting · Muhammad Imran",
+          "caption": "Xcentric case study · 08 / Daily reporting · Muhammad Imran"
+        },
+        {
+          "src": "/assets/xcentric/edition-case-study-09.webp",
+          "small": "/assets/xcentric/edition-case-study-09-sm.webp",
+          "smallWidth": 900,
+          "width": 2280,
+          "height": 1613,
+          "page": 9,
+          "title": "Client reconciliation",
+          "alt": "Xcentric case study · 09 / Client reconciliation · Muhammad Imran",
+          "caption": "Xcentric case study · 09 / Client reconciliation · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "pptx",
+      "credit": "Muhammad Imran"
+    }
+  ],
+  "momsa": [
+    {
+      "id": "case-study",
+      "title": "MomSa case study",
+      "edition": "Campaign development · Six pages",
+      "intro": "I developed a bilingual campaign for households where more than one person helps choose a baby’s food. The study connects the audience insight to the artwork, bundle offer and ingredient messages.",
+      "stops": [
+        [
+          1,
+          "Brief"
+        ],
+        [
+          2,
+          "Audience"
+        ],
+        [
+          3,
+          "Campaign"
+        ],
+        [
+          4,
+          "Offer"
+        ],
+        [
+          5,
+          "Trust"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/momsa/edition-case-study-01.webp",
+          "small": "/assets/momsa/edition-case-study-01-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 1,
+          "title": "Campaign brief",
+          "alt": "MomSa case study · 01 / Campaign brief · Muhammad Imran",
+          "caption": "MomSa case study · 01 / Campaign brief · Muhammad Imran"
+        },
+        {
+          "src": "/assets/momsa/edition-case-study-02.webp",
+          "small": "/assets/momsa/edition-case-study-02-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 2,
+          "title": "Shared purchase decision",
+          "alt": "MomSa case study · 02 / Shared purchase decision · Muhammad Imran",
+          "caption": "MomSa case study · 02 / Shared purchase decision · Muhammad Imran"
+        },
+        {
+          "src": "/assets/momsa/edition-case-study-03.webp",
+          "small": "/assets/momsa/edition-case-study-03-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 3,
+          "title": "Bilingual campaign",
+          "alt": "MomSa case study · 03 / Bilingual campaign · Muhammad Imran",
+          "caption": "MomSa case study · 03 / Bilingual campaign · Muhammad Imran"
+        },
+        {
+          "src": "/assets/momsa/edition-case-study-04.webp",
+          "small": "/assets/momsa/edition-case-study-04-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 4,
+          "title": "Bundle and occasion",
+          "alt": "MomSa case study · 04 / Bundle and occasion · Muhammad Imran",
+          "caption": "MomSa case study · 04 / Bundle and occasion · Muhammad Imran"
+        },
+        {
+          "src": "/assets/momsa/edition-case-study-05.webp",
+          "small": "/assets/momsa/edition-case-study-05-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 5,
+          "title": "Ingredient messages",
+          "alt": "MomSa case study · 05 / Ingredient messages · Muhammad Imran",
+          "caption": "MomSa case study · 05 / Ingredient messages · Muhammad Imran"
+        },
+        {
+          "src": "/assets/momsa/edition-case-study-06.webp",
+          "small": "/assets/momsa/edition-case-study-06-sm.webp",
+          "smallWidth": 880,
+          "width": 1825,
+          "height": 2280,
+          "page": 6,
+          "title": "Creative takeaway",
+          "alt": "MomSa case study · 06 / Creative takeaway · Muhammad Imran",
+          "caption": "MomSa case study · 06 / Creative takeaway · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "pdf",
+      "credit": "Muhammad Imran"
+    },
+    {
+      "id": "bundle-brief",
+      "title": "Bundle creative brief",
+      "edition": "Art direction · Three concepts",
+      "intro": "I set the message, visual order and product arrangement for three variations of the same bundle offer.",
+      "stops": [
+        [
+          1,
+          "Overview"
+        ],
+        [
+          2,
+          "Bundle"
+        ],
+        [
+          3,
+          "Variety"
+        ],
+        [
+          4,
+          "Ingredients"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/momsa/edition-bundle-brief-01.webp",
+          "small": "/assets/momsa/edition-bundle-brief-01-sm.webp",
+          "smallWidth": 778,
+          "width": 1613,
+          "height": 2280,
+          "page": 1,
+          "title": "Creative overview",
+          "alt": "Bundle creative brief · 01 / Creative overview · Muhammad Imran",
+          "caption": "Bundle creative brief · 01 / Creative overview · Muhammad Imran"
+        },
+        {
+          "src": "/assets/momsa/edition-bundle-brief-02.webp",
+          "small": "/assets/momsa/edition-bundle-brief-02-sm.webp",
+          "smallWidth": 778,
+          "width": 1613,
+          "height": 2280,
+          "page": 2,
+          "title": "The Smart Bundle",
+          "alt": "Bundle creative brief · 02 / The Smart Bundle · Muhammad Imran",
+          "caption": "Bundle creative brief · 02 / The Smart Bundle · Muhammad Imran"
+        },
+        {
+          "src": "/assets/momsa/edition-bundle-brief-03.webp",
+          "small": "/assets/momsa/edition-bundle-brief-03-sm.webp",
+          "smallWidth": 778,
+          "width": 1613,
+          "height": 2280,
+          "page": 3,
+          "title": "The Variety Lineup",
+          "alt": "Bundle creative brief · 03 / The Variety Lineup · Muhammad Imran",
+          "caption": "Bundle creative brief · 03 / The Variety Lineup · Muhammad Imran"
+        },
+        {
+          "src": "/assets/momsa/edition-bundle-brief-04.webp",
+          "small": "/assets/momsa/edition-bundle-brief-04-sm.webp",
+          "smallWidth": 778,
+          "width": 1613,
+          "height": 2280,
+          "page": 4,
+          "title": "Real Ingredients",
+          "alt": "Bundle creative brief · 04 / Real Ingredients · Muhammad Imran",
+          "caption": "Bundle creative brief · 04 / Real Ingredients · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "docx",
+      "credit": "Muhammad Imran"
+    },
+    {
+      "id": "urdu-copy",
+      "title": "Urdu ad copy",
+      "edition": "Localisation · NutriNuts",
+      "intro": "I adapted the headline, supporting lines and calls to action for two everyday routines. These are draft ads for review.",
+      "stops": [
+        [
+          1,
+          "Dinner"
+        ],
+        [
+          2,
+          "Long shift"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/momsa/edition-urdu-copy-01.webp",
+          "small": "/assets/momsa/edition-urdu-copy-01-sm.webp",
+          "smallWidth": 778,
+          "width": 1613,
+          "height": 2280,
+          "page": 1,
+          "title": "Three-minute dinner",
+          "alt": "Urdu ad copy · 01 / Three-minute dinner · Muhammad Imran",
+          "caption": "Urdu ad copy · 01 / Three-minute dinner · Muhammad Imran"
+        },
+        {
+          "src": "/assets/momsa/edition-urdu-copy-02.webp",
+          "small": "/assets/momsa/edition-urdu-copy-02-sm.webp",
+          "smallWidth": 778,
+          "width": 1613,
+          "height": 2280,
+          "page": 2,
+          "title": "A long shift",
+          "alt": "Urdu ad copy · 02 / A long shift · Muhammad Imran",
+          "caption": "Urdu ad copy · 02 / A long shift · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "docx",
+      "credit": "Muhammad Imran"
+    }
+  ],
+  "numnumm": [
+    {
+      "id": "category-study",
+      "title": "International meal brands",
+      "edition": "Category research · 30 November 2026",
+      "intro": "I studied eleven children’s meal brands across four markets. I compared how they presented a first order and used those examples to shape the Karachi launch concepts.",
+      "stops": [
+        [
+          1,
+          "Brands"
+        ],
+        [
+          2,
+          "Offers"
+        ],
+        [
+          4,
+          "Examples"
+        ],
+        [
+          5,
+          "Ads"
+        ],
+        [
+          6,
+          "Findings"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/numnumm/edition-category-study-01.webp",
+          "small": "/assets/numnumm/edition-category-study-01-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 1,
+          "title": "Comparison table",
+          "alt": "International meal brands · 01 / Comparison table · Muhammad Imran",
+          "caption": "International meal brands · 01 / Comparison table · Muhammad Imran"
+        },
+        {
+          "src": "/assets/numnumm/edition-category-study-02.webp",
+          "small": "/assets/numnumm/edition-category-study-02-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 2,
+          "title": "First-order offers",
+          "alt": "International meal brands · 02 / First-order offers · Muhammad Imran",
+          "caption": "International meal brands · 02 / First-order offers · Muhammad Imran"
+        },
+        {
+          "src": "/assets/numnumm/edition-category-study-03.webp",
+          "small": "/assets/numnumm/edition-category-study-03-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 3,
+          "title": "Product formats",
+          "alt": "International meal brands · 03 / Product formats · Muhammad Imran",
+          "caption": "International meal brands · 03 / Product formats · Muhammad Imran"
+        },
+        {
+          "src": "/assets/numnumm/edition-category-study-04.webp",
+          "small": "/assets/numnumm/edition-category-study-04-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 4,
+          "title": "International examples",
+          "alt": "International meal brands · 04 / International examples · Muhammad Imran",
+          "caption": "International meal brands · 04 / International examples · Muhammad Imran"
+        },
+        {
+          "src": "/assets/numnumm/edition-category-study-05.webp",
+          "small": "/assets/numnumm/edition-category-study-05-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 5,
+          "title": "Ad headlines",
+          "alt": "International meal brands · 05 / Ad headlines · Muhammad Imran",
+          "caption": "International meal brands · 05 / Ad headlines · Muhammad Imran"
+        },
+        {
+          "src": "/assets/numnumm/edition-category-study-06.webp",
+          "small": "/assets/numnumm/edition-category-study-06-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 6,
+          "title": "Lessons for NumNumm",
+          "alt": "International meal brands · 06 / Lessons for NumNumm · Muhammad Imran",
+          "caption": "International meal brands · 06 / Lessons for NumNumm · Muhammad Imran"
+        },
+        {
+          "src": "/assets/numnumm/edition-category-study-07.webp",
+          "small": "/assets/numnumm/edition-category-study-07-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 7,
+          "title": "Research links",
+          "alt": "International meal brands · 07 / Research links · Muhammad Imran",
+          "caption": "International meal brands · 07 / Research links · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "pdf",
+      "credit": "Muhammad Imran"
+    }
+  ],
+  "erp-implementation": [
+    {
+      "id": "channel-plan",
+      "title": "Channel strategy",
+      "edition": "Agency brief · Selected pages",
+      "intro": "I mapped LinkedIn roles and Meta audiences to a different offer at each stage, then set out the first changes to make before the proposed campaign.",
+      "stops": [
+        [
+          3,
+          "Channels"
+        ],
+        [
+          5,
+          "Actions"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/erp-implementation/edition-channel-plan-03.webp",
+          "small": "/assets/erp-implementation/edition-channel-plan-03-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 3,
+          "title": "Channel and audience matrix",
+          "alt": "Channel strategy · 03 / Channel and audience matrix · Muhammad Imran",
+          "caption": "Channel strategy · 03 / Channel and audience matrix · Muhammad Imran"
+        },
+        {
+          "src": "/assets/erp-implementation/edition-channel-plan-05.webp",
+          "small": "/assets/erp-implementation/edition-channel-plan-05-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 5,
+          "title": "First actions",
+          "alt": "Channel strategy · 05 / First actions · Muhammad Imran",
+          "caption": "Channel strategy · 05 / First actions · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "docx",
+      "credit": "Muhammad Imran"
+    }
+  ],
+  "agency-education": [
+    {
+      "id": "offer-strategy",
+      "title": "Creative and offer strategy",
+      "edition": "Agency brief · Selected page",
+      "intro": "I outlined four of the proposed ads and mapped each promise to evidence the landing page would need.",
+      "stops": [
+        [
+          4,
+          "Plan"
+        ]
+      ],
+      "pages": [
+        {
+          "src": "/assets/agency-education/edition-offer-strategy-04.webp",
+          "small": "/assets/agency-education/edition-offer-strategy-04-sm.webp",
+          "smallWidth": 850,
+          "width": 1762,
+          "height": 2280,
+          "page": 4,
+          "title": "Concepts and landing page changes",
+          "alt": "Creative and offer strategy · 04 / Concepts and landing page changes · Muhammad Imran",
+          "caption": "Creative and offer strategy · 04 / Concepts and landing page changes · Muhammad Imran"
+        }
+      ],
+      "agencyEdition": true,
+      "sourceFormat": "docx",
+      "credit": "Muhammad Imran"
+    }
+  ]
+}

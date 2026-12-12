@@ -34,7 +34,7 @@ function xcentric(section){
      chapters.forEach((c,j)=>c.setAttribute('aria-pressed',String(i===j)));
      const [title,body,cta,target]=scenes[i];
      canvas.setAttribute('aria-label','Xcentric. '+title+' '+body);
-     caption.textContent=body;if(!section.hasAttribute('data-home-xc')){source.innerText=cta+' ↘';source.href='#'+target;}
+     caption.textContent=body;source.innerText=cta+' ↘';source.href='#'+target;
    }
    scrub.value=t;
    scrub.setAttribute('aria-valuetext',scenes[i][0]+' '+Math.floor(t)+' seconds of 20');

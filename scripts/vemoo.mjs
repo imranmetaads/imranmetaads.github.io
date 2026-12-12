@@ -7,9 +7,9 @@ export function vmBrand() {
 export function vmHeader(p,E,links){
  const scenes=[
    ['Identity',null,''],
-   ['Packaging',0,'Packaging · AI mockup'],
-   ['Detail',1,'Connector · AI mockup'],
-   ['Retail',2,'Retail · AI mockup']
+   ['Packaging',4,'Packaging · AI mockup'],
+   ['Campaign',0,'Social cover'],
+   ['Retail',6,'Retail · AI mockup']
  ];
  return `<header class="vm-intro">
   <div class="vm-top"><a href="/work/">← All work</a><a href="/work/t3ch-hub/#design-reel">Previously T3CH HUB ↗</a></div>
@@ -28,6 +28,6 @@ export function vmHeader(p,E,links){
    </div>
   </section>
   <div class="vm-about"><h1>Vemoo</h1><p>I designed the identity and built the storefront from scratch with AI assistance.</p></div>
-  ${links}
+  ${links.replace('</nav>','<a href="#project-film">Rebrand film · 35s process sample ↓</a></nav>')}
  </header>`;
 }

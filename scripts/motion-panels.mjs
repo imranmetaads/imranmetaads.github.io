@@ -1,5 +1,5 @@
 // Motion panels use only artwork already present in the case.
-export function makePanels(E,media,release) {
+export function makePanels(E,media) {
   function xcentric(p) {
 
     const sources=media(p);
@@ -15,7 +15,8 @@ export function makePanels(E,media,release) {
        <output>0:00 / 0:20</output>
       </div>
       <div class="xc-scenes">${labels.map((x,i)=>`<button type="button" data-chapter="${i}" aria-pressed="${i===0}"><small>0${i+1}</small>${x}</button>`).join('')}</div>
-      <div class="xc-source"><span>Two accounts. One campaign workflow.</span><a href="/work/xcentric/">Explore Xcentric ↘</a></div>
+      <div class="xc-source"><span>Two accounts. One campaign workflow.</span><a href="#selected-artifacts">View evidence ↘</a></div>
+      <div class="xc-media" hidden>${[10,11,4,0,8,9].map(i=>`<img width="${sources[i].width}" height="${sources[i].height}" src="${E(sources[i].src)}" alt="" decoding="async">`).join('')}</div>
     </section>`;
   }
   function roots(p) {

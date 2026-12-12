@@ -1,6 +1,6 @@
 # Muhammad Imran · Selected work
 
-[Open the portfolio](https://mimran-portfolio.github.io/mimran.github.io/)
+[Open the portfolio](https://imranmetaads.github.io/)
 
 Public artwork, selected excerpts and project summaries. Interactive illustrations describe project decisions and workflow. Private account records and full client documents are excluded.
 
